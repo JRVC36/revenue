@@ -1,4 +1,4 @@
-"""Review builds must be scoped and conspicuously distinct from older mirrors."""
+"""Working builds must be scoped and preserve the author's qualified review status."""
 
 import unittest
 
@@ -29,17 +29,20 @@ class ReviewLabelsTest(unittest.TestCase):
             '<h1>Act II: The Weight of It</h1>'
         )
         # The production compiler indents the author line by two spaces.
-        source = '  ' + source
-        result = stage_review.label_html(source)
-        self.assertIn('AUTHOR REVIEW COPY', result)
-        self.assertIn('Chapters 9–12 are drafts awaiting author review', result)
-        self.assertIn('Chapters 9–12: drafts awaiting author review', result)
+        result = stage_review.label_html('  ' + source)
+        self.assertIn('WORKING COPY', result)
+        self.assertIn('Chapters 9–12 have been reviewed and primarily approved by the author', result)
+        self.assertIn('Chapters 9–12: reviewed and primarily approved by the author', result)
+        self.assertIn('historical and legal research remains open', result.lower())
+        self.assertNotIn('awaiting author review', result)
         self.assertIn('[[PAGE_BREAK]]', result)
 
-    def test_tts_announces_review_status_without_digits(self):
+    def test_tts_announces_qualified_status_without_digits(self):
         result = stage_review.label_tts('REVENUE.\n\nAct Two. The Weight of It.\n\nChapter nine.')
-        self.assertIn('Chapters nine through twelve are drafts awaiting author review', result)
-        self.assertIn('The following chapters are drafts awaiting author review', result)
+        status = 'Chapters nine through twelve have been reviewed and primarily approved by the author'
+        self.assertEqual(result.count(status), 2)
+        self.assertIn('Historical and legal research remains open', result)
+        self.assertNotIn('awaiting author review', result)
         self.assertFalse(any(char.isdigit() for char in result))
 
     def test_unexpected_layout_fails_closed(self):
@@ -58,14 +61,35 @@ class ReviewLabelsTest(unittest.TestCase):
         # The compiler's act splitting must not mutate inputs needed by another build.
         self.assertTrue(chapters[8]['body'].startswith('# Act Two:'))
 
-    def test_1_to_13_build_labels_chapter_13_as_unapproved(self):
+    def test_1_to_13_build_includes_qualified_chapter_13_status(self):
         html, speech = stage_review.render_review(chapters_through_13(), 13)
         self.assertIn('Chapters 1–13', html)
-        self.assertIn('Chapters 9–13 are drafts awaiting author review', html)
+        self.assertIn('Chapters 9–13 have been reviewed and primarily approved', html)
         self.assertIn('Chapter 13: Test', html)
-        self.assertIn('Chapters nine through thirteen are drafts awaiting author review', speech)
+        self.assertIn('Chapters nine through thirteen have been reviewed and primarily approved', speech)
         self.assertIn('Chapter thirteen.', speech)
         self.assertFalse(any(char.isdigit() for char in speech))
+
+    def test_single_reviewed_chapter_is_labeled_in_singular(self):
+        html, speech = stage_review.render_review(chapters_through_13(), 9)
+        self.assertIn('Chapter 9 has been reviewed and primarily approved', html)
+        self.assertIn('Chapter nine has been reviewed and primarily approved', speech)
+        self.assertNotIn('Chapters 9–13', html)
+
+    def test_later_chapters_are_not_silently_labeled_approved(self):
+        chapters = chapters_through_13()
+        for number in (14, 15):
+            chapters.append({"num": number, "title": f"Chapter {number}: Test", "body": "Later."})
+        html, speech = stage_review.render_review(chapters, 14)
+        self.assertIn('Chapters 9–13 have been reviewed and primarily approved', html)
+        self.assertIn('Chapter 14 awaits author review', html)
+        self.assertIn('Chapter fourteen awaits author review', speech)
+        self.assertNotIn('Chapters 9–14 have been reviewed', html)
+        html, speech = stage_review.render_review(chapters, 15)
+        self.assertIn('Chapters 14–15 await author review', html)
+        self.assertIn('Chapters fourteen through fifteen await author review', speech)
+        self.assertFalse(any(char.isdigit() for char in speech))
+        self.assertIn('Chapter 14 awaits author review', stage_review.render_separate_chapter(chapters, 14))
 
     def test_gap_duplicate_or_invalid_range_fails_closed(self):
         chapters = chapters_through_13()
@@ -79,7 +103,8 @@ class ReviewLabelsTest(unittest.TestCase):
     def test_standalone_chapter_is_marked_and_keeps_formatting(self):
         chapters = chapters_through_13()
         html = stage_review.render_separate_chapter(chapters, 13)
-        self.assertIn('Chapter 13 is an unapproved draft', html)
+        self.assertIn('Chapter 13 has been reviewed and primarily approved by the author', html)
+        self.assertIn('Historical research remains open', html)
         self.assertIn('<em>distinctive</em>', html)
         self.assertIn('*   *   *', html)
         self.assertIsNone(stage_review.render_separate_chapter(chapters[:12], 13))

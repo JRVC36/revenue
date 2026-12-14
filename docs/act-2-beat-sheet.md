@@ -2,7 +2,7 @@
 
 ## THE WEIGHT OF IT · Chapters 9–17
 
-**Status:** **Author-approved Act Two outline** (2026-10-29), recorded in `canon/canon-v1.md` as **R-21**. This is a drafting blueprint, not finished prose. The accepted scene dates and story details are fictional choices; approval does not establish historical law, prices, medicine, prison practice, or procedure. The research gates below remain open.
+**Status:** **Author-approved Act Two outline** (2026-10-29), recorded in `canon/canon-v1.md` as **R-21**. This is a drafting blueprint, not finished prose. The accepted scene dates and story details are fictional choices; approval does not establish historical law, prices, medicine, prison practice, or procedure. Chapters 9–13 have been reviewed and primarily approved by the author. The research gates below remain open.
 
 **Legal and draft caution:** Chapter 8 now uses the land-only notice; the former $250/two-freeholder demand does not attach to Margaret's land claim. The author permits inventing a small land-filing detail, not presenting it as verified local law. The Chapter 9 statement does not establish a completed filing or the Chapter 11 receipt anticipated in older outlines; the claim does not settle the land case. R-22 selects a collector-channel January story route, but Chapters 3, 6, and 7 still require separate manuscript review. Gate 1 and Gate 2 research is now in the [period audit](period-audit.md); the [Statesville checkpoint](statesville-land-claim-research.md) preserves the later draft and sentencing limits. The complete Drive outline is retained as a [reference snapshot](drive-snapshots/act-2-beat-sheet.md).
 
@@ -131,7 +131,7 @@ his promise and supplies a last-known stable and wheelwright, not a current addr
 writing date, so its relationship in time to the October meeting is unestablished. Caleb is riding Matthew's bay mule and has asked
 Rafe, Boone, and Larkin; Joshua has promised Harper his mare that morning and takes its bridle.
 No word has yet been sent to Harper about the delay. The stable, sighting, and details of the wage
-work are invented, not historical findings. The draft awaits author review.
+work are invented, not historical findings. Chapter 12 has been reviewed and primarily approved by the author.
 
 **1. The letter stays closed.** Pick up Margaret's hand and Caleb's request from the previous ending. She keeps the letter. Caleb can have noticed its town without getting an address or reading its contents. Joshua has no reason to claim Margaret told him Matthew informed: she has not. He knows from the store encounter he actually witnessed in Chapter 7.
 

@@ -1,6 +1,6 @@
 # Review notes: query and Chapter 1
 
-These are **alternatives for author review**, not replacements for the original query or the current Chapter 1. The separate review compilation includes the main chapter, not this lean alternative; Chapters 9–12 await author review.
+These are **alternatives for author review**, not replacements for the original query or the current Chapter 1. The separate review compilation includes the main chapter, not this lean alternative; Chapters 9–12 have since been reviewed and primarily approved by the author.
 
 ## Baseline and size
 

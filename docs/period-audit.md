@@ -416,7 +416,8 @@ the bread and mill toll, not part of the earlier sixteen.
 ## Chapter 13: Johnson City, travel, and medical care — provisional research
 
 This is a historical-fiction plausibility check, not evidence of a particular Johnson City physician,
-price, employer, or event; the new chapter and the Chapter 12 handoff both await author review.
+price, employer, or event; Chapters 9–13, including this chapter and the Chapter 12 handoff, have been
+reviewed and primarily approved by the author; historical and legal research remains open.
 
 - **Calendar and road — `INVENT` / context, not a documented trip.** November 13–17, 1879 were
   Thursday through Monday. The story sends the five riders out Thursday and Friday, sets the

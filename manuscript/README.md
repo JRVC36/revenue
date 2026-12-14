@@ -7,14 +7,15 @@ no notes, no "chapter 2 draft FINAL v3".
 Caleb's April 26 request. `10-the-empty-year.md` continues at the mill gate and runs through the
 November 11 boundary encounter. `11-margarets-book.md` ends with Caleb's hand extended for Matthew's
 letter; `12-the-name.md` ends November 13 as Caleb summons three companions and Joshua takes up his
-bridle. `13-johnson-city.md` provisionally continues that unapproved ending through the encounter with
-Matthew and the return to Harper's gate on November 17. **All five Chapters 9–13 await author review**
-and the historical checks below. The compiler includes every numbered chapter, currently 1–13.
+bridle. `13-johnson-city.md` continues that ending through the encounter with Matthew and the return
+to Harper's gate on November 17. **Chapters 9–13 have been reviewed and primarily approved by the
+author**; the historical and legal checks below remain open. The compiler includes every numbered
+chapter, currently 1–13.
 
 Chapter 1's newer Drive opening and Chapter 8's land-only notice are reconciled into Git. The separate
-Drive review compilation still includes only Chapters 1–12 and labels Chapters 9–12 unapproved; the
-[Chapter 13 review Doc](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
-is separate and explicitly unapproved. The earlier eight-chapter compilation remains a reference.
+Drive working compilation still includes only Chapters 1–12 and labels Chapters 9–12 reviewed and
+primarily approved; the [Chapter 13 working Doc](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
+is separate and carries the same qualified status. The earlier eight-chapter compilation remains a reference.
 `tools/stage_review.py` builds a scoped 1–12 review from source and stages the separate Chapter 13;
 `--through 13` creates a differently named, labeled 1–13 review build locally.
 

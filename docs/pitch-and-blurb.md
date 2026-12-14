@@ -1,7 +1,7 @@
 # Pitch & Blurb — *REVENUE*
 
-**Status:** Working positioning, not a query-ready package. Act One and Chapters 9–12 are drafted;
-Chapters 9–12 await author review and the novel is unfinished. Legal outcomes remain claims or contested
+**Status:** Working positioning, not a query-ready package. Act One and Chapters 9–13 are drafted;
+Chapters 9–13 have been reviewed and primarily approved by the author. The novel is unfinished. Legal outcomes remain claims or contested
 questions; the original pitch is preserved in Git history and the Drive version in `docs/drive-snapshots/`.
 
 ---

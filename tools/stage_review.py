@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Stage explicitly scoped, unapproved author-review builds without touching Drive.
+"""Stage explicitly scoped working copies without touching Drive.
 
 The default compilation is Chapters 1–12 even if later chapters exist. Use
 ``--through 13`` for a separately named and correctly labeled 1–13 build. Both are
 built directly from the selected sources, never from the all-chapter dist/revenue.*
-outputs. If Chapter 13 exists, its separately labeled review HTML is also staged.
+outputs. If Chapter 13 exists, its separate working-copy HTML is also staged.
 The TTS file is text, not generated audio. [[PAGE_BREAK]] markers in compilations
 must still be turned into real page breaks after a Google Docs import.
 """
@@ -22,8 +22,36 @@ import drive_stage  # noqa: E402
 
 TITLE = "REVENUE"
 AUTHOR = "Kevin Russell"
-FIRST_DRAFT = 9
-SEPARATE_REVIEW_CHAPTER = 13
+# The author's qualified review designation is recorded in canon/canon-v1.md.
+# Extend this range only when the author reviews additional chapters.
+FIRST_REVIEWED = 9
+LAST_PRIMARILY_APPROVED = 13
+SEPARATE_CHAPTER = 13
+
+
+def chapter_span(first: int, last: int, spoken: bool = False) -> str:
+    if first == last:
+        number = book_compile.number_words(first) if spoken else str(first)
+        return f"Chapter {number}"
+    if spoken:
+        return f"Chapters {book_compile.number_words(first)} through {book_compile.number_words(last)}"
+    return f"Chapters {first}–{last}"
+
+
+def primary_statement(through: int, spoken: bool = False) -> str:
+    last = min(through, LAST_PRIMARILY_APPROVED)
+    span = chapter_span(FIRST_REVIEWED, last, spoken)
+    verb = "has" if last == FIRST_REVIEWED else "have"
+    return f"{span} {verb} been reviewed and primarily approved by the author"
+
+
+def pending_statement(through: int, spoken: bool = False) -> str:
+    if through <= LAST_PRIMARILY_APPROVED:
+        return ""
+    first = LAST_PRIMARILY_APPROVED + 1
+    span = chapter_span(first, through, spoken)
+    verb = "awaits" if first == through else "await"
+    return f"{span} {verb} author review"
 
 
 def label_html(source: str, through: int = 12) -> str:
@@ -31,14 +59,21 @@ def label_html(source: str, through: int = 12) -> str:
     act_two = "<h1>Act II: The Weight of It</h1>"
     if source.count(title_page) != 1 or source.count(act_two) != 1:
         raise ValueError("Unexpected compiled HTML layout; review status was not added")
+    primary = primary_statement(through)
+    pending = pending_statement(through)
+    if pending:
+        status = f"{primary}; {pending}. Historical and legal research remains open."
+    else:
+        status = f"{primary}; historical and legal research remains open."
     title_notice = (
-        f'<p style="text-align:center"><b>AUTHOR REVIEW COPY — Chapters 1–{through}. '
-        f'Chapters {FIRST_DRAFT}–{through} are drafts awaiting author review; '
-        'the novel is unfinished.</b></p>'
+        f'<p style="text-align:center"><b>WORKING COPY — Chapters 1–{through}. '
+        f'{status} The novel is unfinished.</b></p>'
     )
+    reviewed = chapter_span(FIRST_REVIEWED, min(through, LAST_PRIMARILY_APPROVED))
+    pending_note = f" {pending}." if pending else ""
     act_notice = (
-        f'<p style="text-align:center"><b>Chapters {FIRST_DRAFT}–{through}: '
-        'drafts awaiting author review. Historical and legal research remains open.</b></p>'
+        f'<p style="text-align:center"><b>{reviewed}: reviewed and primarily approved '
+        f'by the author.{pending_note} Historical and legal research remains open.</b></p>'
     )
     return source.replace(title_page, title_page + "\n" + title_notice, 1).replace(
         act_two, act_two + "\n" + act_notice, 1
@@ -50,21 +85,17 @@ def label_tts(source: str, through: int = 12) -> str:
     if source.count(act_two) != 1:
         raise ValueError("Unexpected TTS layout; review status was not added")
     last = book_compile.number_words(through)
-    first = book_compile.number_words(FIRST_DRAFT)
-    notice = (
-        f"Author review copy. Chapters one through {last}. Chapters {first} through "
-        f"{last} are drafts awaiting author review. The novel is unfinished.\n\n"
-    )
-    return notice + source.replace(
-        act_two,
-        act_two + "The following chapters are drafts awaiting author review.\n\n",
-        1,
-    )
+    primary = primary_statement(through, spoken=True)
+    pending = pending_statement(through, spoken=True)
+    pending_note = f" {pending}." if pending else ""
+    status = f"{primary}.{pending_note} Historical and legal research remains open."
+    notice = f"Working copy. Chapters one through {last}. {status} The novel is unfinished.\n\n"
+    return notice + source.replace(act_two, act_two + status + "\n\n", 1)
 
 
 def select_chapters(chapters: list[dict], through: int) -> list[dict]:
     """Select exactly 1..through; fail closed on gaps or duplicate numbers."""
-    if not FIRST_DRAFT <= through <= 99:
+    if not FIRST_REVIEWED <= through <= 99:
         raise ValueError("Review range must end between chapters 9 and 99")
     if any(ch["num"] < 1 for ch in chapters):
         raise ValueError("Chapter numbers must be positive")
@@ -93,9 +124,15 @@ def render_separate_chapter(chapters: list[dict], number: int) -> str | None:
     source = drive_stage.build_chapter_html(matches[0])
     if source.count("<body>") != 1:
         raise ValueError("Unexpected chapter HTML layout; review status was not added")
+    if FIRST_REVIEWED <= number <= LAST_PRIMARILY_APPROVED:
+        status = f"Chapter {number} has been reviewed and primarily approved by the author."
+    elif number > LAST_PRIMARILY_APPROVED:
+        status = f"Chapter {number} awaits author review."
+    else:
+        status = f"Chapter {number}."
     banner = (
-        f'<p style="text-align:center"><b>AUTHOR REVIEW COPY — Chapter {number} '
-        'is an unapproved draft. Historical research remains open.</b></p>'
+        f'<p style="text-align:center"><b>WORKING COPY — {status} '
+        'Historical research remains open.</b></p>'
     )
     return source.replace("<body>", "<body>\n" + banner, 1)
 
@@ -108,7 +145,7 @@ def main(argv=None) -> int:
     chapters = book_compile.load_chapters()
     try:
         html, tts = render_review(chapters, args.through)
-        standalone = render_separate_chapter(chapters, SEPARATE_REVIEW_CHAPTER)
+        standalone = render_separate_chapter(chapters, SEPARATE_CHAPTER)
     except ValueError as exc:
         raise SystemExit(str(exc)) from exc
 
@@ -119,12 +156,12 @@ def main(argv=None) -> int:
     review_tts = output / f"{stem}-tts.txt"
     review_html.write_text(html, encoding="utf-8")
     review_tts.write_text(tts, encoding="utf-8")
-    print(f"staged review compilation → {review_html.relative_to(ROOT)}")
-    print(f"staged review TTS text    → {review_tts.relative_to(ROOT)}")
+    print(f"staged working compilation → {review_html.relative_to(ROOT)}")
+    print(f"staged TTS text           → {review_tts.relative_to(ROOT)}")
     if standalone is not None:
-        chapter_html = output / f"chapter-{SEPARATE_REVIEW_CHAPTER:02d}-author-review.html"
+        chapter_html = output / f"chapter-{SEPARATE_CHAPTER:02d}-author-review.html"
         chapter_html.write_text(standalone, encoding="utf-8")
-        print(f"staged separate review    → {chapter_html.relative_to(ROOT)}")
+        print(f"staged separate chapter   → {chapter_html.relative_to(ROOT)}")
     return 0
 
 

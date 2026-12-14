@@ -3,7 +3,7 @@
 **A novel. Western North Carolina, 1878–1881.** The whiskey tax at ninety cents on the proof gallon, and
 the law that takes the land underneath the still. A railroad is coming the whole time and never shows up.
 
-Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–13 are drafts awaiting author review, and Chapter 13 continues the unapproved Chapter 12 ending. The prose from Chapter 14 onward has not been drafted. Historical research gates remain open. Git is the working source; the nine reconciled Drive working copies are recorded in the [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
+Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–13 have been reviewed and primarily approved by the author, and Chapter 13 continues the Chapter 12 ending. The prose from Chapter 14 onward has not been drafted. Historical research gates remain open. Git is the working source; the nine reconciled Drive working copies are recorded in the [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
 
 ---
 
@@ -80,17 +80,17 @@ Google Docs uploads of the compiled HTML require a document-wide Georgia font pa
 ### Current Drive sync
 
 - The newer Drive Chapter 1 opening and Chapter 8 land-only notice have been reconciled into Git.
-  Chapters 1–12 have individual Drive copies; Chapters 9–13 remain **author-review drafts**.
-- The existing [1–12 author-review compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
-  and [TTS text script](https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view) remain
-  intact. [Chapter 13](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
-  is a separate, clearly unapproved review Doc, not part of that compilation. The earlier eight-chapter
-  compilation and TTS files were not replaced.
+  Chapters 1–12 have individual Drive copies; Chapters 9–13 are **reviewed and primarily approved**.
+- The [1–12 working compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
+  and [current TTS text script](https://drive.google.com/file/d/1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF/view)
+  carry the updated status. [Chapter 13](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
+  is a separate working Doc, not part of that compilation. The pre-approval 1–12 TTS script and earlier
+  eight-chapter compilation and TTS files remain as historical references.
 - Original and revised queries, the unapproved lean Chapter 1, review notes, and the provisional
   Statesville research checkpoint are in [Author Review](https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6).
 - R-22 and Gates 1–2 have been selectively reconciled alongside continuity and sentencing cautions.
   All nine new reconciled working Docs have been created and export-checked; the canon and audit include
-  the provisional Chapter 13 checkpoint. Earlier native Docs keep their bodies and carry sync notices.
+  the Chapter 13 continuity and research checkpoint. Earlier native Docs keep their bodies and carry sync notices.
   Copies are not a live sync: see [status](docs/drive-sync-status.md) and [manifest](tools/drive-manifest.json),
   and compare Drive revisions and comments before future writes.
 - The legal prose in Chapters 3, 4, 6, and 7 still needs separate author-review passes. Local filing,

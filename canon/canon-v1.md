@@ -12,6 +12,9 @@ for later separate review; recording a ruling here has not silently rewritten th
 historical application of any federal claim to Joshua's separate mill, Margaret's estate, and the
 fictional final outcome remain research questions, not automatic forfeitures.
 
+**Author-review status:** Chapters 9–13 have been reviewed and primarily approved by the author. This
+is not final-publication sign-off or historical or legal verification; research gates remain open.
+
 **Land-claim drafting permission — `AUTHOR` / `INVENT` (2026-10-29):** The author is comfortable
 inventing the small detail of Margaret's land-claim filing. That is fiction, not verified Statesville
 practice. The existing draft leaves a statement with a clerk; it does not yet establish a completed
@@ -19,9 +22,9 @@ filing or receipt, and a claim does not itself decide the land case. The author 
 former $250/two-freeholder demand does not attach to this land claim. The criminal-sentencing, sale,
 and ledger-evidence research gates remain separate and open. See `docs/statesville-land-claim-research.md`.
 
-**Chapter 9 draft continuity (2026-10-29):** The chapter is complete as a draft, not historically
-verified or author-approved as a whole. Jacob is convicted on the story's April 21 and receives two
-years and a fine; the fictional testimony and courtroom mechanics do not resolve the research gates.
+**Chapter 9 draft continuity (2026-10-29):** The chapter has been reviewed and primarily approved by
+the author; it is not historically verified. Jacob is convicted on the story's April 21 and receives
+two years and a fine; the fictional testimony and courtroom mechanics do not resolve the research gates.
 Margaret leaves a statement, keeps her deeds, and returns without a completed filing or receipt being
 established. Joshua sees the fictional 1864 shoe charge on his account without any explanation of
 Caleb's parentage. No apparatus sale occurs. After their return, Joshua weighs the two sacks at the
@@ -38,7 +41,7 @@ under his floor until Boone answers Caleb's request. On November 10 Joshua pays 
 unchanged $400 principal; $6 remains. The fictional partial payment establishes neither an automatic
 foreclosure nor a new lien. On November 11 men measure Margaret's line for the pending land case;
 their authority is unresolved. Margaret approaches, and the chapter stops before a stake is driven.
-This is a review draft, not an author-approved revision or a resolution of the research gates.
+The chapter has been reviewed and primarily approved by the author, without resolving the research gates.
 
 **Chapter 11 draft continuity (2026-11-03):** On November 11 the fictional Buchanan and Gray say
 Parrish asked them to measure Margaret's forty acres. She permits a stake beside the shared stone, shows
@@ -54,7 +57,8 @@ cloth-for-seed-or-meal exchange with her at his family's place and brings Matthe
 Tyler. Its Johnson City mark is a fictional cover detail; it supplies no return address, employer,
 admission, or payment. Alone, Margaret begins an unsent reply on a separate scrap. Joshua arrives
 with her ground meal and Caleb asks for the letter. Chapter 11 stops with his hand extended; Chapter 12
-begins in the same encounter before Margaret refuses. This draft awaits author review.
+begins in the same encounter before Margaret refuses. The chapter has been reviewed and primarily
+approved by the author.
 
 **Chapter 12 draft continuity (2026-11-03):** On November 12 Margaret keeps Matthew's letter;
 Caleb sees the Johnson City postal mark but not its contents or an address. Harper repeats Obie
@@ -73,9 +77,9 @@ date, Matthew's address, and his continued employment are unknown. On November 1
 promising to have it back for Margaret's Monday exchange, and has asked Rafe, Boone, and Larkin
 Dugger to ride. Joshua promised Harper to remove the two kegs that morning; Caleb offers to send
 word but no messenger has yet been chosen. Joshua takes his own bridle. The ride has not begun;
-this review draft does not establish a confession, beating, or return.
+Chapter 12 does not establish a confession, beating, or return.
 
-**Chapter 13 draft continuity — provisional, awaiting author review:** On Thursday, November 13,
+**Chapter 13 draft continuity — reviewed and primarily approved:** On Thursday, November 13,
 Joshua joins Caleb, Rafe, Boone, and Larkin. They pass Harper's place without telling him that the
 promised mare will not come; the two kegs remain under his barn floor. Tom's October lead takes them
 to the invented stable on Friday, November 14, and the stableman redirects them to an invented board
@@ -90,8 +94,8 @@ the yard room with help, not at an assigned future destination. They leave Sunda
 the road, and reach Harper's on Monday, November 17. Margaret is at the doorway for her cloth exchange;
 Joshua recognizes Parrish beside his bay and turns down the lane while the other riders dismount. The
 barn has not yet been searched in Joshua's sight. Chapter 14 must continue there. See the Chapter 13
-entry in `docs/period-audit.md` for sources and invented particulars. This draft relies on the unapproved
-ending of Chapter 12 and does not approve Chapters 9–12.
+entry in `docs/period-audit.md` for sources and invented particulars. Chapter 13 follows the Chapter 12
+ending; Chapters 9–13 have been reviewed and primarily approved, with research gates still open.
 
 Status tags used below:
 

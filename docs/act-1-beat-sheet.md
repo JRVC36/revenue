@@ -1,7 +1,7 @@
 # Act One Detailed Beat Sheet — *REVENUE* (`Chapters 1–8`)
 
 **Act Title:** ACT ONE: THE THRESHOLD (`late August 1878 – 4 March 1879`, bridging into `21 April 1879`)
-**Status:** All eight Act One chapters are drafted; Chapters 1 and 8 now match the newer standalone Drive text. R-22 and Gate 1/2 corrections are recorded here, but Chapters 3, 4, 6, and 7 retain flagged legal-language passages for later separate review. Chapters 9–12 are separate drafts awaiting author review. Previous count figures were historical; rerun `tools/compile.py`, `tools/readability.py`, and `tools/check.py --stats` for the current text, keeping their methods distinct. The [Drive snapshot](drive-snapshots/act-1-beat-sheet.md) preserves the prior reference.
+**Status:** All eight Act One chapters are drafted; Chapters 1 and 8 now match the newer standalone Drive text. R-22 and Gate 1/2 corrections are recorded here, but Chapters 3, 4, 6, and 7 retain flagged legal-language passages for later separate review. Chapters 9–13 have been reviewed and primarily approved by the author; their research gates remain open. Previous count figures were historical; rerun `tools/compile.py`, `tools/readability.py`, and `tools/check.py --stats` for the current text, keeping their methods distinct. The [Drive snapshot](drive-snapshots/act-1-beat-sheet.md) preserves the prior reference.
 
 ---
 

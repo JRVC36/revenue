@@ -2,7 +2,7 @@
 
 These are reference copies of the live Google Docs compared during the Drive/repository reconciliation. They were exported as DOCX and converted to Markdown; formatting, hyperlinks, comments, and suggested edits may not round-trip perfectly. The native Google Docs retain their bodies; sync notices were inserted above the earlier text. The copies preserve source material that differed from the newer local notes; they are **not** automatic replacements for the working files.
 
-The working canon, period audit, outlines, and research log incorporate the principal R-22 and Gate 1/2 findings while retaining Chapter 9–12 continuity and the more cautious sentencing and land-filing research. The current canon and audit also record the provisional Chapter 13 draft and its research limits. Where these snapshots conflict with the current manuscript or later research, do not blindly overwrite either version. In particular, a claimed land filing or receipt is not established in Chapter 9, and the older automatic-sentencing assertions are not verified.
+The working canon, period audit, outlines, and research log incorporate the principal R-22 and Gate 1/2 findings while retaining Chapter 9–12 continuity and the more cautious sentencing and land-filing research. The current canon and audit also record Chapter 13 continuity, its qualified author-review status, and its research limits. Where these snapshots conflict with the current manuscript or later research, do not blindly overwrite either version. In particular, a claimed land filing or receipt is not established in Chapter 9, and the older automatic-sentencing assertions are not verified.
 
 | Snapshot | Drive document at comparison | Drive version |
 |---|---|---:|

@@ -42,15 +42,16 @@
     },
     "dist/drive/revenue-review-chapters-01-12.html": {
       "id": "153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0",
-      "name": "REVENUE — Manuscript Chapters 1–12 (Author Review)",
+      "name": "REVENUE — Manuscript Chapters 1–12 (Working Copy)",
       "url": "https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit",
-      "status": "review_draft_chapters_9_to_12_unapproved"
+      "status": "chapters_9_to_12_reviewed_primarily_approved_research_open",
+      "verification": "post_status_export_matches_prior_body_paragraphs_italics_and_page_breaks"
     },
     "dist/drive/revenue-review-chapters-01-12-tts.txt": {
-      "id": "1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O",
-      "name": "REVENUE — Chapters 1–12 Review TTS Script.txt",
-      "url": "https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view",
-      "status": "review_script_chapters_9_to_12_unapproved"
+      "id": "1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF",
+      "name": "REVENUE — Chapters 1–12 TTS Script (Chapters 9–12 Primarily Approved).txt",
+      "url": "https://drive.google.com/file/d/1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF/view",
+      "status": "chapters_9_to_12_reviewed_primarily_approved_research_open"
     }
   },
   "chapters": {
@@ -97,22 +98,26 @@
     "manuscript/09-the-term-1879.md": {
       "id": "15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE",
       "name": "Chapter 09 — The Term, 1879",
-      "url": "https://docs.google.com/document/d/15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE/edit"
+      "url": "https://docs.google.com/document/d/15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE/edit",
+      "review_status": "reviewed_and_primarily_approved"
     },
     "manuscript/10-the-empty-year.md": {
       "id": "1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU",
       "name": "Chapter 10 — The Empty Year",
-      "url": "https://docs.google.com/document/d/1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU/edit"
+      "url": "https://docs.google.com/document/d/1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU/edit",
+      "review_status": "reviewed_and_primarily_approved"
     },
     "manuscript/11-margarets-book.md": {
       "id": "1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY",
       "name": "Chapter 11 — Margaret’s Book",
-      "url": "https://docs.google.com/document/d/1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY/edit"
+      "url": "https://docs.google.com/document/d/1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY/edit",
+      "review_status": "reviewed_and_primarily_approved"
     },
     "manuscript/12-the-name.md": {
       "id": "1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo",
       "name": "Chapter 12 — The Name",
-      "url": "https://docs.google.com/document/d/1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo/edit"
+      "url": "https://docs.google.com/document/d/1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo/edit",
+      "review_status": "reviewed_and_primarily_approved"
     }
   },
   "docs": {
@@ -241,15 +246,15 @@
     },
     "canon/canon-v1.md": {
       "id": "1dYZKzh2r0HH0Gyj9iDrnOu3Z2JeuJ1Pzoi1rl6przns",
-      "name": "REVENUE — Canon v1 (Reconciled Working Copy — Chapter 13 Provisional)",
+      "name": "REVENUE — Canon v1 (Reconciled Working Copy)",
       "url": "https://docs.google.com/document/d/1dYZKzh2r0HH0Gyj9iDrnOu3Z2JeuJ1Pzoi1rl6przns/edit",
-      "status": "export_verified_normalized_text_after_currency_repair"
+      "status": "post_status_export_verified_normalized_text_after_currency_repair"
     },
     "docs/period-audit.md": {
       "id": "1M_F2NdA2bfEXy5Q-H6ck-Z_fz8bdWtAT3GaqWVp02YY",
       "name": "REVENUE — Period & Historical Audit (Reconciled Working Copy — Chapter 13 Provisional)",
       "url": "https://docs.google.com/document/d/1M_F2NdA2bfEXy5Q-H6ck-Z_fz8bdWtAT3GaqWVp02YY/edit",
-      "status": "export_verified_normalized_text"
+      "status": "post_status_export_verified_normalized_text"
     }
   },
   "pending_reconciled_working_docs": {},
@@ -281,9 +286,16 @@
     },
     "manuscript/13-johnson-city.md": {
       "id": "1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o",
-      "name": "REVENUE — Chapter 13: Johnson City (Unapproved Author Review)",
+      "name": "REVENUE — Chapter 13: Johnson City (Reviewed — Primarily Approved)",
       "url": "https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit",
-      "status": "unapproved_export_verified_text_and_paragraphs"
+      "status": "reviewed_and_primarily_approved_research_open",
+      "verification": "post_status_export_matches_prior_body_paragraphs_and_italics"
     }
+  },
+  "historical_chapters_01_12_tts": {
+    "id": "1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O",
+    "name": "REVENUE — Chapters 1–12 Review TTS Script (Historical Pre-Approval).txt",
+    "url": "https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view",
+    "status": "historical_pre_approval_stale_spoken_status"
   }
 }
