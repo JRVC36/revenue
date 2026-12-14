@@ -394,29 +394,31 @@ mountain novel, so I need the plumbing:
 
 `MINOR` for the plot, `MAJOR` for the last sentence of Matthew's arc.
 
-### R-20 — How did a storekeeper's day book get to be evidence, in 1879?
+### R-20 — Tyler's books, evidence, and Parcel A; R-22 route selected
 
-**Why it exists now:** Q-8 was ruled as *Tyler is a creditor, not a traitor; the book is taken and his own
-protest authenticates it* (canon R-11). That is a mechanism, and mechanisms are the one place this book is
-not allowed to be loose. What I need back:
+The accepted story event is that Tyler, a creditor rather than a traitor, produces his books and writes
+a protest. **R-22** selects a January collector-channel summons and permits a dated receipt recording a
+fictional ten-day interval. It does not establish that the protest authenticates the books or that an
+agent could unilaterally take them. The enacted 1876 transfer assigned the supervisors' relevant §3163
+powers to district collectors, not agents; the 1879 *Internal-Revenue Manual*, p. 8, directs an agent
+to apply to the proper collector. The March 1879 amendments and their possible application to the later
+re-impoundment are a separate question.
 
-* In a WDNC internal-revenue matter 1879–82, was a third party's book reached by **subpoena duces tecum**
-  from the court, by **seizure under a commissioner's warrant**, or only by producing witness + book
-  together? If you can find one docket entry or one newspaper account of a seizure of papers, that is
-  enough to draft the scene from.
-* **North Carolina law on books of account** in this period — the state's courts were famously restrictive
-  about a trader charging himself from his own book; what made a day book admissible against a third party
-  (entry in the regular course, no interest in the event, the keeper called to swear to it)?
-* What a protest over seized papers looked like: to whom was it addressed (the judge, the marshal, the
-  District Attorney), and would a clerk's refusal to return the book have been an actionable matter at all in
-  a mountain county, or a letter that simply went unanswered?
-* While there: whether the store could be compelled to produce a **copy** rather than the original, because
-  if the original leaves Tyler's desk for a term, Act Two has a hole in it and I want to decide that on
-  purpose rather than find it in proofreading.
+**Still open:** W.D.N.C. form; temporary custody and return; Tyler's protest and its legal effect;
+copying, certification and admissibility; the March 4 subpoena or other process and any qualifying
+§3173 trigger; and amendment of a claim against Joshua's separate tract. A skipped Folio 114 is a clue,
+not proof of fraud. Contiguity alone does not establish forfeiture of an entire adjacent tract. See
+[Period Audit Gates 1–2](period-audit.md), with primary and case citations, and the
+[Drive research snapshot](drive-snapshots/research-gaps-and-questions.md).
 
-**What I will do if it cannot be found:** demote the exhibit to testimony — Tyler reads the entry aloud from
-his own desk, which is dramatically weaker (no object in the room) but legally safe, and I would log the
-change here so the trial chapter's staging reflects it.
+### Act Two Gate 1 — separate land and goods proceedings
+
+The author's selected land-only notice does not make the land safe or decide the case. Section 3460's
+$250 costs bond is for a distinct qualifying goods process, conditional on statutory scope and an
+appraisal at $500 or less; it does not establish a land bond or two freeholder sureties. The exact local
+land-claim form and any separate security, appraisal, sale timing, and authority for destruction of the
+tubs remain open. The Chapter 9 draft leaves a statement with a clerk and stages no sale. See
+[Period Audit Gate 1](period-audit.md) and the [Statesville checkpoint](statesville-land-claim-research.md).
 
 ## 3. Questions: direction, characters, style, voice
 

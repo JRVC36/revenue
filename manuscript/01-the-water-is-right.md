@@ -2,27 +2,27 @@
 
 ## Chapter 1: The Water Is Right
 
-A wet plank cracked down at the footbridge. Fog still hung thick on Elk Cove Creek. Right behind the crack came a boy’s shout, then iron mule shoes scraping slick oak.
+A wet plank cracked down at the footbridge. Fog still hung thick on Elk Cove Creek. A boy shouted. Iron shoes scraped the slick oak.
 
-Joshua Brennan dropped the iron bar at his dam gate. Snatching a six-foot ash pry-pole off the porch pegs, he ran down the rocky bank through the rhododendron.
+Joshua Brennan dropped the iron bar at his dam gate, snatched a six-foot ash pry-pole off the porch pegs, and ran down the rocky bank through the rhododendron.
 
-Thirty yards below the stopped waterwheel, the narrow log bridge crossed his race ditch without a rail. Two pack animals had come up the cart road from the lower forty acres where Joshua’s younger brother Jacob lived with his wife Margaret and the two boys raised under their roof. Caleb, the elder boy at twenty-one, had led his father’s steady brown mare safe across the wet puncheons. Close behind him stood nineteen-year-old Matthew. Boots sliding in the mud, Matthew hauled backward with both fists on the halter rope of his young bay mule.
+Thirty yards below the stopped waterwheel, the narrow log bridge crossed his race ditch without a rail. Two animals had come up the cart road from the lower forty, where Joshua’s younger brother Jacob lived with his wife, Margaret, and the two boys they raised. Caleb, the elder at twenty-one, had led his father’s brown mare safely across the wet puncheons. Behind him, nineteen-year-old Matthew hauled on the halter of his young bay mule, boots slipping in the mud.
 
-The green mule had shied at the white spill of creek water. Both hind hooves hung off the downstream edge above six feet of jagged slate. Four bushels of shelled corn lashed across the packsaddle, more than two hundred pounds of dry grain, dragged its hindquarters sideways. Front shoes gouged white splinters out of the wet oak. Its belly sank hard onto the logs.
+The mule had shied at the white spill of creek water. Both hind hooves hung over the downstream edge, six feet above jagged slate. The weight of four bushels—more than two hundred pounds of shelled corn—dragged its hindquarters sideways. Its front shoes gouged white splinters from the wet oak. Its belly sank hard onto the logs.
 
-“Hold his head up!” Matthew shouted from the bank. “Don’t let him roll in that ditch, Uncle Joshua—I still owe twelve dollars on his half down at Hoss Tyler’s store!”
+“Hold his head up!” Matthew shouted from the bank. “Don’t let him roll in that ditch, Uncle Joshua—I still owe twelve dollars on my half of that mule at Hoss Tyler’s!”
 
-Caleb wasted no breath answering his brother. Dropping the brown mare’s rein, he jumped straight off the bank into knee-deep icy water below the bridge.
+Caleb dropped the brown mare’s rein and jumped into the knee-deep icy water below the bridge.
 
-Cold spray splashed to Caleb’s belt. Planting both boots on the slick bottom slates, he braced one broad shoulder square under the mule’s trembling hip so the hind legs could not snap against the stone wall. Up on the planks Joshua jammed the heavy ash pole under the girth strap. He threw his fifty-year-old weight across the butt end. Oak fibers groaned, holding the load an inch clear of the drop.
+Cold spray reached Caleb’s belt. He planted both boots on the slick bottom slates and braced a shoulder under the mule’s trembling hip, keeping its hind legs from striking the stone wall. Up on the planks Joshua jammed the heavy ash pole under the girth strap. He threw his weight across the butt end. Oak fibers groaned, holding the load an inch clear of the drop.
 
 “Cut the bark tie on the off side,” Joshua told Caleb. “Leave the saddle.”
 
-Caleb kept his shoulder tight against the heaving flank. Drawing his shut clasp knife from his pocket, he opened the blade with his teeth and sliced upward through the twisted hickory bark holding the lower sacks. Two two-bushel tow bags dropped onto dry gravel beside the ditch. Neither seam split. Freed of over a hundred pounds on the low side, the bay mule lunged forward at Joshua’s heave, caught level oak under both hind shoes, and scrambled trembling onto firm ground beside the mill sill.
+Caleb kept his shoulder tight against the heaving flank. He drew his clasp knife from his pocket, opened the blade with his teeth, and cut the twisted hickory tie holding the lower sacks. The two tow sacks, each holding two bushels, dropped onto dry gravel beside the ditch. Neither seam split. With more than a hundred pounds off the low side, the mule lunged forward at Joshua’s heave, caught level oak under both hind shoes, and scrambled trembling onto firm ground beside the mill sill.
 
-Matthew let out his breath and wiped wet hair from his eyes. Hurrying to the gravel bank, he pinched both fallen tow sacks along the bottom corners to make sure none of the grain had spilled in the mud.
+Matthew wiped wet hair from his eyes and pinched the bottom corners of both fallen sacks to see whether any grain had spilled in the mud.
 
-Caleb climbed out of the race ditch. Dark creek water streamed from his trouser cuffs. Before touching the corn, he walked quietly to the bay mule’s hip and lifted the leather strap where a skipped buckle hole had rubbed raw red skin above the hock during the scramble. He drew the tongue one notch tighter and tucked the strap end.
+Caleb climbed out of the race ditch. Dark creek water streamed from his trouser cuffs. Before touching the corn, he walked to the mule’s hip and lifted the leather strap where a skipped buckle hole had rubbed the skin raw above the hock during the scramble. He drew the tongue one notch tighter and tucked the strap end.
 
 “Should’ve let the old mare lead him close,” Matthew muttered, heaving one sack onto the mill porch. “Water’s loud after midnight.”
 

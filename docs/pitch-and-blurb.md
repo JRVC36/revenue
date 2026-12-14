@@ -1,44 +1,24 @@
 # Pitch & Blurb — *REVENUE*
 
-**Status: v1 — the pitch is written to the Style Guide's §1 test (genre promise stated in the pitch
-itself, a named protagonist with a want, other characters with their own intentions), and it is honest
-about the fact that the book is not yet drafted. Do not send this anywhere until the manuscript exists;
-send it to the author now.**
+**Status:** Working positioning, not a query-ready package. Act One and Chapters 9–12 are drafted;
+Chapters 9–12 await author review and the novel is unfinished. Legal outcomes remain claims or contested
+questions; the original pitch is preserved in Git history and the Drive version in `docs/drive-snapshots/`.
 
 ---
 
 ## 1. The one line
 
-**In the mountains of North Carolina, 1878, the only acreage in the hollow that no creditor can reach
-belongs to a man's wife — and that is exactly where the still stands.**
+In 1878 western North Carolina, a miller sends water across a boundary to save his brother's still; when the federal case follows that water toward the land, a married woman's deed and a missing ledger page become the papers her family must rely on in court.
 
 ## 2. The paragraph (back-cover length)
 
-> The tax is ninety cents on the proof gallon. In Jacob Brennan's reckoning, sixteen bushels of corn
-> might make twenty gallons of whiskey, worth twelve dollars and fifty cents in goods at the store.
-> Counted at exactly a hundred proof, the tax on it would be eighteen dollars. That is the whole book
-> in arithmetic.
+> *The tax is ninety cents on the proof gallon, but in Elk Cove it is the water that decides the day.*
 >
-> Jacob Brennan is the younger brother and owns no land, so the still sits on the only ground in the cove his
-> debts cannot touch: forty acres his wife holds in her own name, inherited from her father, beyond the reach
-> of any merchant under the state constitution of 1868. It is also why he cannot register. A bond required an
-> owner in fee free of every lien, or the written consent of every lienholder, and the only unencumbered
-> dirt in the hollow belonged to a married woman who never asked for the privilege.
+> *A drought leaves Jacob Brennan's still running hot. His brother Joshua can keep his millpond for bread corn and a November mortgage payment, or send water down split-chestnut troughs across the boundary to save the run. He chooses the water — and gives revenue agent William Parrish a physical link he may use to argue that the neighboring, mortgaged farm is connected to the still.*
 >
-> When a revenue agent arrives with a list and a ledger, the cove does what it has always done: it does not
-> know. The trick does not work on Margaret Brennan, because the ground the still stands on is hers, and an
-> owner forfeits her land whether she knew or not. Nor does it work on Joshua, the elder brother who
-> inherited the farm next door and mortgaged it — the government intends to reach his acreage too, by
-> arguing that two places watered by one stream are one place. Joshua walked over the Tennessee line in 1862
-> to fight for the United States — the same summer Congress enacted the liquor tax to pay his army — and came
-> home in 1865 to a mortgaged mill; he keeps the peace by keeping the books, and pays off the note in
-> installments he never explains. Matthew, nineteen, wants out, and the government's own informer law
-> quietly stopped paying informers six years before he was asked, which he will learn after he has learned
-> everything.
+> *The barn stands on Margaret Brennan's forty acres, held in her own name. At Hoss Tyler's store, debts and favors sit in a day book; when the government later cites the record, a missing folio raises a different question: what the ledger shows, what the official transcript leaves out, and whether the land claim can reach the ground beneath the barn.*
 >
-> By the time a barn burns, the question is not who owed the tax. It is what Margaret knew, what Joshua
-> permitted, and whether a woman with a deed her husband cannot sign can make the United States answer to
-> her in a courtroom three counties down the mountain.
+> *As a family moves toward a distant court, ordinary choices — water, credit, a written protest, a road — become evidence. REVENUE is literary historical fiction about property, paperwork, and the cost of a silence shared too long.*
 
 ## 3. Genre promise (Guide §1: "quiet literary realism" is not a promise)
 
@@ -49,9 +29,8 @@ Not a feud saga; not a moonshine adventure; nobody wins a shoot-out.
 - **Length:** 85,000–100,000 words, 4 acts (the outline's 3 acts split at the barn fire), **28 chapters**
   (8 / 9 / 11) plus three printed documents at the end, 4–7 scenes each — `canon/canon-v1.md` §12.
 - **Timeline:** summer 1878 → **November 1881**, in **`Cranberry Township, Mitchell County`** (above Cranberry
-  Forge and Elk Park, R-15), on the real court calendar (R-13): Jacob is convicted at Statesville at the term
-  that opened 21 April 1879 and released on the two years on 21 April 1881; his nephew is tried at the term
-  that opened 17 October 1881, and the book's last page is seven months before the rails reach Elk Park. The
+  Forge and Elk Park, R-15), on the real court calendar (R-13): Jacob is convicted in the story on 21 April 1879 and released on 21 April 1881; his nephew is tried on
+  17 October 1881. The court dates and sentencing are story choices, not verified actual sittings or an automatic release; and the book's last page is seven months before the rails reach Elk Park. The
   railroad is four acts of approach and one withheld picture: powder heard off a ridge at the opening, powder
   heard off the state-line ridge at the close, and **no train on the page at any date** — in June 1882 the
   rails reached Elk Park, a mile from the Forge and seven months past the last sentence of this book.
@@ -59,7 +38,7 @@ Not a feud saga; not a moonshine adventure; nobody wins a shoot-out.
 
 ## 4. Shelling out
 
-Two real neighbors, both to be confirmed with the author before any query:
+Historical and tonal reference points, not validated current sales comps; confirm any comparisons before a query:
 
 | Use | Why | How to say it |
 |---|---|---|
@@ -72,15 +51,7 @@ are charming. They are right about the arithmetic.
 
 ## 5. Blurb (for the title page, if the author ever wants one)
 
-> **Ninety cents on the proof gallon.**
->
-> In 1878, in a cove of western North Carolina with a name nobody outside it can spell, the whiskey tax
-> is not a grievance. It is weather. Then a young agent from the Treasury arrives with a list, and the
-> old law that everyone in the hollow has been hiding behind turns out to be the one that takes the farm:
-> the land itself pays for the still, whether the owner consents or not.
->
-> *REVENUE* is a novel about a family that survives by not knowing, and the year that not knowing
-> stopped being a defense.
+> *Ninety cents on the proof gallon. In 1878, in a North Carolina cove above the Tennessee line, a miller sends water across a boundary to save his brother's whiskey run. The choice carries a cost in corn, debt, and land. When a revenue agent builds a case from the road and the store ledger, Margaret Brennan's deed and a missing folio put the government's claim to the test. REVENUE is a literary historical novel about a family bound by silence and the papers that may speak for it.*
 
 ## 6. The sentence that must survive into the finished book
 
@@ -93,7 +64,7 @@ chapter is wrong, not the line.
 
 ## 7. `OPEN` items this file depends on
 
-None remaining for the pitch: Margaret's estate is **RULED → R-7** (married woman's separate estate in fee
+For the story, Margaret's estate is **RULED → R-7** (married woman's separate estate in fee
 under NC Const. 1868 Art. X §6, not dower); court and term calendar **RULED → R-13** (Statesville, 21 Apr 1879
 and 17 Oct 1881); county **RULED → R-15** (`Cranberry Township, Mitchell County`, above Cranberry Forge and
-Elk Park — three county lines down the mountain to Iredell).
+Elk Park — three county lines down the mountain to Iredell). The exact land-claim outcome, local filing, book custody, and the protest’s evidentiary effect remain open; no automatic forfeiture is asserted.

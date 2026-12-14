@@ -1,5 +1,10 @@
 # Act One Style Audit & Line-Edit Report (Chapters 1–8)
 
+> **Historical audit:** The counts and line-edit examples below describe an earlier eight-chapter pass,
+> not the current twelve-chapter draft. Chapters 1 and 8 now include the newer Drive text. R-22 selects
+> a collector-channel January summons as a story choice; Chapters 3, 4, 6, and 7 retain legal-language
+> passages for later separate review. See `docs/period-audit.md` and the preserved Drive style-audit snapshot.
+
 **Scope:** Complete prose-level line edit and historical-fiction style audit of Act One (`manuscript/01-the-water-is-right.md` through `manuscript/08-the-cold-still.md` — `31,878` total words; `23,966` narration words).
 
 **Governing Constraints:** `canon/canon-v1.md` (`R-1…R-20`), `docs/author-style-guide.md`, `docs/bibles/vocabulary-tone-bible.md`, and standing house craft/ecology rules (plain visual English, concrete physical action early, cove ecology free of shaded-stream alder stands, in-scene physical scale on first touch, strict single-POV restraint with interiority only when alone, zero eye dialect).
@@ -88,7 +93,7 @@
 - **[Category A, D & E — Echoes, Modifiers & Starters]** Fixed `Not a line moved round his mouth... wrote two neat lines` (`His mouth did not stir. Dipping one steel pen shallow in the pewter stand, he wrote two short lines...`); cut `Harper asked quietly`, `Parrish said evenly`, `spat clean over` (`spat past`), `stacked neat` (`stacked dry`), `sending the warm smell... clean across`, `rested flat`, `clean blotter` (`white blotter`), and smoothed the closing `He` chain in the mill-lot stable beat.
 
 #### Flagged Questions / Checkpoints
-- None. Preserved all statutory citations (`Rev. Stat. §§ 3152, 3163, 3258, 3262, 3266, 3281`, `19 Stat. 152` abolition of Supervisors, `20 Aug 1878` Raum cutoff, `21 Apr 1879` Statesville docket, and Collector Mott / Judge Dick on paper/title only per `R-13`).
+- **Legal checkpoint:** The enacted 1876 transfer did not give agents a general §3163 book-summons power. Chapter 3's wording requires a later manuscript beat; the term and real-official constraints remain separate continuity anchors.
 
 #### Running Style Notes
 - **Preserved:** Squire Wiseman's mid-stream epigram (`“Hard thing to hide a bottom meadow under laurel.”`) and Harper's understated twenty-year neighbor code on Ledger hill.
@@ -148,7 +153,7 @@
 - **[Category E — Consecutive Paragraph Starters & Inversions]** Varied four consecutive `Matthew` paragraph openings on the store porch (`Matthew swung down...` / `The boy stepped sideways...` / `His eyes dropped...` / `Both boots stopped dead...`); restored SVO order in `He lashed Hoss Tyler’s two calfskin ledgers tight across the horse’s loins` and `Four sets of iron shoes backed clear of the rail and wheeled south...`; cut nine redundant `flat`/`neat`/`clean`/`evenly`/`quietly`/`very` modifiers while **retaining** `“Revenue officers, Mister Carson,” he said quietly` (where Parrish's drop in volume is the beat itself, setting up Kerr's single canonical `"revenuer"` line per `R-17`).
 
 #### Flagged Questions / Checkpoints
-- None. Preserved the single Act One / novel-wide deployment of `"revenuer"` / `"revenuers"` (`R-17`), the `19 Stat. 152` transfer of `§ 3163` book-inspection authority, and Kerr's `109` stem reading at `56°F` = `104 proof` (`3.12` proof gallons).
+- **Legal checkpoint:** R-22 selects the collector-channel summons and Tyler's production of the books for January; any ten-day receipt interval is fictional. Chapter 6 still needs a later manuscript pass. Local form, custody, return, authentication, admissibility, and March re-impoundment remain open. Preserve the `revenuer` register and Kerr's hydrometer reading as separate story details.
 
 #### Running Style Notes
 - **Preserved:** Tactile hydrometer physics (`The weighted bulb sank. Twice it bobbed, then settled dead still in the clear liquor.`) and Matthew's three untraded muskrat pelts hanging from his saddle-strings on the ride home.
@@ -208,7 +213,7 @@
 
 ### 2. Strongest Stylistic Qualities Preserved in Act One
 1. **In-Scene Physical & Economic Grounding (`canon §8.8`):** Weights, measures, proof readings, and 1878 sums never feel like research notes because they live in muscle and household arithmetic — `six silver dollars` measured as `eight full days` of ten-hour axe sweat at `75¢/day` (Ch. 1), a `66-ft` Gunter's chain sized against a barn lot vs. Hendrick's `100-ft` spring-steel ribbon (Ch. 2), a `$25` retail liquor stamp weighed as `five full weeks` of wages (Ch. 6), and Margaret's `40¢` shawl priced as `two dozen autumn eggs` or half a winter day at the wheel (Ch. 8).
-2. **Procedural & Material Authority:** The millwheel wedge and split-chestnut trough hydraulics (Ch. 1), magnetite pulling the dipping needle forty degrees downward (Ch. 2), Kerr's Tralles hydrometer stem settling at `109` in `56°F` spirit for `104` true proof (Ch. 6), and Parrish's two-step `§ 3163` book examination followed by the Marshal's `Folio 114` *subpoena duces tecum* (Chs. 6–7) create inexorable legal tragedy without melodrama.
+2. **Procedural & Material Detail:** The wheel wedge, trough hydraulics, magnetite, and hydrometer make work tangible. The January collector-channel summons is the selected story route, not a verified local procedure; the custody, protest, authentication, and March subpoena remain open research gates.
 3. **Distinct Four-Way Lexical Register (`R-17`) Without Eye Dialect:** Mountain neighbors, county officials, Hoss Tyler, and federal officers sound unmistakably distinct through cadence, syntax, and noun choice (`blockade whiskey` in county/store speech vs. work-verbs among the Brennans vs. Parrish's `illicit distiller`, with zero apostrophe-dropped eye dialect).
 4. **Bimodal Sentence Cadence:** Across all eight chapters, periodic sentences of physical labor and statutory consequence (`25–42` words) break cleanly against short declarative hammer-strokes (`“No,” Joshua said.` / `Joshua kept silent.` / `Both boots stopped dead on the frosty boards.`), maintaining a narration median of `11.75` words and `1.39` syllables/word.
 

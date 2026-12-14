@@ -37,8 +37,7 @@ the rest.
 
 Other levies in the same system (`VERIFIED`): **Retail Liquor Dealer special tax = $25.00 annually**
 (`Rev. Stat. §§ 3239, 3244`), requiring a posted special-tax stamp above any counter selling or trading
-distilled spirits in quantities under five wine gallons (the predicate of Parrish's `§ 3453` / `§ 3163`
-entry at Hoss Tyler's store in Ch. 6); storekeeper-gauger subsistence (`$4–$5/day` on bonded cistern
+distilled spirits in quantities under five wine gallons (background to the store scene; the basis for Parrish's entry and removal of books in Ch. 6 remains a research question); storekeeper-gauger subsistence (`$4–$5/day` on bonded cistern
 rooms); and Collector's, Revenue Agent's, and Gauger's separate returns.
 
 ## 2. The law that actually bites (R-3)
@@ -82,15 +81,13 @@ should be, underneath, about who saw what and whether they said a word about it.
   Grant in August 1876; he stayed through April 1883, and NC accounts credit him with both the
   crackdown on western NC stills beginning **1878** (following the **20 August 1878** amnesty cutoff;
   the contemporaneous press term is a "moonshine war") and, later, relaxing prosecutions.
-- **Supervisors of internal revenue abolished 15 August 1876 (`19 Stat. 152`, `VERIFIED`).** Congress
-  abolished the ten District Supervisors two years *before* our novel opens and transferred their full
-  statutory powers under **`Rev. Stat. § 3163`** (entering premises where taxable articles are kept,
-  compelling production of merchants' day books, ledgers, and freight accounts) directly to **Internal
-  Revenue Agents** commissioned by the Commissioner at Washington under **`Rev. Stat. § 3152`**. Never
-  refer to an active "Supervisor" in 1878–81; Parrish acts as a `§ 3152` Revenue Agent exercising
-  transferred `§ 3163` book-examination authority, working alongside Sixth-District Collector **Dr. John
-  James Mott** at Statesville (`1872–1882`). *(Do not confuse the 1876 abolition of Supervisors with the
-  later 1883 Pendleton Civil Service Act.)*
+- **Supervisors abolished 15 August 1876 (`19 Stat. 152`).** The enacted transfer placed the
+  supervisors' §3163 transfer/suspension power with the Commissioner and their other §3163 powers and
+  duties with district collectors, **not revenue agents**. The 1879 *Internal-Revenue Manual*, p. 8,
+  directs an agent to apply to the proper collector for a summons. R-22 selects a collector-channel
+  January route for the story; no local custody form or evidentiary result is thereby established.
+  Chapters 3, 6, and 7 retain earlier language requiring separate manuscript passes. See period audit
+  Gate 2. *(Do not confuse the 1876 abolition with the later 1883 Pendleton Act.)*
 - **Assessors, collectors, inspectors, gaugers, deputy collectors.** **Deputy marshals** were hired by
   the U.S. Marshal for the district, often paid per prisoner — which is why a raiding party looks like
   hired men, and why a "posse" is not a militia.

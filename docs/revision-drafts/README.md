@@ -1,10 +1,10 @@
 # Review notes: query and Chapter 1
 
-These are **alternatives for author review**, not replacements for the existing query or manuscript. Neither the Drive documents nor the compiled manuscript have been changed.
+These are **alternatives for author review**, not replacements for the original query or the current Chapter 1. The separate review compilation includes the main chapter, not this lean alternative; Chapters 9–12 await author review.
 
 ## Baseline and size
 
-The Chapter 1 revision uses the newer Drive document *Chapter 01 — The Water Is Right* (`1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg`). Its opening rescue differs from the local chapter; the remaining prose matched in the comparison, aside from scene-break formatting. The Drive text was exported to `google_drive/Chapter 01 — The Water Is Right` for the comparison.
+The Chapter 1 revision uses the newer Drive document *Chapter 01 — The Water Is Right* (`1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg`). At the original comparison its opening differed from the local chapter; that Drive opening has since been reconciled into `manuscript/01-the-water-is-right.md`. The lean review version remains a separate unapproved alternative.
 
 | Version | Whitespace-separated words, including heading and scene breaks |
 | --- | ---: |

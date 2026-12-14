@@ -3,7 +3,7 @@
 **A novel. Western North Carolina, 1878–1881.** The whiskey tax at ninety cents on the proof gallon, and
 the law that takes the land underneath the still. A railroad is coming the whole time and never shows up.
 
-Status: **Act One complete and line-edited** (`manuscript/01..08.md`); its blueprint is in `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–12, `manuscript/09-the-term-1879.md` through `manuscript/12-the-name.md`, are complete drafts awaiting author review; historical research gates remain open. The rest of Act Two's prose has not been drafted. Git is canonical and project documents are mirrored to Google Drive, subject to the sync caution below. Working title `REVENUE`; the subtitle is working.
+Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–12 are drafts awaiting author review; historical research gates remain open. The rest of Act Two's prose has not been drafted. Git is the working source, but the Drive reconciliation is **partially complete**; see [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
 
 ---
 
@@ -30,6 +30,12 @@ docs/
   period-audit.md                 verification ledger: every year, law, and object the book prints
   pitch-and-blurb.md              one line, paragraph, genre promise, blurb
   beta-reader-note.md             the one-page questionnaire sent with partials
+  query-letter.md                 original query draft (not submission-ready)
+  revision-drafts/                separate query, lean Chapter 1, and author-review notes
+  statesville-land-claim-research.md   provisional Chapter 9 research checkpoint
+  drive-sync-status.md            current mirrored items, limitations, and pending uploads
+  drive-snapshots/                preserved references from earlier native Drive Docs
+  six-phase-editorial-report.md   historical eight-chapter evaluation
   bibles/
     character-bible.md            who wants what, what they will not say, and how each of them talks
     historical-context-bible.md   the 1878–82 revenue war, the court, the railroad, what is invented
@@ -42,11 +48,12 @@ tools/
   readability.py                  narration-only sentence and syllable diagnostics
   compile.py                      dist/revenue.md · dist/revenue.html · dist/revenue-audiobook.txt
   drive_stage.py                  dist/drive/{chapters,docs}/*.html staged for Google Docs sync
+  stage_review.py                 label the 12-chapter review compilation and TTS script
   drive-manifest.json             Google Drive folder & Doc IDs mirrored under Drive/Books/Revenue
   sample/                         the fixture the tools are tested against (deliberately dirty)
 tests/                            standard-library regression checks for production tools
-dist/                             compiled outputs — gitignored (mirrored to Drive/Books/Revenue)
-google_drive/                     raw text exports of the four Drive docs — gitignored, not editable
+dist/                             generated builds — gitignored; selected copies are shared on Drive
+google_drive/                     raw Drive exports — gitignored, not editable
 ```
 
 ## Commands
@@ -58,24 +65,34 @@ python3 tools/check.py --all                # sweep the outline and the gap list
 python3 tools/readability.py                # per-chapter rhythm report (dialogue is not scored)
 python3 tools/compile.py                    # build dist/ (md + typeset html + TTS script)
 python3 tools/drive_stage.py                # stage individual chapters & docs HTML for Drive sync
+python3 tools/stage_review.py               # label current 12-chapter review compilation and TTS
 python3 -m unittest discover -s tests -v    # production-tool regression tests
 python3 tools/compile.py --src tools/sample --out /tmp/dist   # dry run against the fixture
 ```
 
-No third-party packages, Python 3.9 standard library only. **Git remains canonical** (`canon/`, `docs/`, `manuscript/`); after every committed change, staged HTML and compiled outputs are mirrored in place to `Drive/Books/Revenue` (`Manuscript Chapters`, `Canon & Docs`, and top-level `REVENUE — Manuscript (Compiled)`) using the persistent IDs in `tools/drive-manifest.json`, followed by the Google Docs `Georgia` font and reverse-order `[[PAGE_BREAK]]` passes.
+No third-party packages, Python 3.9 standard library only. **Git is the working source** (`canon/`,
+`docs/`, and `manuscript/`). Drive is a sharing and review workspace that may also contain newer edits:
+compare before mirroring, and do not replace a native Doc wholesale merely because it has the same name.
+Google Docs uploads of the compiled HTML require a document-wide Georgia font pass and conversion of the
+`[[PAGE_BREAK]]` markers into real page breaks in reverse index order.
 
-**Drive sync caution (updated 2026-11-03).** The Drive versions of Chapter 8, canon, the period audit,
-the research log, the Act Two outline, and the compiled files contain later legal/notice work not yet
-present in this Git checkout, including Gate 1 and Gate 2 updates and the newer R-22 ledger-summons
-ruling. Drive Chapter 1 also has a revised opening. Do not overwrite these documents wholesale with
-a Git build until those differences are reconciled; the Git Chapter 8 notice and some legal claims are
-superseded in Drive. The Chapter 9 review draft follows the newer Drive land-only notice and outline.
-The Chapter 1 yield corrections were applied selectively to the native Drive Docs, including the compiled
-Google Doc. The Drive TTS text still has the old Chapter 1; a local Git rebuild has the corrected Chapter 1
-but does **not** include the Drive-only Chapter 8 notice or the revised Drive Chapter 1 opening. The manifest
-points to the live compiled files: the previous compiled IDs were in the trash. Chapters 9–12 have
-standalone draft mirrors in the `Manuscript Chapters` folder; the compiled Google Doc and Drive TTS file
-were not replaced.
+### Current Drive sync
+
+- The newer Drive Chapter 1 opening and Chapter 8 land-only notice have been reconciled into Git. The
+  twelve individual chapters are mirrored on Drive. Chapters 9–12 remain **author-review drafts**.
+- A separate [12-chapter author-review compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
+  and [TTS text script](https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view) are
+  available; the earlier eight-chapter compilation and TTS files were not replaced.
+- Original and revised queries, the unapproved lean Chapter 1, review notes, and the provisional
+  Statesville research checkpoint are in [Author Review](https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6).
+- R-22 and Gates 1–2 have been selectively reconciled into the working Git docs alongside the later
+  Chapter 9–12 continuity and sentencing cautions. **Only two of nine reconciled working Docs were uploaded
+  before Drive rate-limited further uploads.** Seven remain pending. Earlier native Docs have sync notices;
+  their retained bodies are not necessarily up to date. See [sync status](docs/drive-sync-status.md) and
+  [the manifest](tools/drive-manifest.json) before any further write.
+- The legal prose in Chapters 3, 4, 6, and 7 still needs separate author-review passes. Local filing,
+  sentencing, ledger custody and evidence, and the extent of any property claim are not verified by the
+  fictional scenes or by R-22.
 
 ## The rulings that govern everything
 
@@ -97,8 +114,8 @@ knows what shape the book is in:
    behind Doe River Gorge, was the rail head in October–November 1881) and a picture would be a symbol, and
    both are refused on purpose.
 6. **R-6 — Joshua is the elder brother and the owner in fee.** He inherited the farm and mortgaged it, so
-   the forfeiture reaches his deed as well as his brother's wife's; an owner in fee is presumed to know, so
-   the man whose whole function is not-knowing is the one man who cannot plead it. Jacob 45, Joshua 50.
+   Parrish threatens his adjoining deed as well as his brother's wife's land. Ownership alone does not
+   establish knowledge or forfeiture of Joshua's whole property. Jacob 45, Joshua 50.
 7. **R-7 — Margaret owns the forty acres the still stands on**, as a married woman's separate estate under
    the 1868 constitution. That is why Jacob put the still there — it is the only ground his creditors cannot
    reach — and why the trial is about her knowledge rather than his debt. It also corrected R-6: the barn is
@@ -117,8 +134,9 @@ knows what shape the book is in:
     is the first of this book's two deaths and the reason the cove's later restraint is restraint. He is "paid"
     by a Treasury order returned uncashed, marked *person unknown*.
 11. **R-11 — Hoss Tyler is a creditor, not a Judas, and Harper is the man who said *don't*.** The day book
-    is taken, not bought, and Tyler's own protest authenticates it; the barn burned in Act Two belongs to the
-    one neighbor who was right in Act One. Being right is not a defense in this book, only a forecast.
+    is produced, not bought, under the R-22 collector-channel story route. Tyler's protest remains an object;
+    its evidentiary effect is unverified. The barn burned in Act Two belongs to the one neighbor who was right
+    in Act One. Being right is not a defense in this book, only a forecast.
 12. **R-12 — The book ends in typography.** Three documents after the last human scene: the agent's 1882
     report (with the boy's name spelled right), a county history with the year wrong by two, and the title page
     of a dime novel about Caleb. No author's note, no apology for accuracy — the verification record stays in
@@ -155,7 +173,7 @@ knows what shape the book is in:
     whiskey`** (wartime blockade carryover, never explained); Parrish speaks the statute (*illicit distiller*);
     and **`moonshiner` / `moonshine` belong strictly to outside print** (newspapers, *E2*, *E3*), never to
     narration or dialogue.
-18. **R-18 — *The Missing Page* (Ch. 15): Parrish puts the *Stowell* "connected premises" trap to Joshua over
+18. **R-18 — *The Missing Page* (Ch. 15): Parrish puts a connected-premises claim to Joshua over
     Tyler's day-book exhibit, and Joshua spots Matthew's omitted folio.** After Harper's barn burns (Ch. 14) —
     with Jacob already serving his two years from the April 1879 Statesville term (R-13) — Parrish turns the
     civil *in rem* libel onto Joshua's mortgaged farm (`Parcel A`: mill, water race, cart road) as *"premises
@@ -163,7 +181,9 @@ knows what shape the book is in:
     Tyler's seized day book (R-11). While answering carefully enough not to hand Parrish a forfeiture
     admission, Joshua — who knows Tyler's foliation from fifteen years of settling mill-toll balances — sees
     the skipped folio number where Matthew's settled store account (`"by order of the agent"`, R-10) was left
-    out of the public exhibit copy. Neither man speaks Matthew's name.
+    out of the public exhibit copy. The omission alone does not prove fraud; admissibility and the reach of
+    the claim remain open. *Stowell* is an 1890 comparator, not a case the characters can cite. Neither man
+    speaks Matthew's name.
 19. **R-19 — *The Deposition* (Ch. 23) & *The Burning* (Ch. 14): Parrish's hired possemen lit Harper's barn
     without orders, and Margaret trades her double-edged fire affidavit for `Elisha Councill`'s name in *E1*.**
     Reconciles Ch. 14 with R-9 and the outline: Caleb's network stores whiskey under William Harper's barn
@@ -191,6 +211,10 @@ knows what shape the book is in:
     does not see who fired. Chapter 17 hands directly into Chapter 18 on **11 December 1880**; Jacob returns
     after his **21 April 1881** release and before the later ambush. These are fictional story dates, not
     verified history; legal, prison, medical, and mortgage research remains open.
+22. **R-22 — January books through the collector.** Parrish applies to the proper collector and Tyler
+    produces the books in response to a collector-channel summons. A ten-day interval is a story detail,
+    not a statutory period; custody, the protest's evidentiary effect, and the March re-impoundment remain
+    open. The Chapter 3, 6, and 7 prose has not yet been revised to implement this ruling.
 
 ## Editing workflow
 

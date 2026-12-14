@@ -1,6 +1,6 @@
 # Character Bible — *REVENUE*
 
-**Status: v1.1 — locked through R-21 & updated post–Act One Style Audit.** Companion to `canon/canon-v1.md` §4. Ages, dates, and relationships are
+**Status: v1.2 — through R-22; January route is a story ruling and evidentiary effects remain open.** Companion to `canon/canon-v1.md` §4. Ages, dates, and relationships are
 recorded there and are authoritative; this file is for interior material — what a person wants, what a
 person will not say, and what their hands do.
 
@@ -191,8 +191,7 @@ kegs caught. She cannot testify to a private instruction outside that exchange. 
 strike `"a boy"` from his Commissioner's report and spell **`Elisha Councill`** (*E1*, R-10/R-12); her account
 helps save him with Washington and puts proof of stored spirits into the federal record against the cove.
 Neither of them calls it a favor. The form and legal effect of her affidavit remain a research gate.
-**The folio he leaves out (*The Missing Page*, ch. 15, R-18):** when he puts the *Stowell* "connected
-premises" question to Joshua over a certified exhibit transcript of Hoss Tyler's seized day book, he omits the
+**The folio he leaves out (*The Missing Page*, ch. 15, R-18):** when he puts the connected-premises question to Joshua over a planned selection from Hoss Tyler's produced day book, he omits the
 single folio carrying Matthew's settled store account (`"by order of the agent"`, R-10/R-11) so an irregular
 pre-allowance payment to an informant never enters the public forfeiture record. Joshua spots the skipped
 folio number in silence.
@@ -204,11 +203,12 @@ precedent: *Burns's file was thinner than mine will be.* That is the only interi
 
 **Notices:** what a man will trade for salt in March versus October; the season's credit and the exact
 moment it goes bad. He is the market inside the barter world, and therefore the hinge.
-**Ruled (canon R-11): he is promoted and he is not bought.** Parrish's first acquisition is not an
-informant, it is **a book** — the day book — and it is taken, not purchased. Tyler's response is the
-mechanism the book needs: he protests the taking in writing, and his protest is what authenticates the
-entries. A creditor protecting his property does the government's work for it, and does it with a straight
-face, because an entry made the day it happened is the difference between a debt and a grudge.
+**Ruled (canon R-11): he is promoted and he is not bought.** The story's key paper is a day book,
+not an informant. Under R-22 Parrish applies to the proper collector and Tyler receives a summons and
+produces the books; the dated receipt's ten-day interval is fictional, not statutory. Tyler's written
+protest is the planned counter-record, not a verified rule of authentication or admissibility. Those
+questions and local custody remain open. A creditor protecting his property does the government's work
+for it, with a straight face.
 **He is paid, which is not the same as corrupt:** the agent settles Matthew's debt with him at par, in coin,
 on the order of the United States. He is the only man in the hollow who collects twice on the same boy — once
 from the family, once from the government's willingness to spend public money to make a paper point.

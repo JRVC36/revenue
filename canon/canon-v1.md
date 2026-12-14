@@ -4,10 +4,13 @@ Single source of truth for *REVENUE*: timeline, cast, technical and legal mechan
 and continuity rulings. **When an earlier outline or bible conflicts with a choice that works on the
 page, update this file to match the manuscript** (Style Guide §6.1, Precedence Rule).
 
-**Git/Drive divergence (updated 2026-11-03):** Drive has newer Gate 1 and 2 legal research, the R-22
-ledger-summons ruling, an amended Chapter 8 notice, and a revised Chapter 1 opening not yet reconciled
-into this Git copy. The older Git notice and legal-bond assertions should not be treated as the final
-ruling or mirrored over Drive; see `README.md`.
+**Reconciliation status:** The newer Drive opening of Chapter 1 and land-only notice in Chapter 8 are
+now in `manuscript/`; the earlier local versions remain in Git history. R-22 and the Gate 1/2 research
+below are incorporated from the live Drive documents; preserved reference snapshots are indexed in
+`docs/drive-snapshots/README.md`. Chapters 3, 4, 6, and 7 still contain legal-language passages flagged
+for later separate review; recording a ruling here has not silently rewritten those chapters. The
+historical application of any federal claim to Joshua's separate mill, Margaret's estate, and the
+fictional final outcome remain research questions, not automatic forfeitures.
 
 **Land-claim drafting permission — `AUTHOR` / `INVENT` (2026-10-29):** The author is comfortable
 inventing the small detail of Margaret's land-claim filing. That is fiction, not verified Statesville
@@ -224,19 +227,16 @@ of Jacob's number, because the birth order is load-bearing and the number is not
 What the ruling actually bought, and why it is not a cosmetic fix:
 - **The elder inherited and mortgaged.** Joshua holds the farm in fee, encumbered; Jacob has no land of his
   own at all. ~~so the still goes in **Joshua's** barn~~ **corrected by R-7: the still goes in the barn on
-  Margaret's freehold, adjoining Joshua's ground.** The forfeiture now lands partly on the spine POV's deed
-  (via "connected therewith") and partly on Margaret's — and Joshua is not the man watching the law come
-  for his brother; he is the man the law comes for while it is there.
-- **The knowledge question gets a better target.** *Stowell*: the owner's land is forfeit if he "knowingly
-  has suffered or permitted" the distilling or connived at it. A neighbor's ignorance is plausible; **an
-  owner's is not**, and the owner is the man who keeps every account in the cove. Parrish's sharpest move
-  in Act Two is therefore to stop chasing stills (Jacob is already in federal prison from the April 1879
-  Statesville term, R-13) and put the *Stowell* / "premises connected therewith" question directly to Joshua
-  over Hoss Tyler's seized day-book exhibit (**RULED → R-18**, *The Missing Page*).
-- **The cove's central technique becomes illegal for exactly one man.** "Not knowing" is what the hollow
-  survives on, and it is a legal position — except for an owner in fee with a mortgage, who is *presumed* to
-  know what happens in his own barn. R-4 plus R-6 puts the whole book's thesis inside the POV character's
-  chest, which is what a spine ruling is for.
+  Margaret's freehold, adjoining Joshua's ground.** Parrish later threatens Joshua's deed as connected
+  to the still while the separate claim against Margaret's land remains contested. The extent and legal
+  basis of either forfeiture are not decided by that threat.
+- **The knowledge question gets a better target.** Parrish threatens the adjoining farm and questions
+  Joshua about connected use over Tyler's planned day-book selection (**R-18**). Joshua's ownership or
+  mortgage does not itself prove knowledge or establish forfeiture of his whole tract. *Stowell* is an
+  1890 comparator, not a case a character can cite in the 1879–81 story.
+- **The cove's central technique is tested.** "Not knowing" is how the hollow survives, but Joshua has
+  made physical choices involving the water and road. What those choices establish legally remains open;
+  the story need not turn his ownership into an automatic presumption or verdict.
 - **The bond refusal, stated precisely, once, in Act One.** Distillers had to be owners in fee "free from
   any mortgage, judgment, debt or lien whatsoever," and where a lien existed, **the written consent of every
   lienholder** was required (Act of July 27, 1868, 15 Stat. 125, §8; `LEAD`, already at §5). So the lawful
@@ -437,13 +437,12 @@ a paper with his name on it — a clerk's place, a deputy's start, anything. **G
 
 ---
 
-*R-11 `AUTHOR` (2026-10-26) — both minor men are promoted, and Tyler is neither bought nor a traitor:
-he is a creditor.** The store's day book records the cove because a creditor's book always does. When Parrish
-needs it, nobody betrays anybody: the book is taken in a seizure, **Tyler protests the taking in writing, and
-his own protest is the instrument that puts the entries before the court** — the exhibit is authenticated by
-the man who wants it back. `OPEN` on the mechanism (ask **R-20**: how a day book was compelled or captured in
-a WDNC revenue matter, 1879–82, and whether a merchant's book was evidence of its own contents in a North
-Carolina court then).
+**R-11 `AUTHOR` (2026-10-26) — both minor men are promoted, and Tyler is neither bought nor a traitor:
+he is a creditor.** The store's day books record the cove because a creditor's books do. Under R-22 Parrish
+applies to the proper collector, Tyler receives a collector-channel summons and produces the books, and
+Tyler protests in writing. The protest is an accepted story counter-record, **not a verified rule that it
+self-authenticates the entries**. Local form, custody, return, authentication, and admissibility remain
+`OPEN` (research ask R-20; story ruling R-22).
 
 Consequences, binding:
 - **The only man in the hollow who profits twice on the same boy.** Parrish settles Matthew's debt with Tyler
@@ -762,7 +761,7 @@ onstage party politics).
 
 ---
 
-### R-18 · *The Missing Page* (Ch. 15): Parrish puts the *Stowell* "connected premises" trap to Joshua over Tyler's day-book exhibit, and Joshua spots Matthew's omitted folio
+### R-18 · *The Missing Page* (Ch. 15): Parrish puts a connected-premises claim to Joshua over Tyler's day-book exhibit, and Joshua spots Matthew's omitted folio
 
 `AUTHOR` (2026-10-26), locking Scene Proposal 1 of 3 (`canon §12`, Ch. 15 *The Missing Page*).
 
@@ -771,10 +770,11 @@ onstage party politics).
   (R-13; historical sentencing remains open). What remains open on the docket is the **civil *in rem* libel against the real estate**. Having just
   watched Harper's storage barn burn, Parrish stops chasing copper in the laurel and amends his case toward
   **Joshua's adjoining mortgaged farm (`Parcel A`)** as *"all that lot or tract of land … and premises
-  connected therewith"* (Act of 20 July 1868, 15 Stat. 125; *Stowell*, "knowingly has suffered or permitted"):
+  connected therewith"* (Act of 20 July 1868, 15 Stat. 125):
   the gristmill that ground the meal, the water race, and the cart road running down onto Margaret's forty
   acres (`Parcel B`). Parrish summons Joshua and puts the knowledge question directly to the owner in fee of
-  `Parcel A`.
+  `Parcel A`. *Stowell* dates to 1890 and is a later research comparator, not authority a character
+  can cite in 1879. The claimed reach to the mill, water race, and entire adjoining parcel remains open.
 - **Why the chapter is called *The Missing Page* (`R-9` + `R-10` + `R-11`).** Hoss Tyler's bound day book is
   honest and unaltered (R-11: Tyler wrote `"by order of the agent"` in his own hand the day Parrish settled
   Matthew's store debt in *The Store Debt*). What sits open on Parrish's desk during Joshua's examination is
@@ -784,10 +784,9 @@ onstage party politics).
   admission nor a perjury trap:
   1. Parrish is building a paper bridge across the property line from Margaret's barn (`Parcel B`) to Joshua's
      mortgaged mill (`Parcel A`);
-  2. **One folio number is skipped in Parrish's copied exhibit schedule** — the exact page carrying Matthew's
-     settled store account (`"by order of the agent"`) has been withheld from the public forfeiture transcript
-     so Parrish's pre-allowance settlement with an informant never enters the court file (and never reaches
-     Washington's eyes before R-9's audit).
+  2. **One folio number is skipped in the planned copied selection** — the page carrying Matthew's settled
+     account (`"by order of the agent"`) is absent. Whether the selection is certified or admissible remains
+     unverified. Joshua may suspect a motive, but the gap alone does not establish fraud or concealment.
 - **Silence rule:** Neither Joshua nor Parrish says Matthew's name in the room. Joshua reads the gap in the
   folio sequence the way a miller reads a short weight. Joshua already witnessed the payment in Ch. 7; here he
   sees the omission and may infer its significance. A certified selection's gap alone does not prove fraud, and
@@ -830,8 +829,9 @@ contingent scene proposals in `canon §12`.**
 - **The legal collision at the October 1881 Statesville term (`R-7` + `R-12` + `R-13` + `R-15` + `R-18`).** In
   the rented Statesville courtroom (Judge Robert Paine Dick named on the docket, never voiced per R-13), the
   U.S. Attorney presses the civil *in rem* libel against **Margaret's forty-acre separate estate (`Parcel B`)**
-  under *Dobbins* and *Stowell* ("knowingly has suffered or permitted"), while arguing **Joshua's adjoining
-  mortgaged mill tract (`Parcel A`)** in as *"premises connected therewith"* (R-18).
+  under the applicable revenue statute, while arguing **Joshua's adjoining mortgaged mill tract (`Parcel A`)**
+  in as *"premises connected therewith"* (R-18). *Stowell* is a later research comparator, not available to
+  the characters in 1881; the reach to Joshua's entire tract and any adjudicated outcome remain open.
 - **The burned-courthouse deed and the missing privy examination (`LEAD`: NC statutes & Supreme Court).** Under
   **N.C. Laws 1848–49, ch. 41** (quoted in *Perry v. Stancil*, 237 N.C. 442), a husband could not lease his
   wife's real estate even for a term of years *"except by and with the consent of his wife ... ascertained and
@@ -843,9 +843,9 @@ contingent scene proposals in `canon §12`.**
   1873 Boone courthouse fire**, R-15) and stands on the total absence of any certified privy examination in
   Bakersville giving Jacob or any man a lease, license, or estate in her barn.
 - **Her single spoken sentence — and why `Parcel B` *"remains in contest"* while Joshua still sells (`R-8` +
-  `R-12`).** When the U.S. Attorney asks the *Stowell* knowledge question directly (*forty paces from your
-  kitchen door*), Margaret could clear `Parcel B` outright by testifying that Joshua and Caleb ran the cart road
-  and used the barn without her leave — damning the boy she raised (R-8) and sealing `Parcel A`. She refuses.
+  `R-12`).** When the U.S. Attorney asks a knowledge question directly (*forty paces from your
+  kitchen door*), Margaret faces pressure to testify that Joshua and Caleb used the road and barn without her
+  leave. Whether that would clear `Parcel B` or condemn `Parcel A` is not established. She refuses to name them.
   She answers in **one narrow sentence** — that her husband owned no inch of her father's ground and she never
   went before any clerk to give any man leave upon it — and names nobody. That answer forces a federal-supremacy
   vs. NC-coverture question of law (`whether federal in rem forfeiture can divest a NC feme covert's separate
@@ -892,7 +892,21 @@ prices, or court procedure: the research gates in the outline remain open before
 
 ---
 
-## 12. Chapter map v1 — POV-tagged and dated (R-4, R-5, R-13, R-21)
+### R-22 · January 1879 ledger taking: collector-channel summons and dated receipt
+
+`AUTHOR` (2026-11-02): Preserve the story events that Tyler's day books are taken, he writes his protest,
+the books return, and Joshua later sees Folio 114 omitted from a selection. For **18 January 1879**,
+Parrish applies to the proper collector; Tyler receives a collector-channel summons and produces the
+volumes. A dated receipt may preserve the ten-day story interval, but the interval is **not statutory**.
+The choice is informed by the 1879 *Internal-Revenue Manual*, p. 8; it is not verification of a W.D.N.C.
+form, temporary-custody authority, the protest's legal effect, authentication, or admissibility. The
+4 March re-impoundment, any qualifying §3173 trigger, the Chapter 7 U.S. Commissioner's subpoena,
+copying/certification, and exact local practice remain open. Folio 114's omission alone does not prove
+fraud. Chapters 3, 6, and 7 still need later manuscript passes to reflect this ruling.
+
+---
+
+## 12. Chapter map v1 — POV-tagged and dated (R-4, R-5, R-13, R-21, R-22)
 
 Twenty outline beats in, **28 chapters** out, numbered continuously across the book. Renumbered
 2026-10-26 when R-13 fixed the two term dates and moved *The Return* ahead of the surrender: Jacob is out
@@ -909,7 +923,7 @@ this table can be reordered without breaking them.**
 | 3 | The Office | J | The Arrival of the Excise | Parrish opens; calls on the judge, the sheriff, the leading men. Joshua and **Harper both attend** (R-11). |
 | 4 | What a No Costs | J | The Recruitment of Joshua | Parrish asks for names; Joshua refuses; the last page is his own mortgage and the cart road down onto his brother's wife's ground (R-6/R-7). In the same drawer: the keeping-money ledger line (R-8) and his 1865 Knoxville Union discharge paper (R-16), neither explained. |
 | 5 | Keep Making It | J | Jacob Understands + the cove's choice | The cove decides to continue and to not-know, at Joshua's mill. **Harper says *don't*** and is outvoted (R-11). |
-| 6 | Gauger's Work | J | The Standoff Begins | A still in a barn makes the *land* the case (R-3). **Tyler's day book is taken**; the written protest is what will make it evidence (R-11). |
+| 6 | Gauger's Work | J | The Standoff Begins | The still in the barn makes the land a case (R-3). R-22 selects a collector-channel summons and Tyler's production of the books; his protest remains a story event with its legal effect open. The manuscript passage still awaits revision. |
 | 7 | The Store Debt | J | The Temptation | **R-10's three asks in one chapter:** the day-book line, the date, the appointment not given. |
 | 8 | The Cold Still | M | End of Act One | The raid runs on Matthew's day; the still is cold; **Lish Councill is shot behind Harper's barn**; then the notice, naming the property and her interest (R-10/R-7). Ends unanswered. |
 
@@ -1120,7 +1134,8 @@ is carried entirely in correspondence and in handwriting that does not change.
 
 **OLD HOSS TYLER** — **63 in 1878** (b. ~1815), storekeeper at the junction. **RULED Q-8 → R-11: promoted,
 and neither bought nor a traitor — a creditor.** His day book is Act One's most important object and Act
-Three's exhibit, and he authenticates it by protesting its seizure. He is the only man in the hollow paid in
+Three's planned exhibit. He protests in writing, but the protest's evidentiary effect remains open
+(R-20/R-22). He is the only man in the hollow paid in
 coin by the agent's order, on the same boy's account, twice. Runs the closed circuit the book breaks: where a
 jug becomes flour, salt, tobacco, cloth — and where a price, and so a tax, first becomes real. He does not
 betray the cove. He keeps a book.
@@ -1176,29 +1191,33 @@ for distilling in a dwelling-house, or in any shed, yard, or enclosure connected
 Therefore Jacob's placement "the way you'd place a garden" is a **legal choice, not a temperament.**
 It is either a crime of the statute or a declaration of war. Author's ruling needed once, on the page.
 
-**5.4 Forfeiture.** Still, apparatus, liquor, personal property on the premises, the distiller's
-interest in the land, **and** the interest of any person who knowingly suffered, permitted, or connived
-at the business. Seizure is in rem — **the libel names the property, not the man.** `LEAD`
+**5.4 Forfeiture, claim procedure, and sale.** The land-only Chapter 8 notice states a government
+claim, not a judgment that all forty acres are forfeited. The author's selected structure separates the
+§44 land proceeding from any §3460 goods procedure. The latter is conditional on property within its
+scope and appraisal at $500 or less; its $250 costs bond does **not** establish a land-claim bond or a
+two-freeholder requirement. No local land-security rule, appraisal, or April sale has been verified.
+Section 3332 places destruction of covered apparatus after judgment; it does not by itself justify
+staving the tubs during the raid. The exact form of the land claim and the extent of any claim against
+Joshua's separate mill remain `OPEN`. See the Gate 1 and Gate 2 research in `docs/period-audit.md`,
+`docs/statesville-land-claim-research.md`, and the preserved Drive snapshots.
 
 **5.5 Informer pay.** Moieties repealed eff. 1 Aug 1872; shares thereafter at the discretion of the
 Commissioner with the Secretary's approval, capped by regulation (not exceeding one moiety, nor more
 than $5,000 in any case). `LEAD` **Matthew's betrayal is paid, if at all, by a letter from
 Washington.** Do not let Parrish promise him a percentage.
 
-**5.6 Penalties.** Distilling without bond / with intent to defraud: fine $1,000–$5,000 and
-imprisonment 6 months–2 years (Rev. Stat. § 3281; Act of 1875 § 16: up to $5,000 and 2 years;
-forged or fraudulent bond: 1–5 years). `LEAD` **Check Q-5 of the audit:** whether a 2-year sentence is
-attainable in the Western District in 1879 for a first conviction, or whether Jacob needs two counts.
+**5.6 Penalties.** The 1878 printed R.S. §3281 and 1875 Act §16 give different minima for overlapping
+offenses; their relationship in April 1879 and any intervening changes remain `OPEN`. Jacob's two years,
+fine, and release date are fictional story choices, not a verified automatic legal outcome. See
+`docs/statesville-land-claim-research.md`.
 
-**5.7 Enforcement machinery.** Commissioner of Internal Revenue (Raum, from Aug 1876); supervisors of
-internal revenue (**abolished 15 Aug 1876, 19 Stat. 152**, transferring `Rev. Stat. § 3163` book-examination
-and summons powers directly to **internal revenue agents** employed by the Commissioner under **`Rev. Stat.
-§ 3152`** `VERIFIED`); Sixth Collection District of NC collector at Statesville (**Dr. John James Mott**,
-1872–82; appoints deputy collectors under `§ 3148`, never voiced); gaugers; deputy marshals, hired by the
-marshal and paid fees/mileage — the reason a posse looks like mercenaries `LEAD`. Removal of state prosecutions
-to federal court, and *Tennessee v. Davis* (1879), a revenue killing pulled into federal court `LEAD`. Whether
-troops could be called: see "The Army and Moonshiners in the Mountainous South" (Leavenworth thesis,
-ADA284658) `LEAD`.
+**5.7 Enforcement machinery.** Supervisors of internal revenue were abolished by the 15 August 1876
+Act, 19 Stat. 152. The enacted transfer placed their §3163 transfer/suspension power with the
+Commissioner and their other §3163 powers and duties with district collectors, **not revenue agents**.
+The 1879 Manual directs agents to apply to the proper collector for a summons. R-22 selects this route
+for January as a story mechanism, without resolving W.D.N.C. form or custody. The Sixth District collector
+at Statesville is Dr. John James Mott (named, never voiced); gaugers and deputy marshals remain distinct.
+The 4 March re-impoundment, custody, and evidence questions remain open (Gate 2; R-20/R-22).
 
 **5.8 The trade, on the page.** Corn meal kneaded to a stiff dough, soured in the barrel; fermented
 mash ("beer") run off; copper kettle, worm, wooden cooler; the **thump/dunkin' keg** — claimed
@@ -1286,7 +1305,7 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
 | Q-5 | Whose son is Caleb, and why does he call Jacob "Father"? | ✅ RULED 2026-10-26 → **R-8**: Joshua's firstborn, given to Jacob's house in 1862 when Joshua enlisted; raised as Matthew's brother; never stated in the book |
 | Q-6 | What does Parrish pay for, and what does it cost him? (Post-Ring Treasury; no moiety to promise) | ✅ RULED 2026-10-26 → **R-9**: the Bureau audits him; the unsigned order becomes an exhibit in his own defense; the complaint closes without finding and he keeps the office |
 | Q-7 | Matthew's motive, concretely — and does he ever get paid? | ✅ RULED 2026-10-26 → **R-10**: the store, the day, the paper — granted, granted, refused; paid months late by an order returned "person unknown." It also pre-decides half of Q-8 (Tyler's day book is the exhibit) |
-| Q-8 | Promote Hoss Tyler and put Harper in the Act One meeting? | ✅ RULED 2026-10-26 → **R-11**: both promoted; Tyler a creditor, not a Judas — his own protest authenticates the day book; Harper says *don't* at the cove meeting and loses his barn for having been right |
+| Q-8 | Promote Hoss Tyler and put Harper in the Act One meeting? | ✅ RULED 2026-10-26 → **R-11**: both promoted; Tyler a creditor, not a Judas. His protest remains a story object; its evidentiary effect is open (R-20/R-22). Harper says *don't* at the cove meeting and loses his barn for having been right |
 | Q-9 | Frame or no frame for the epilogue? | ✅ RULED 2026-10-26 → **R-12**: diegetic print only, three artifacts (report / county history / dime-novel title page), no author's note, no in-book accuracy apology; title-page date stays 1878–1881 |
 | Q-10 | Which federal court sits where, on what term date, in 1879? | ✅ RULED 2026-10-26 → **R-13**: the Circuit Court at Statesville, terms the 3rd Monday in April and October — Jacob convicted 21 Apr 1879 (released 21 Apr 1881), Caleb tried 17 Oct 1881; Judge Dick named on the docket, never voiced or given invented acts |
 | Q-11 | Is "Whistlers" sourced or invented-and-owned? | ✅ RULED 2026-10-26 → **R-14**: owned as invention, and print-only — the Bureau, the county paper and the dime novel say it; the hollow never does |
@@ -1357,7 +1376,8 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   Cranberry / 3-ft location party). In Ch. 3 (**Thu 10 Oct 1878**), Harper and Joshua see young deputy clerk
   **McKinney** shelving *Deed Book C* and *Deed Book D* in the **1868 brick courthouse** on **Water Street**
   before Parrish (`38`, `Rev. Stat. § 3152`, citing Commissioner Raum's **20 Aug 1878** leniency cutoff, `Act
-  of July 1868 §§ 8, 12, 44`, and `Rev. Stat. § 3163` ledger summons) sets the winter docket for **Monday, 21
+  of July 1868 §§ 8, 12, 44`) sets the winter docket; his Chapter 3 statement about §3163 needs a later
+  correction under R-22. He sets the docket for **Monday, 21
   April 1879** at **Statesville** (`Collector Mott`). In Ch. 4 (**Sat 26 Oct 1878**), Joshua refuses Parrish's
   **$20/month** (`$100` Nov–Mar) detective-voucher offer and connected-premises warning (*Dobbins' Distillery*,
   Jan 1878; `Rev. Stat. §§ 3281, 5440`); inside Joshua's locked walnut table drawer beneath the `$24` pouch lie
@@ -1369,14 +1389,17 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   eldest sons **Luke** and **Nathan**), Harper speaks his single verbatim warning: *“Don’t fire another kettle this
   winter, Jacob, or that man will take the roofs off men that never made a gallon.”* In Ch. 6 (**Sat 18 Jan
   1879**), Sixth-District U.S. Gauger **Arthur Kerr** (Statesville) and hired hostler **Carson** gauge an
-  unstamped 3-gal jug behind Tyler's molasses cask at **`104 proof`** (`3.12` proof gal), and Parrish takes
-  Tyler's two calfskin ledgers (`1861–1871` and `1872–1879`) on a 10-day `§ 3163` receipt returnable **28 Jan**,
-  folding **Hosea Tyler's** witnessed foolscap protest inside the `1872–1879` flyleaf. In Ch. 7 (**Mon 3 – Tue
+  unstamped 3-gal jug behind Tyler's molasses cask at **`104 proof`** (`3.12` proof gal). Under R-22 the
+  intended story route is Parrish's application to the proper collector, Tyler's receipt of a
+  collector-channel summons and production of his two calfskin ledgers, and a dated receipt that may
+  retain the ten-day interval (not statutory). Tyler's witnessed protest remains; the Chapter 6 wording
+  still needs a separate revision. In Ch. 7 (**Mon 3 – Tue
   4 Mar 1879**), unseen in Tyler's back scale-room at `6:10 a.m.`, Joshua witnesses Parrish pay `$19.40` in
   silver (36 halves, 4 quarters, 4 dimes: `19 Dec 1877` **Doctor Garland** night ride `$6.00`, `8 Apr` chilled
   plow point `$1.40`, `10 Aug` bay mule half-share `$12.00`), Tyler write *“Settled in full, nineteen dollars
   and forty cents, fourth of March, eighteen seventy-nine — by order of the agent. Hosea Tyler”* across
-  **`Folio 114`** before a U.S. Commissioner's subpoena re-impounds both ledgers for `21 Apr`, Matthew confirm
+  **`Folio 114`** before the draft's U.S. Commissioner's subpoena re-impounds both ledgers for `21 Apr`
+  (authority unverified; R-20/R-22), Matthew confirm
   `Tue 4 Mar` on a cold still, and Parrish courteously refuse a written appointment paper before the carbine
   shot cracks behind Harper's barn. In Ch. 8 (**Tue 4 Mar 1879**, Margaret POV), Margaret's locked cedar box
   holds her stitched cipher household book, her father's **November 1854 Watauga County deed** (sole copy after
@@ -1386,8 +1409,8 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   on Margaret's objection); Harper's ox-sled brings **Lish Councill (15)** dead under Margaret's white linen
   sheet while Parrish enters **`"one boy, killed running at junction barn"`**; young **Thomas Harper (16)**
   leads Matthew's riderless bay mule home at 4 p.m.; and four cut tacks hold the **Notice of Seizure**
-  (*United States against One Eighty-Gallon Copper Still and Forty Acres of Land*, demanding a **$250
-  cost-bond with two approved freeholder sureties**) on Margaret's barn doorpost naming her `40 acres` for
+  (land only, without the superseded $250/two-freeholder demand) on Margaret's barn doorpost naming her
+  `40 acres` for
   **Statesville, third Monday of April, 1879**.
 - **Parrish's wound.** Hit in arm or leg (outline undecided) — pin side and limb; he is on the page
   afterward holding things differently.
@@ -1500,7 +1523,7 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
 - **2026-10-26 — Scene Proposal 1 of 3 ruled → R-18 (*The Missing Page*, Ch. 15).** After *The Burning* (Ch.
   14) — with Jacob already serving his two years from the April 1879 Statesville term (R-13) — Parrish turns
   the civil *in rem* libel onto Joshua's mortgaged farm (`Parcel A`: mill, water race, cart road) as
-  *"premises connected therewith"* and puts the *Stowell* knowledge question directly to Joshua over a
+  *"premises connected therewith"* and puts the connected-use knowledge question directly to Joshua over a
   certified exhibit transcript copied from Hoss Tyler's seized day book (R-11). Joshua spots the skipped folio
   number where Matthew's settled store account (`"by order of the agent"`, R-10) was omitted from the public
   exhibit copy. Cleaned up the pre-R-11 Caleb-audit shoe-entry cross-reference in §10 and Tyler's hand note in

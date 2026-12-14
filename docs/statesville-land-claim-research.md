@@ -4,7 +4,7 @@
 of an 1879 federal land-forfeiture contest, not the local filing requirements. No 1879 Statesville
 land case, original notice, filing, local rule, or minute book has been inspected. Nothing here
 establishes that Margaret's statement is a legally sufficient or completed filing. This note does
-not supersede the author's rulings or the newer legal research in Drive.
+not supersede the author's rulings or the Gate 1/2 research in `docs/period-audit.md`.
 
 **AUTHOR / INVENT (29 October 2026):** The author is comfortable inventing the small detail of the
 land-claim filing. Treat any such detail as fiction, not evidence of 1879 Statesville practice. This
@@ -34,7 +34,7 @@ or ledger-evidence research gates, or decide the land case.
    not “two freeholders.” This is not evidence of the required bond or deadline for Margaret's land.
    It also does not prove that no other security or cost rule could apply to a land case. The author
    has ruled that the former $250/two-freeholder demand does not attach to Margaret's land claim;
-   a qualifying goods claim, if any, is separate from the land-only notice in the newer Drive Chapter 8.
+   a qualifying goods claim, if any, is separate from the land-only notice in Chapter 8 (now reconciled with Drive).
 4. **Comparable procedure is not the same as local proof.** [*United States v. Twenty Packages of
    Distilled Spirits*, 28 F. Cas. 280 (D. Mass. 1878)](https://www.courtlistener.com/opinion/8703831/united-states-v-twenty-packages-of-distilled-spirits/)
    treats ordinary revenue forfeitures as common-law proceedings. The much later [*United States v.
@@ -57,8 +57,7 @@ or ledger-evidence research gates, or decide the land case.
   any such detail must remain identified as fiction in project notes, not as verified local law.
   Even a fictional filing would not itself settle the land case. The former land-bond demand is
   superseded, and the Chapter 11 receipt anticipated in older outline material is not established by
-  the drafted scene. Git Chapter 8's notice is also superseded by the newer land-only Drive version.
-  Do not overwrite the newer Drive documents with older Git copies.
+  the drafted scene. Chapter 8 now carries the newer land-only notice; its exact local form remains open.
 - The criminal sentence remains a separate research gate. The [1878 R.S. § 3281](https://www.loc.gov/resource/llsalvol.llsal_018a/?sp=708&st=text)
   prints minimum penalties of $1,000 and six months; the [1875 Act, ch. 36, § 16](https://en.wikisource.org/wiki/Page:United_States_Statutes_at_Large_Volume_18_Part_3.djvu/340)
   prints $100 and thirty days for overlapping offenses. Their relationship in April 1879 and any
@@ -85,7 +84,7 @@ in 1879. The draft leaves that arrangement unspecified rather than claiming a ge
 The 1864 shoe charge in Tyler's book is an invented family clue, not an archival record or evidence
 that Joshua was physically at the store that year. No apparatus sale occurs. The Forge order and travel
 budget are invented character estimates, not researched prices. See the Chapter 9 entry in
-`docs/period-audit.md` and the Gate 1 and 2 research in Drive before drafting further legal consequences.
+`docs/period-audit.md` and its Gate 1 and 2 research before drafting further legal consequences.
 
 ## Archival next step
 

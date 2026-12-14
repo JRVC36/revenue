@@ -34,6 +34,11 @@ DOC_TARGETS = [
     ("docs/bibles/historical-context-bible.md", "historical-context-bible", "Bible — Historical Context"),
     ("docs/bibles/related-documents-bible.md", "related-documents-bible", "Bible — Related Documents"),
     ("docs/bibles/vocabulary-tone-bible.md", "vocabulary-tone-bible", "Bible — Vocabulary & Tone"),
+    ("docs/query-letter.md", "query-letter-original", "REVENUE — Query Letter (Original Draft)"),
+    ("docs/revision-drafts/query-letter-agent-feedback.md", "query-letter-revised", "REVENUE — Query Letter (Agent Feedback Review)"),
+    ("docs/revision-drafts/chapter-01-lean.md", "chapter-01-lean", "REVENUE — Chapter 1 Lean (Author Review)"),
+    ("docs/revision-drafts/README.md", "review-notes", "REVENUE — Query and Chapter 1 Review Notes"),
+    ("docs/statesville-land-claim-research.md", "statesville-land-claim-research", "REVENUE — Statesville Land-Claim Research Checkpoint"),
 ]
 
 DOC_CSS = """
@@ -225,7 +230,15 @@ def main() -> int:
             print(f"  ! missing {rel_src}", file=sys.stderr)
             continue
         target = doc_dir / f"{slug}.html"
-        target.write_text(md_doc_to_html(src.read_text(encoding="utf-8"), title), encoding="utf-8")
+        document = md_doc_to_html(src.read_text(encoding="utf-8"), title)
+        if slug == "chapter-01-lean":
+            document = document.replace(
+                "<body>",
+                "<body>\n<p><b>Author-review alternative; not approved and not a replacement "
+                "for the current Chapter 1.</b></p>",
+                1,
+            )
+        target.write_text(document, encoding="utf-8")
         print(f"  staged doc     → {target.relative_to(ROOT)}  ({target.stat().st_size:,} bytes)")
 
     return 0

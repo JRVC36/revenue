@@ -11,9 +11,9 @@ continues at the stake and ends on November 12 with Caleb's hand extended for Ma
 Joshua takes up his bridle. The four drafts have been revised for evidentiary tension, the neighbors'
 choices, and the Matthew/Tom disclosure; their standalone Drive chapter documents mirror the revision.
 All four await author review and the historical checks below. The compiler includes every numbered
-chapter; a local compiled
-build contains the drafts but still has the superseded Git Chapter 8 notice and lacks the newer Drive
-Chapter 1 opening. Do not replace the newer Drive compiled manuscript with that build.
+chapter. Chapter 1's newer Drive opening and Chapter 8's land-only notice have been reconciled into the
+working files. The separate Drive review compilation includes Chapters 1–12 and clearly labels Chapters
+9–12 as unapproved drafts; the earlier eight-chapter compilation remains a reference.
 
 The six-bushel meal transactions at forty cents per bushel are fictional quotations, not verified market
 prices. The Chapter 9 travel-money piles are the characters' estimates, not verified lodging or feed
@@ -35,8 +35,9 @@ criminal-sentencing, sale, and ledger-evidence gates remain open. The draft does
 sale. The [Early Office Museum](https://www.officemuseum.com/Pens.htm) reports an 1869 purchase of blotting paper; the clerk's
 particular equipment is fictional. For the evidence and optional archival inquiry, see the
 [provisional Statesville research checkpoint](../docs/statesville-land-claim-research.md).
-See the repository README's sync caution before any Drive update; the newer Drive period audit and Act Two
-outline contain research not yet reconciled into Git.
+See the [sync status](../docs/drive-sync-status.md) before any Drive update. R-22 and Gate 1/2 research
+are recorded in Git; Chapters 3, 4, 6, and 7 still need later separate legal-language passes. Seven
+reconciled working documents have not yet been uploaded to Drive.
 
 ## Naming
 
@@ -70,7 +71,7 @@ outline contain research not yet reconciled into Git.
 
 ## Workflow
 
-1. Draft in the repo file. Never in Drive. Drive is for sharing a build, not for holding the text.
+1. Draft in the repo file; compare Drive for intervening author edits before publishing or replacing any mirror.
 2. `python3 tools/check.py manuscript` before ending a session; a `BAN` means stop and fix it now,
    because a banned word in chapter 3 is in twelve chapters by the time you notice.
 3. `python3 tools/readability.py` when a chapter feels *smooth* — smooth is the failure mode here; the
