@@ -3,17 +3,20 @@
 **One canonical Markdown file per chapter** (Style Guide §6.1). Nothing else lives here — no outlines,
 no notes, no "chapter 2 draft FINAL v3".
 
-**Current drafts (2026-11-03):** `09-the-term-1879.md` is a complete Chapter 9 draft, from the
-April 18 departure through the trial and return to Caleb's April 26 request. `10-the-empty-year.md`
-continues at the mill gate and runs through the November 11 boundary encounter. `11-margarets-book.md`
-continues at the stake and ends on November 12 with Caleb's hand extended for Matthew's letter.
-`12-the-name.md` continues at that handoff and ends November 13 as Caleb summons three companions and
-Joshua takes up his bridle. The four drafts have been revised for evidentiary tension, the neighbors'
-choices, and the Matthew/Tom disclosure; their standalone Drive chapter documents mirror the revision.
-All four await author review and the historical checks below. The compiler includes every numbered
-chapter. Chapter 1's newer Drive opening and Chapter 8's land-only notice have been reconciled into the
-working files. The separate Drive review compilation includes Chapters 1–12 and clearly labels Chapters
-9–12 as unapproved drafts; the earlier eight-chapter compilation remains a reference.
+**Current drafts:** `09-the-term-1879.md` runs from the April 18 departure through the trial and
+Caleb's April 26 request. `10-the-empty-year.md` continues at the mill gate and runs through the
+November 11 boundary encounter. `11-margarets-book.md` ends with Caleb's hand extended for Matthew's
+letter; `12-the-name.md` ends November 13 as Caleb summons three companions and Joshua takes up his
+bridle. `13-johnson-city.md` provisionally continues that unapproved ending through the encounter with
+Matthew and the return to Harper's gate on November 17. **All five Chapters 9–13 await author review**
+and the historical checks below. The compiler includes every numbered chapter, currently 1–13.
+
+Chapter 1's newer Drive opening and Chapter 8's land-only notice are reconciled into Git. The separate
+Drive review compilation still includes only Chapters 1–12 and labels Chapters 9–12 unapproved; the
+[Chapter 13 review Doc](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
+is separate and explicitly unapproved. The earlier eight-chapter compilation remains a reference.
+`tools/stage_review.py` builds a scoped 1–12 review from source and stages the separate Chapter 13;
+`--through 13` creates a differently named, labeled 1–13 review build locally.
 
 The six-bushel meal transactions at forty cents per bushel are fictional quotations, not verified market
 prices. The Chapter 9 travel-money piles are the characters' estimates, not verified lodging or feed
@@ -23,7 +26,9 @@ of trust. Chapter 11 invents Margaret's $1.15 share of travel spending and the 3
 these are story accounting, not verified lodging or feed prices. The authority for the boundary
 measurement remains unverified; the surveyor requests Margaret's cooperation without claiming a legal right.
 Chapter 12's rumors, Burleson confrontation, Johnson City stable and wheelwright, and travel particulars are
-fictional; no historical employer or exact 1879 business location has been verified.
+fictional; no historical employer or exact 1879 business location has been verified. Chapter 13's board
+yard, doctor, fee, route stops, and food costs are likewise inventions. Period sources and their limits
+are documented in the Chapter 13 section of `docs/period-audit.md`; local medical practice is unverified.
 
 The land scene stages Margaret leaving a written statement with a clerk; the draft has **not established
 a completed filing or receipt**. The author permits inventing the small detail of the land-claim filing.
@@ -36,8 +41,8 @@ sale. The [Early Office Museum](https://www.officemuseum.com/Pens.htm) reports a
 particular equipment is fictional. For the evidence and optional archival inquiry, see the
 [provisional Statesville research checkpoint](../docs/statesville-land-claim-research.md).
 See the [sync status](../docs/drive-sync-status.md) before any Drive update. R-22 and Gate 1/2 research
-are recorded in Git; Chapters 3, 4, 6, and 7 still need later separate legal-language passes. Seven
-reconciled working documents have not yet been uploaded to Drive.
+are recorded in Git; Chapters 3, 4, 6, and 7 still need later separate legal-language passes. All nine
+reconciled working Docs were created as separate copies; compare Drive before any future update.
 
 ## Naming
 

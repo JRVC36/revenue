@@ -213,17 +213,46 @@
       "id": "11Izijo_yQhWQNylxaVIYe3WxjFXUwzfVa5TvkJybkI8",
       "name": "REVENUE — Character Bible (Reconciled Working Copy)",
       "url": "https://docs.google.com/document/d/11Izijo_yQhWQNylxaVIYe3WxjFXUwzfVa5TvkJybkI8/edit"
+    },
+    "docs/act-1-beat-sheet.md": {
+      "id": "1i7loTX0b24qm6lgcQg2zuT1wbNoaYhHNRGTFC6o7Axk",
+      "name": "REVENUE — Act One Beat Sheet (Reconciled Working Copy)",
+      "url": "https://docs.google.com/document/d/1i7loTX0b24qm6lgcQg2zuT1wbNoaYhHNRGTFC6o7Axk/edit"
+    },
+    "docs/act-1-style-audit.md": {
+      "id": "152cYlDDXNCR_UuXojBTNglFfG_-2TBFxMXsWEXrCkz4",
+      "name": "REVENUE — Act One Style Audit (Reconciled Working Copy)",
+      "url": "https://docs.google.com/document/d/152cYlDDXNCR_UuXojBTNglFfG_-2TBFxMXsWEXrCkz4/edit"
+    },
+    "docs/bibles/historical-context-bible.md": {
+      "id": "1SuJzzp16-MPKeyvGIkDfVQqHgTN3E5pLa-GQ4trkvn0",
+      "name": "REVENUE — Historical Context Bible (Reconciled Working Copy)",
+      "url": "https://docs.google.com/document/d/1SuJzzp16-MPKeyvGIkDfVQqHgTN3E5pLa-GQ4trkvn0/edit"
+    },
+    "docs/research-gaps-and-questions.md": {
+      "id": "1pw097acru-QAISatCu1Wbs2L3OzQizq-ihF-KsqIing",
+      "name": "REVENUE — Research Gaps & Rulings Log (Reconciled Working Copy)",
+      "url": "https://docs.google.com/document/d/1pw097acru-QAISatCu1Wbs2L3OzQizq-ihF-KsqIing/edit"
+    },
+    "docs/pitch-and-blurb.md": {
+      "id": "1AppwLaQB57y0AkIVaQ5krtfU76F6Nopt4V3eEij_GE8",
+      "name": "REVENUE — Pitch & Blurb (Reconciled Working Copy)",
+      "url": "https://docs.google.com/document/d/1AppwLaQB57y0AkIVaQ5krtfU76F6Nopt4V3eEij_GE8/edit"
+    },
+    "canon/canon-v1.md": {
+      "id": "1dYZKzh2r0HH0Gyj9iDrnOu3Z2JeuJ1Pzoi1rl6przns",
+      "name": "REVENUE — Canon v1 (Reconciled Working Copy — Chapter 13 Provisional)",
+      "url": "https://docs.google.com/document/d/1dYZKzh2r0HH0Gyj9iDrnOu3Z2JeuJ1Pzoi1rl6przns/edit",
+      "status": "export_verified_normalized_text_after_currency_repair"
+    },
+    "docs/period-audit.md": {
+      "id": "1M_F2NdA2bfEXy5Q-H6ck-Z_fz8bdWtAT3GaqWVp02YY",
+      "name": "REVENUE — Period & Historical Audit (Reconciled Working Copy — Chapter 13 Provisional)",
+      "url": "https://docs.google.com/document/d/1M_F2NdA2bfEXy5Q-H6ck-Z_fz8bdWtAT3GaqWVp02YY/edit",
+      "status": "export_verified_normalized_text"
     }
   },
-  "pending_reconciled_working_docs": {
-    "canon/canon-v1.md": "dist/drive/docs/canon-v1.html",
-    "docs/period-audit.md": "dist/drive/docs/period-audit.html",
-    "docs/research-gaps-and-questions.md": "dist/drive/docs/research-gaps-and-questions.html",
-    "docs/act-1-beat-sheet.md": "dist/drive/docs/act-1-beat-sheet.html",
-    "docs/act-1-style-audit.md": "dist/drive/docs/act-1-style-audit.html",
-    "docs/bibles/historical-context-bible.md": "dist/drive/docs/historical-context-bible.html",
-    "docs/pitch-and-blurb.md": "dist/drive/docs/pitch-and-blurb.html"
-  },
+  "pending_reconciled_working_docs": {},
   "author_review_docs": {
     "docs/query-letter.md": {
       "id": "1z_FnYCYEAYirYm4IhhKOb3aEkevvsqwlOC_HN854JXA",
@@ -249,6 +278,12 @@
       "id": "1ItXXtMtAcUP_eQNniA4GkkSRZkHgjK11o5-8BIECbtQ",
       "name": "REVENUE — Statesville Land-Claim Research Checkpoint (Provisional)",
       "url": "https://docs.google.com/document/d/1ItXXtMtAcUP_eQNniA4GkkSRZkHgjK11o5-8BIECbtQ/edit"
+    },
+    "manuscript/13-johnson-city.md": {
+      "id": "1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o",
+      "name": "REVENUE — Chapter 13: Johnson City (Unapproved Author Review)",
+      "url": "https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit",
+      "status": "unapproved_export_verified_text_and_paragraphs"
     }
   }
 }

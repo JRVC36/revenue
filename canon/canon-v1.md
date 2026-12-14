@@ -75,6 +75,24 @@ Dugger to ride. Joshua promised Harper to remove the two kegs that morning; Cale
 word but no messenger has yet been chosen. Joshua takes his own bridle. The ride has not begun;
 this review draft does not establish a confession, beating, or return.
 
+**Chapter 13 draft continuity — provisional, awaiting author review:** On Thursday, November 13,
+Joshua joins Caleb, Rafe, Boone, and Larkin. They pass Harper's place without telling him that the
+promised mare will not come; the two kegs remain under his barn floor. Tom's October lead takes them
+to the invented stable on Friday, November 14, and the stableman redirects them to an invented board
+yard. Matthew admits naming Tuesday and says he expected a cold still; he does not say he went to
+Parrish first. Rafe holds Matthew and Larkin blocks the road while Caleb strikes him, including with
+Rafe's stick. Joshua intervenes. The unnamed doctor diagnoses the **left forearm and two right ribs**;
+the care scene is historically informed but local treatment is not established. For a **fictional $10
+fee**, Joshua borrows Boone's ten-dollar note, originally entrusted to Boone for his brother's boards;
+Joshua promises repayment. He leaves **50¢** of his own for Matthew's food. No mortgage payment or
+principal is altered by that loan. Caleb warns Matthew not to return to the cove; Matthew remains in
+the yard room with help, not at an assigned future destination. They leave Sunday, spend a night on
+the road, and reach Harper's on Monday, November 17. Margaret is at the doorway for her cloth exchange;
+Joshua recognizes Parrish beside his bay and turns down the lane while the other riders dismount. The
+barn has not yet been searched in Joshua's sight. Chapter 14 must continue there. See the Chapter 13
+entry in `docs/period-audit.md` for sources and invented particulars. This draft relies on the unapproved
+ending of Chapter 12 and does not approve Chapters 9–12.
+
 Status tags used below:
 
 | Tag | Meaning |
@@ -1320,7 +1338,8 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
 - **Ages (R-6).** Joshua 50 (1878) · Jacob 45 · Margaret 40s · Matthew 19 · Caleb 21 · Parrish 35–40 ·
   Harper 60 (1879). `tools/check.py` compares any parenthetical age in the manuscript against this list.
 - **Injury sides (R-21).** Matthew: **two right ribs** and **left forearm** broken in the November 1879
-  Johnson City beating. Keep sides consistent; verify diagnosis and period treatment before prose.
+  Johnson City beating. Keep sides consistent; period comparisons and their limits are in the Chapter 13
+  entry of `docs/period-audit.md`; no specific Johnson City doctor or local practice has been verified.
 - **Seasons elapsed.** Act One late summer 1878 → autumn 1878 → winter 1878–79 → spring 1879. Act Two
   "empty year" 1879–80. Act Three begins **11 December 1880** and runs through **1881** (R-21; R-5: the
   present tense stops in autumn 1881; 1882 is

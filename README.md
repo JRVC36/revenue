@@ -3,7 +3,7 @@
 **A novel. Western North Carolina, 1878–1881.** The whiskey tax at ninety cents on the proof gallon, and
 the law that takes the land underneath the still. A railroad is coming the whole time and never shows up.
 
-Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–12 are drafts awaiting author review; historical research gates remain open. The rest of Act Two's prose has not been drafted. Git is the working source, but the Drive reconciliation is **partially complete**; see [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
+Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–13 are drafts awaiting author review, and Chapter 13 continues the unapproved Chapter 12 ending. The prose from Chapter 14 onward has not been drafted. Historical research gates remain open. Git is the working source; the nine reconciled Drive working copies are recorded in the [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
 
 ---
 
@@ -33,7 +33,7 @@ docs/
   query-letter.md                 original query draft (not submission-ready)
   revision-drafts/                separate query, lean Chapter 1, and author-review notes
   statesville-land-claim-research.md   provisional Chapter 9 research checkpoint
-  drive-sync-status.md            current mirrored items, limitations, and pending uploads
+  drive-sync-status.md            review copies, verification limits, and sync precautions
   drive-snapshots/                preserved references from earlier native Drive Docs
   six-phase-editorial-report.md   historical eight-chapter evaluation
   bibles/
@@ -48,7 +48,7 @@ tools/
   readability.py                  narration-only sentence and syllable diagnostics
   compile.py                      dist/revenue.md · dist/revenue.html · dist/revenue-audiobook.txt
   drive_stage.py                  dist/drive/{chapters,docs}/*.html staged for Google Docs sync
-  stage_review.py                 label the 12-chapter review compilation and TTS script
+  stage_review.py                 scope and label review builds; stage standalone Chapter 13
   drive-manifest.json             Google Drive folder & Doc IDs mirrored under Drive/Books/Revenue
   sample/                         the fixture the tools are tested against (deliberately dirty)
 tests/                            standard-library regression checks for production tools
@@ -65,7 +65,8 @@ python3 tools/check.py --all                # sweep the outline and the gap list
 python3 tools/readability.py                # per-chapter rhythm report (dialogue is not scored)
 python3 tools/compile.py                    # build dist/ (md + typeset html + TTS script)
 python3 tools/drive_stage.py                # stage individual chapters & docs HTML for Drive sync
-python3 tools/stage_review.py               # label current 12-chapter review compilation and TTS
+python3 tools/stage_review.py               # stage 1–12 review and separate Chapter 13
+python3 tools/stage_review.py --through 13  # optional distinct 1–13 review and TTS
 python3 -m unittest discover -s tests -v    # production-tool regression tests
 python3 tools/compile.py --src tools/sample --out /tmp/dist   # dry run against the fixture
 ```
@@ -78,18 +79,20 @@ Google Docs uploads of the compiled HTML require a document-wide Georgia font pa
 
 ### Current Drive sync
 
-- The newer Drive Chapter 1 opening and Chapter 8 land-only notice have been reconciled into Git. The
-  twelve individual chapters are mirrored on Drive. Chapters 9–12 remain **author-review drafts**.
-- A separate [12-chapter author-review compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
-  and [TTS text script](https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view) are
-  available; the earlier eight-chapter compilation and TTS files were not replaced.
+- The newer Drive Chapter 1 opening and Chapter 8 land-only notice have been reconciled into Git.
+  Chapters 1–12 have individual Drive copies; Chapters 9–13 remain **author-review drafts**.
+- The existing [1–12 author-review compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
+  and [TTS text script](https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view) remain
+  intact. [Chapter 13](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
+  is a separate, clearly unapproved review Doc, not part of that compilation. The earlier eight-chapter
+  compilation and TTS files were not replaced.
 - Original and revised queries, the unapproved lean Chapter 1, review notes, and the provisional
   Statesville research checkpoint are in [Author Review](https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6).
-- R-22 and Gates 1–2 have been selectively reconciled into the working Git docs alongside the later
-  Chapter 9–12 continuity and sentencing cautions. **Only two of nine reconciled working Docs were uploaded
-  before Drive rate-limited further uploads.** Seven remain pending. Earlier native Docs have sync notices;
-  their retained bodies are not necessarily up to date. See [sync status](docs/drive-sync-status.md) and
-  [the manifest](tools/drive-manifest.json) before any further write.
+- R-22 and Gates 1–2 have been selectively reconciled alongside continuity and sentencing cautions.
+  All nine new reconciled working Docs have been created and export-checked; the canon and audit include
+  the provisional Chapter 13 checkpoint. Earlier native Docs keep their bodies and carry sync notices.
+  Copies are not a live sync: see [status](docs/drive-sync-status.md) and [manifest](tools/drive-manifest.json),
+  and compare Drive revisions and comments before future writes.
 - The legal prose in Chapters 3, 4, 6, and 7 still needs separate author-review passes. Local filing,
   sentencing, ledger custody and evidence, and the extent of any property claim are not verified by the
   fictional scenes or by R-22.

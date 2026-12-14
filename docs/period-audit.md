@@ -408,5 +408,57 @@ the bread and mill toll, not part of the earlier sixteen.
 - **Open handoff.** Caleb uses Matthew's bay mule and says he will return it for Margaret's
   Monday exchange. Rafe, Boone, and Larkin agree separately to ride; Joshua takes his bridle.
   Harper expects Joshua and his mare to move the two kegs Thursday morning. Caleb offers to
-  send word of the delay but no messenger is selected in Chapter 12. The journey, confrontation,
-  and return have not yet been drafted. Two days each way remain the approved story allowance.
+  send word of the delay but no messenger is selected in Chapter 12. At that chapter’s end the
+  journey has not begun. Two days each way remain the approved story allowance; see the provisional
+  Chapter 13 draft below.
+
+
+## Chapter 13: Johnson City, travel, and medical care — provisional research
+
+This is a historical-fiction plausibility check, not evidence of a particular Johnson City physician,
+price, employer, or event; the new chapter and the Chapter 12 handoff both await author review.
+
+- **Calendar and road — `INVENT` / context, not a documented trip.** November 13–17, 1879 were
+  Thursday through Monday. The story sends the five riders out Thursday and Friday, sets the
+  confrontation and initial care Friday, keeps them for Saturday's follow-up, and brings them home
+  over Sunday and Monday. The roughly 34-mile cove-to-Johnson City distance is a fictional working
+  estimate, not a surveyed route. A [western North Carolina road history](https://www.blueridgenow.com/story/news/2021/09/12/nc-mountains-roads-passages-evolving-routes/5747337001/)
+  gives a retrospective general horseback pace up to about 20 miles per day; it does not establish
+  these animals' speed, the road's condition, a specific gap, or an 1879 timetable. The farmers,
+  sheds, overnight stops, feed, and payments are fictional. Joshua fails to send Harper word; the
+  obligation to move the two kegs is carried forward, not silently discharged.
+- **Town and work — `LEAD` / `INVENT`.** [ETSU's Archives of Appalachia](https://archives.etsu.edu/agents/corporate_entities/95)
+  describes Johnson City's earlier depot and 1869 incorporation. Its account of the 1879 charter
+  differs from some local chronologies, so the chapter makes no municipal claim. The [ETSU-hosted
+  local history](https://faculty.etsu.edu/gardnerr/Johnson-City/Johnson-City-History-Yee-Haw-2017.pdf)
+  describes a hotel in 1871 and an early-1870s saddle/harness shop. These are context for ordinary
+  town and horse commerce, not proof of the fictional stable, wheelwright, board yard, employer,
+  room, worker, wages, or their locations. The stableman's redirect develops Tom's last-known October
+  lead; it does not turn the letter into a current address. An older railway already existed in town:
+  no train or locomotive appears in the scene by authorial constraint, not because none existed.
+- **Fractures — period medical writing, not present-day advice.** Frank Hastings Hamilton's American
+  [*Practical Treatise on Fractures and Dislocations* (1860), pp. 175–77](https://collections.nlm.nih.gov/ocr/nlm:nlmuid-36110820R-bk),
+  discusses diagnostic uncertainty, pain, breathing and possible internal injury, and describes a band
+  and adhesive straps while expressing reservations about them in some cases. His pp. 273–74 include
+  a padded forearm splint, sling, and repeated examinations in a wrist-fracture case. Berkeley Hill's
+  English [*Essentials of Bandaging* (2nd ed., 1869), pp. 36–37 and 43–44](https://www.gutenberg.org/files/70330/70330-h/70330-h.htm)
+  describes adhesive plaster on the injured side of the chest and two padded wooden splints and a sling
+  for the forearm. These are period examples with different emphases, not proof that one method was
+  universal or used by a Tennessee doctor. The draft's unnamed doctor makes a clinical judgment,
+  uses padded wood and a sling on the **left** and plaster strips on the **right**, returns to check
+  the fingers, and expressly leaves possible chest complications unresolved; there is no radiography.
+  The historical chest treatment is not modern medical instruction.
+- **Fee and money — `INVENT`, context only.** A [1932 account of Robert Burns Pusey's Kentucky
+  practice](https://content.time.com/time/subscriber/article/0,33009,743351-2,00.html), quoting his
+  son's retrospective about the 1870s–80s, reports $10 to $25 for fractures or dislocations. That is
+  a later recollection from a different town and state, not a Johnson City tariff or a verified charge
+  for this combination of injuries or follow-up. The doctor's $10 charge is fictional. Joshua has
+  90¢ in his pocket at the examination and borrows a $10 note Boone's brother entrusted to Boone for
+  boards; he promises Boone repayment and later leaves 50¢ for Matthew's food. These are fictional
+  story amounts, not verified feed, lodging, food, or medical prices; Joshua's $6 unpaid 1879
+  mortgage interest and $400 principal remain separate. Boone's identification of Lish's mother as
+  his sister is a fictional family detail consistent with Lish calling Boone his uncle in Chapter 6.
+- **Handoff and scope.** Matthew is left alive with an invented employer and neighbor helping him;
+  his later destination and any Treasury order are not assigned. At Harper's junction the search
+  has not started in Joshua's sight. No conclusion about seizure authority, local filing, ledger
+  custody, criminal sentencing, or the land claim is drawn from this scene.
