@@ -1,0 +1,79 @@
+# manuscript/
+
+**One canonical Markdown file per chapter** (Style Guide §6.1). Nothing else lives here — no outlines,
+no notes, no "chapter 2 draft FINAL v3".
+
+**Current drafts (2026-11-03):** `09-the-term-1879.md` is a complete Chapter 9 draft, from the
+April 18 departure through the trial and return to Caleb's April 26 request. `10-the-empty-year.md`
+continues at the mill gate and runs through the November 11 boundary encounter. `11-margarets-book.md`
+continues at the stake and ends on November 12 with Caleb's hand extended for Matthew's letter.
+`12-the-name.md` continues at that handoff and ends November 13 as Caleb summons three companions and
+Joshua takes up his bridle. The four drafts have been revised for evidentiary tension, the neighbors'
+choices, and the Matthew/Tom disclosure; their standalone Drive chapter documents mirror the revision.
+All four await author review and the historical checks below. The compiler includes every numbered
+chapter; a local compiled
+build contains the drafts but still has the superseded Git Chapter 8 notice and lacks the newer Drive
+Chapter 1 opening. Do not replace the newer Drive compiled manuscript with that build.
+
+The six-bushel meal transactions at forty cents per bushel are fictional quotations, not verified market
+prices. The Chapter 9 travel-money piles are the characters' estimates, not verified lodging or feed
+rates; those costs still need research. Chapter 10's partial interest payment follows the approved story
+arithmetic; it does not establish a foreclosure, a new lien, or historical terms for this fictional deed
+of trust. Chapter 11 invents Margaret's $1.15 share of travel spending and the 35¢ she brought home;
+these are story accounting, not verified lodging or feed prices. The authority for the boundary
+measurement remains unverified; the surveyor requests Margaret's cooperation without claiming a legal right.
+Chapter 12's rumors, Burleson confrontation, Johnson City stable and wheelwright, and travel particulars are
+fictional; no historical employer or exact 1879 business location has been verified.
+
+The land scene stages Margaret leaving a written statement with a clerk; the draft has **not established
+a completed filing or receipt**. The author permits inventing the small detail of the land-claim filing.
+That permission is fiction, not verification of the 1879 W.D.N.C. form, sequence, oath, fees, independent
+security, or court premises. A claim does not guarantee that her land is safe. The author ruled that the
+former $250/two-freeholder demand does not attach to her land claim; any eligible §3460 goods claim is
+separate. The trial testimony, two-year sentence and fine, and courtroom logistics are fictional; the
+criminal-sentencing, sale, and ledger-evidence gates remain open. The draft does not stage an apparatus
+sale. The [Early Office Museum](https://www.officemuseum.com/Pens.htm) reports an 1869 purchase of blotting paper; the clerk's
+particular equipment is fictional. For the evidence and optional archival inquiry, see the
+[provisional Statesville research checkpoint](../docs/statesville-land-claim-research.md).
+See the repository README's sync caution before any Drive update; the newer Drive period audit and Act Two
+outline contain research not yet reconciled into Git.
+
+## Naming
+
+```
+01-the-measured-hollow.md
+02-the-second-chain.md
+10-the-empty-year.md
+```
+
+- `NN` is the book's running order and the chapter number. `compile.py` numbers the chapter from the
+  filename, so the file `07-….md` **is** Chapter 7 whatever its heading says.
+- The slug is the chapter's *object or hour*, not its theme (`07-the-loose-mules.md`, never
+  `07-the-reckoning.md`). It becomes the Drive/Google Docs title if a chapter is ever exported.
+- The heading inside is `## Chapter NN: Title Case Title`, and it must agree with the filename
+  (`check.py` flags both directions of disagreement).
+- An act opens with a first-level heading on the first line of the chapter that opens it:
+  `# Act Two: The Weight of It`. One act heading per act, and **no two acts share a title** — the
+  outline has "THE RECKONING" twice and the build will fail until that's resolved.
+
+## Form rules inside a chapter file
+
+| Thing | Do this | Because |
+|---|---|---|
+| Scene break | a bare `---` line on its own | `compile.py` renders it as a centered asterism `*   *   *`; a horizontal rule in the typeset build is the mark of a draft, not a book |
+| Dialogue | `“Curly quotes,” he said.` | the linter's anachronism bans apply to **narration only**; character speech is exempt by design (§5.2) |
+| Numbers | spelled out in prose — *ninety cents*, *two years*, *the eighteenth of October*; digits allowed only in a ledger, a notice, or a heading | the audiobook build must end with **zero digits** (§6.3) |
+| Years | every printed year needs a row in `docs/period-audit.md` | §5.1: verify by exact year. `check.py` NOTEs every year so the ledger can't fall behind the draft |
+| Dash | one em dash per paragraph maximum in dialogue; ~6 per 1,000 words of narration | the outline runs 14/1k. `check.py` counts |
+| Interiority | only when the POV is alone | §2.3, hard law |
+| The tic | `not X — it's Y` is at **two in the whole book** | §4 Pass 4 |
+
+## Workflow
+
+1. Draft in the repo file. Never in Drive. Drive is for sharing a build, not for holding the text.
+2. `python3 tools/check.py manuscript` before ending a session; a `BAN` means stop and fix it now,
+   because a banned word in chapter 3 is in twelve chapters by the time you notice.
+3. `python3 tools/readability.py` when a chapter feels *smooth* — smooth is the failure mode here; the
+   report tells you whether the chapter is bimodal or stuck in the dead middle.
+4. When a scene works on the page and contradicts a bible, **the page wins** and you update
+   `canon/canon-v1.md` in the same commit (the guide's precedence rule).
