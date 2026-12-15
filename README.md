@@ -3,7 +3,7 @@
 **A novel. Western North Carolina, 1878–1881.** The whiskey tax at ninety cents on the proof gallon, and
 the law that takes the land underneath the still. A railroad is coming the whole time and never shows up.
 
-Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–13 have been reviewed and primarily approved by the author, and Chapter 13 continues the Chapter 12 ending. The prose from Chapter 14 onward has not been drafted. Historical research gates remain open. Git is the working source; the nine reconciled Drive working copies are recorded in the [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
+Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–13 have been reviewed and primarily approved by the author. Chapters 14–17 are drafted and editor-reviewed, and await the author's review; Chapter 18 onward is not drafted. Historical research gates remain open. Git is the working source; Drive copies and their scope are recorded in the [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
 
 ---
 
@@ -23,6 +23,7 @@ canon/
 docs/
   act-1-beat-sheet.md             detailed scene-by-scene blueprint for Act One (Chapters 1–8)
   act-2-beat-sheet.md             author-approved outline and research gates for Act Two (Chapters 9–17)
+  act-2-draft-review.md           chapter-by-chapter editorial checks and open gates (Chs. 14–17)
   act-1-style-audit.md            prose-level historical-fiction style audit & change logs (Chs. 1–8)
   author-style-guide.md           standing craft rules (verbatim from Drive; repo copy wins)
   outline-v1-verbatim.md          the outline as written in Drive, unaltered, with line numbers
@@ -67,6 +68,7 @@ python3 tools/compile.py                    # build dist/ (md + typeset html + T
 python3 tools/drive_stage.py                # stage individual chapters & docs HTML for Drive sync
 python3 tools/stage_review.py               # stage 1–12 review and separate Chapter 13
 python3 tools/stage_review.py --through 13  # optional distinct 1–13 review and TTS
+python3 tools/stage_review.py --through 17  # distinct 1–17 build and separate pending chapters
 python3 -m unittest discover -s tests -v    # production-tool regression tests
 python3 tools/compile.py --src tools/sample --out /tmp/dist   # dry run against the fixture
 ```
@@ -84,8 +86,10 @@ Google Docs uploads of the compiled HTML require a document-wide Georgia font pa
 - The [1–12 working compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
   and [current TTS text script](https://drive.google.com/file/d/1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF/view)
   carry the updated status. [Chapter 13](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
-  is a separate working Doc, not part of that compilation. The pre-approval 1–12 TTS script and earlier
-  eight-chapter compilation and TTS files remain as historical references.
+  is a separate working Doc, not part of that compilation. The new [Chapters 14–17](docs/drive-sync-status.md#manuscript-and-review-files)
+  are separate Drive drafts awaiting author review; their editorial ledger remains in the repository.
+  No existing Drive document or TTS script has been replaced. The pre-approval 1–12 TTS script and
+  earlier eight-chapter compilation and TTS files remain as historical references.
 - Original and revised queries, the unapproved lean Chapter 1, review notes, and the provisional
   Statesville research checkpoint are in [Author Review](https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6).
 - R-22 and Gates 1–2 have been selectively reconciled alongside continuity and sentencing cautions.

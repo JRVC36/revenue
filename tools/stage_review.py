@@ -2,9 +2,12 @@
 """Stage explicitly scoped working copies without touching Drive.
 
 The default compilation is Chapters 1–12 even if later chapters exist. Use
-``--through 13`` for a separately named and correctly labeled 1–13 build. Both are
-built directly from the selected sources, never from the all-chapter dist/revenue.*
-outputs. If Chapter 13 exists, its separate working-copy HTML is also staged.
+``--through 13`` or ``--through 17`` for separately named and correctly labeled
+1–13 or 1–17 builds. Chapters beyond the author's primarily approved range are
+marked as awaiting author review. Each build uses its selected sources, never the
+all-chapter dist/revenue.* outputs. If Chapter 13 exists, its separate working-copy
+HTML is also staged; a wider build additionally stages each later chapter through N
+with its individual review status.
 The TTS file is text, not generated audio. [[PAGE_BREAK]] markers in compilations
 must still be turned into real page breaks after a Google Docs import.
 """
@@ -145,7 +148,9 @@ def main(argv=None) -> int:
     chapters = book_compile.load_chapters()
     try:
         html, tts = render_review(chapters, args.through)
-        standalone = render_separate_chapter(chapters, SEPARATE_CHAPTER)
+        separate_numbers = range(SEPARATE_CHAPTER, max(SEPARATE_CHAPTER, args.through) + 1)
+        standalones = [(number, render_separate_chapter(chapters, number))
+                       for number in separate_numbers]
     except ValueError as exc:
         raise SystemExit(str(exc)) from exc
 
@@ -158,10 +163,11 @@ def main(argv=None) -> int:
     review_tts.write_text(tts, encoding="utf-8")
     print(f"staged working compilation → {review_html.relative_to(ROOT)}")
     print(f"staged TTS text           → {review_tts.relative_to(ROOT)}")
-    if standalone is not None:
-        chapter_html = output / f"chapter-{SEPARATE_CHAPTER:02d}-author-review.html"
-        chapter_html.write_text(standalone, encoding="utf-8")
-        print(f"staged separate chapter   → {chapter_html.relative_to(ROOT)}")
+    for number, standalone in standalones:
+        if standalone is not None:
+            chapter_html = output / f"chapter-{number:02d}-author-review.html"
+            chapter_html.write_text(standalone, encoding="utf-8")
+            print(f"staged separate chapter   → {chapter_html.relative_to(ROOT)}")
     return 0
 
 

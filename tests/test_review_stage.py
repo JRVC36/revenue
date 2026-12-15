@@ -1,6 +1,11 @@
 """Working builds must be scoped and preserve the author's qualified review status."""
 
+import contextlib
+import io
+from pathlib import Path
+import tempfile
 import unittest
+from unittest import mock
 
 from tools import stage_review
 
@@ -90,6 +95,40 @@ class ReviewLabelsTest(unittest.TestCase):
         self.assertIn('Chapters fourteen through fifteen await author review', speech)
         self.assertFalse(any(char.isdigit() for char in speech))
         self.assertIn('Chapter 14 awaits author review', stage_review.render_separate_chapter(chapters, 14))
+
+    def test_1_to_17_keeps_later_drafts_pending_and_excludes_18(self):
+        chapters = chapters_through_13()
+        for number in range(14, 19):
+            chapters.append({"num": number, "title": f"Chapter {number}: Test", "body": "Later."})
+        html, speech = stage_review.render_review(chapters, 17)
+        self.assertIn('Chapters 9–13 have been reviewed and primarily approved', html)
+        self.assertIn('Chapters 14–17 await author review', html)
+        self.assertIn('Chapters fourteen through seventeen await author review', speech)
+        self.assertIn('Chapter 17: Test', html)
+        self.assertIn('Chapter seventeen.', speech)
+        self.assertNotIn('Chapter 18: Test', html)
+        self.assertNotIn('Chapter eighteen.', speech)
+        self.assertNotIn('Chapters 9–17 have been reviewed', html)
+        self.assertFalse(any(char.isdigit() for char in speech))
+        self.assertIn('Chapter 17 awaits author review', stage_review.render_separate_chapter(chapters, 17))
+
+    def test_scoped_build_stages_only_selected_later_standalones(self):
+        chapters = chapters_through_13()
+        for number in range(14, 19):
+            chapters.append({"num": number, "title": f"Chapter {number}: Test", "body": "Later."})
+        with tempfile.TemporaryDirectory() as tmp:
+            with mock.patch.object(stage_review, "ROOT", Path(tmp)), \
+                 mock.patch.object(stage_review.book_compile, "load_chapters", return_value=chapters), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(stage_review.main(["--through", "17"]), 0)
+            output = Path(tmp) / "dist" / "drive"
+            for number in range(13, 18):
+                chapter = (output / f"chapter-{number:02d}-author-review.html").read_text()
+                if number == 13:
+                    self.assertIn("has been reviewed and primarily approved", chapter)
+                else:
+                    self.assertIn(f"Chapter {number} awaits author review", chapter)
+            self.assertFalse((output / "chapter-18-author-review.html").exists())
 
     def test_gap_duplicate_or_invalid_range_fails_closed(self):
         chapters = chapters_through_13()

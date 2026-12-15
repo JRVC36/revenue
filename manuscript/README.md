@@ -8,16 +8,22 @@ Caleb's April 26 request. `10-the-empty-year.md` continues at the mill gate and 
 November 11 boundary encounter. `11-margarets-book.md` ends with Caleb's hand extended for Matthew's
 letter; `12-the-name.md` ends November 13 as Caleb summons three companions and Joshua takes up his
 bridle. `13-johnson-city.md` continues that ending through the encounter with Matthew and the return
-to Harper's gate on November 17. **Chapters 9–13 have been reviewed and primarily approved by the
-author**; the historical and legal checks below remain open. The compiler includes every numbered
-chapter, currently 1–13.
+to Harper's gate on November 17. `14-the-burning.md` continues at the barn; `15-the-missing-page.md`
+carries the examination into January; `16-first-blood.md` follows the road shooting; and
+`17-the-letters.md` reaches December 11, 1880. **Chapters 9–13 have been reviewed and primarily
+approved by the author**. Chapters 14–17 have received editorial continuity and quality checks but
+await author review; see `docs/act-2-draft-review.md`. Historical and legal checks remain open. The
+compiler includes every numbered chapter, currently 1–17.
 
 Chapter 1's newer Drive opening and Chapter 8's land-only notice are reconciled into Git. The separate
 Drive working compilation still includes only Chapters 1–12 and labels Chapters 9–12 reviewed and
 primarily approved; the [Chapter 13 working Doc](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
 is separate and carries the same qualified status. The earlier eight-chapter compilation remains a reference.
-`tools/stage_review.py` builds a scoped 1–12 review from source and stages the separate Chapter 13;
-`--through 13` creates a differently named, labeled 1–13 review build locally.
+Chapters 14–17 are separate [Drive review drafts](../docs/drive-sync-status.md#manuscript-and-review-files),
+not additions to the older compilation or Chapter 13 Doc. `tools/stage_review.py` builds a scoped
+1–12 review from source and stages the separate Chapter 13; `--through 13` creates a differently
+named, labeled 1–13 review build locally, and `--through 17` creates a 1–17 build plus separate
+chapter files that label 14–17 as awaiting author review.
 
 The six-bushel meal transactions at forty cents per bushel are fictional quotations, not verified market
 prices. The Chapter 9 travel-money piles are the characters' estimates, not verified lodging or feed
@@ -30,6 +36,10 @@ Chapter 12's rumors, Burleson confrontation, Johnson City stable and wheelwright
 fictional; no historical employer or exact 1879 business location has been verified. Chapter 13's board
 yard, doctor, fee, route stops, and food costs are likewise inventions. Period sources and their limits
 are documented in the Chapter 13 section of `docs/period-audit.md`; local medical practice is unverified.
+Chapters 14–17 introduce a fictional barn search and fire, selected records and examination, a deputy's
+death, questioning, partial interest payment, and prison correspondence. Their legal forms, authority,
+medical and fire mechanics, mortgage terms, correspondence, and local procedures remain open research
+questions; see the Chapters 14–17 checkpoint in the period audit.
 
 The land scene stages Margaret leaving a written statement with a clerk; the draft has **not established
 a completed filing or receipt**. The author permits inventing the small detail of the land-claim filing.

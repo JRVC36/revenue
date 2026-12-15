@@ -290,6 +290,34 @@
       "url": "https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit",
       "status": "reviewed_and_primarily_approved_research_open",
       "verification": "post_status_export_matches_prior_body_paragraphs_and_italics"
+    },
+    "manuscript/14-the-burning.md": {
+      "id": "1iQW3VOAsqVtA_1Fy8_hGWxRBwJsITgYwRTtWkd0NVuY",
+      "name": "REVENUE — Chapter 14: The Burning (Draft — Awaiting Author Review)",
+      "url": "https://docs.google.com/document/d/1iQW3VOAsqVtA_1Fy8_hGWxRBwJsITgYwRTtWkd0NVuY/edit",
+      "status": "draft_awaiting_author_review_research_open",
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+    },
+    "manuscript/15-the-missing-page.md": {
+      "id": "1v3Er-P4lSisiMG06R5LrhZGap8Pm0HfTLtjRjSFleOc",
+      "name": "REVENUE — Chapter 15: The Missing Page (Draft — Awaiting Author Review)",
+      "url": "https://docs.google.com/document/d/1v3Er-P4lSisiMG06R5LrhZGap8Pm0HfTLtjRjSFleOc/edit",
+      "status": "draft_awaiting_author_review_research_open",
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+    },
+    "manuscript/16-first-blood.md": {
+      "id": "1sWt-lnf9-kAtivf9qaWs1Irsd7NTYjXlmIYphdyKCFQ",
+      "name": "REVENUE — Chapter 16: First Blood (Draft — Awaiting Author Review)",
+      "url": "https://docs.google.com/document/d/1sWt-lnf9-kAtivf9qaWs1Irsd7NTYjXlmIYphdyKCFQ/edit",
+      "status": "draft_awaiting_author_review_research_open",
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+    },
+    "manuscript/17-the-letters.md": {
+      "id": "1a-q3peMO6RU5LTswONw4yUsQGRge8udNfMTfUHsGgfQ",
+      "name": "REVENUE — Chapter 17: The Letters (Draft — Awaiting Author Review)",
+      "url": "https://docs.google.com/document/d/1a-q3peMO6RU5LTswONw4yUsQGRge8udNfMTfUHsGgfQ/edit",
+      "status": "draft_awaiting_author_review_research_open",
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
     }
   },
   "historical_chapters_01_12_tts": {

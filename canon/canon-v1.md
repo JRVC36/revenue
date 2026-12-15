@@ -14,6 +14,8 @@ fictional final outcome remain research questions, not automatic forfeitures.
 
 **Author-review status:** Chapters 9–13 have been reviewed and primarily approved by the author. This
 is not final-publication sign-off or historical or legal verification; research gates remain open.
+Chapters 14–17 are now drafted and editor-reviewed, but await the author's review. Their draft-continuity
+notes below record provisional story choices, not new author rulings or verified historical practice.
 
 **Land-claim drafting permission — `AUTHOR` / `INVENT` (2026-10-29):** The author is comfortable
 inventing the small detail of Margaret's land-claim filing. That is fiction, not verified Statesville
@@ -96,6 +98,36 @@ Joshua recognizes Parrish beside his bay and turns down the lane while the other
 barn has not yet been searched in Joshua's sight. Chapter 14 must continue there. See the Chapter 13
 entry in `docs/period-audit.md` for sources and invented particulars. Chapter 13 follows the Chapter 12
 ending; Chapters 9–13 have been reviewed and primarily approved, with research gates still open.
+
+**Chapters 14–17 draft continuity — provisional, awaiting author review:** Chapter 14 opens at
+Harper's gate on November 17, 1879. Margaret hears Caleb say he broke Matthew's arm and is present
+for Parrish's instruction to bring the two kegs out whole and his call to the hired men after they
+break them and one lights straw. The men, not Parrish, set the fire. Joshua restrains Caleb; no one
+dies in the barn. Joshua returns Harper's loaned rope, Luke repeats Harper's warning once, and Parrish
+asks Joshua for information about the mill tract without declaring it forfeited.
+
+Chapter 15 opens with that request. Harper gives Joshua the rope back beside the fence for the next
+day's repair load. The Bakersville examination separates the 1878 trough from its removal before the
+March 1879 raid. A clerk-certified **selection**, read at the window, skips Folio 114 between 113 and 115;
+Joshua privately recalls Matthew's account and the settlement he heard in Chapter 7. The omission is
+not proof of a torn original or false certification. Caleb asks Joshua for the deputy's route and is
+refused; Caleb, Rafe, and Larkin ride uphill before the deputy and Joshua follow.
+
+On January 22, 1880, Chapter 16 shows Joshua warn the deputy of men ahead and a rifle; a gate and a
+stone in the mare's shoe delay him. One shot sounds, the deputy falls in Joshua's view, and Joshua
+cannot identify the shooter. The gate owner helps him and rides for help before Caleb comes up below
+the bank with a rifle. The fictional, unnamed deputy dies; no second person or animal dies. Joshua
+steps toward approaching riders, who arrive at the start of Chapter 17.
+
+Joshua tells the arriving man about the warning, the fall, and the helper but does not volunteer that
+Caleb appeared. The man says he will see the deputy's paper delivered; Margaret has not received it by
+March, and its later disposition is unknown. The year passes through spring work, summer milling,
+harvest, and the November 10 account: $6 of 1879 interest plus $24 due in 1880 makes $30; a $10 payment
+leaves $20 interest, separate from the unchanged $400 principal and Boone's unpaid $10 loan. No fees,
+compounding, or automatic foreclosure are established. On December 11 Margaret reads Jacob's plea;
+his reference to April 21 is a hope, not a verified release procedure. Caleb takes his rifle and asks
+Joshua to look at a road; Joshua opens the door and goes with him. Chapter 18 begins from that choice.
+The detailed review and open gates are in `docs/act-2-draft-review.md` and `docs/period-audit.md`.
 
 Status tags used below:
 

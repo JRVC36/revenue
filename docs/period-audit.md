@@ -463,3 +463,49 @@ reviewed and primarily approved by the author; historical and legal research rem
   his later destination and any Treasury order are not assigned. At Harper's junction the search
   has not started in Joshua's sight. No conclusion about seizure authority, local filing, ledger
   custody, criminal sentencing, or the land claim is drawn from this scene.
+
+## Chapters 14–17: fire, examination, shooting, and letters — provisional research
+
+These are working plausibility checks, not author approval or proof of local practice. Chapters 14–17
+await author review; Chapters 9–13 remain reviewed and primarily approved. The individual chapter
+continuity and quality checks are in `docs/act-2-draft-review.md`.
+
+- **Calendar — `INVENT` / checked arithmetic.** The fire is Monday, 17 November 1879; the fictional
+  shooting is Thursday, 22 January 1880; the interest payment is Wednesday, 10 November 1880; and
+  Jacob's letter is read Saturday, 11 December 1880. The locked story release date of 21 April 1881
+  is four calendar months and ten days after the last date. Jacob expresses hope of release on that
+  date; neither his letter nor the chapter establishes a historical rule that a sentence automatically
+  ended then, or that he could be home that day.
+- **Harper's barn — `LEAD` / `OPEN`.** In the 1878 Georgia case *United States v. Fears*, the court
+  sustained a demurrer to an obstruction indictment because it did not allege facts establishing the
+  deputy collector's authority. The court read R.S. §3177 as permitting entry for necessary examination
+  in daytime or while premises were open at night, and §3453 as requiring specified circumstances of
+  possession for a tax-fraud or tax-avoidance purpose before seizure [1](https://www.courtlistener.com/opinion/9305296/united-states-v-fears/).
+  After that decision, the Act of March 1, 1879, ch. 125, §2, 20 Stat. 329 rewrote R.S. §3152 to
+  extend specified powers of entry and examination, including those of §3177, to designated
+  internal-revenue agents and apply the specified sections' enforcement provisions to them [2](https://www.govinfo.gov/content/pkg/STATUTE-20/pdf/STATUTE-20-Pg327-2.pdf).
+  This is background, not proof of Parrish's appointment, the facts required for a particular entry or
+  seizure, the paperwork he carries, authority to break or burn casks, or a claim against Harper's
+  land. The search, papers, participants and call to the hired men are invented. The kegs' contents
+  and proof, the ignition and spread through the barn, the rescue timing, and the fire's practical
+  behavior need a separate material review. Section 3332's post-judgment apparatus provision is not
+  authority for this burning.
+- **Bakersville examination — `INVENT` / `OPEN`.** The room, clerk, questions, proposed amendment,
+  selected extracts and certification are fictional mechanics. The omitted Folio 114 does not by
+  itself prove a missing original, a requirement to include every entry, falsification, or a completed
+  forfeiture. The 1878 trough and its removal before the March 1879 raid are established story facts;
+  entry, custody, evidence, and extension to the mill tract remain subject to Gates 1 and 2 above.
+- **Wound and aftermath — period example / `OPEN`.** S. D. Gross's 1861 *Manual of Military
+  Surgery* discusses temporary compression for bleeding and care of the wounded [1](https://jdc.jefferson.edu/cgi/viewcontent.cgi?article=1006&context=milsurgusa).
+  It does not establish this invented wound, the fatal interval, a veteran's actual training, local lay
+  practice, or the handling of a deputy's body and papers in 1880. The scene is fiction, not current
+  medical instruction. The deputy is unnamed and is not the historical Deputy Burns; the questioning
+  and any subsequent official procedure remain unverified.
+- **Money and letters — `INVENT` / `OPEN`.** The $6 plus $24 less $10 equals $20 in unpaid interest;
+  the $400 principal and Boone's separate $10 loan are unchanged by that payment. The coins and notes,
+  Hoss's receipt, the neighbor's work for boards, and all exchanges are fictional. Verify the actual
+  instrument's terms, partial-payment treatment, possible remedies, and contemporary prices before
+  asserting more. Margaret's earlier letter and Jacob's reply have no named prison, guard, postal
+  route, censorship or smuggling method. Confinement, correspondence, release practice, and the
+  subsequent official inquiry into the death remain open; the distinct Bureau inquiry into Parrish
+  stays after the 1881 ambush under R-21.
