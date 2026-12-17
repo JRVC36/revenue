@@ -1,0 +1,614 @@
+[
+  {
+    "id": "E01",
+    "chapter": 1,
+    "file": "01-the-water-is-right.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Keep the established fictional toll amounts as Joshua’s practice without asserting an unverified exact 1878 statute; the historical version of the law still needs checking.",
+    "before": "North Carolina fixed a miller’s share by how close he set his stones. When Joshua lowered the upper French buhrstone almost touching the granite bedstone to grind soft white meal for a woman’s bread pan, the law gave him one-eighth of the corn, seven pounds out of every fifty-six-pound bushel.",
+    "after": "Joshua set his toll by how close he set his stones. When he lowered the upper French buhrstone almost touching the granite bedstone to grind soft white meal for a woman’s bread pan, he took one-eighth of the corn, seven pounds out of every fifty-six-pound bushel."
+  },
+  {
+    "id": "E02",
+    "chapter": 1,
+    "file": "01-the-water-is-right.md",
+    "lenses": [
+      "C",
+      "I"
+    ],
+    "reason": "Preserve the separate-estate deed and its intended protection without a narrator’s absolute guarantee against every possible creditor.",
+    "before": "Her father had deeded the tract clear out of his old Watauga land so no husband’s creditor could ever touch her roof.",
+    "after": "Her father had deeded the tract clear out of his old Watauga land to keep a husband’s creditor from her roof."
+  },
+  {
+    "id": "E03",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "H",
+      "J"
+    ],
+    "reason": "Replace unsupported precise pardon dates, numbers, and conditions with a qualified character account of suspended sentences; North Carolina timing and local cases remain open.",
+    "before": "“Last spring,” Parrish went on, “Commissioner Raum authorized suspended sentences across the western districts for men making untaxed spirits who came into court, surrendered their worms, and gave bond to quit. Over three hundred men in these mountains took that mercy before wheat harvest. Half those furnaces were banked hot again before the September corn hardened. On the twentieth of August Washington shut that door for good.”",
+    "after": "“This past year,” Parrish went on, “men making untaxed spirits came into court, pleaded guilty, and were allowed to go with their sentences suspended during good behavior. Some have kept their word. Others have gone back to their furnaces. The law stands.”"
+  },
+  {
+    "id": "E04",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Do not present an invented paraphrase of the statute as a verbatim reading.",
+    "before": "Because few farmers have read the Act of July eighteen sixty-eight in the text, I will read two short provisions once so no man is misled.”\n\nHe opened the upper volume at the first slip. Then he read out the fine print in the dry, level cadence of a clerk calling scale weights.",
+    "after": "Because few farmers have read the Act of July eighteen sixty-eight, I will tell you what it says.”\n\nHe opened the upper volume at the first slip and ran one finger down the fine print."
+  },
+  {
+    "id": "E05",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Avoid presenting the 1868 consent language as the complete, verified 1878 bonding rules; retain the title-and-lien pressure.",
+    "before": "“Under section eight, no collector may approve a distiller’s bond unless the distiller owns the land in fee simple, wholly unencumbered by any mortgage, judgment, or other lien. Where a mortgage or lien stands of record, the distiller must first file the written consent of the fee owner and of every mortgagee, expressly stipulating that the lien of the United States for taxes and forfeitures shall take priority over the mortgage.”",
+    "after": "“A distiller cannot go on with the business until the collector has approved his bond. The law asks what title he holds to the land and who else holds an interest in it.”"
+  },
+  {
+    "id": "E06",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "H",
+      "J"
+    ],
+    "reason": "Avoid an unverified fine and automatic forfeiture; identify the land claim as a court matter without asserting that all seized goods must follow the same procedure. Verify each process.",
+    "before": "“Under section twelve, no person shall use any still, boiler, or other vessel for distilling in any dwelling house, or in any shed, yard, barn, or enclosure connected with a dwelling house. Congress fixed the penalty at not less than a five-hundred-dollar fine and imprisonment up to two years. Under section forty-four, where untaxed spirits are run upon any tract, not only the copper, mash tubs, and work beasts on the ground are forfeited. All right, title, and interest in the lot or tract of land itself—and all premises connected therewith—are forfeited outright to the United States.”",
+    "after": "“Under section twelve, the law bars a still in a dwelling house or an enclosure connected with one. A man who keeps it there risks a fine and prison. The United States may claim the copper and other property used in the work, and the land itself. The land claim must go before the court.”"
+  },
+  {
+    "id": "E07",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "H",
+      "K"
+    ],
+    "reason": "Match Harper’s later recollection to Parrish’s paraphrase rather than claiming a verbatim reading.",
+    "before": "“Walk down the hill tomorrow and tell Jacob word for word what that man read out of section twelve,” Harper said, hand on his gate pin in the white frost.",
+    "after": "“Walk down the hill tomorrow and tell Jacob what that man said about section twelve,” Harper said, hand on his gate pin in the white frost."
+  },
+  {
+    "id": "E08",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "J"
+    ],
+    "reason": "Keep the spring-term date without a character declaring that every possible winter matter automatically appears on one docket.",
+    "before": "No Cranberry Township case goes down to that term. Every assessment, every book examination, and every seizure made in these hills during the coming winter goes onto Judge Dick’s docket for the third Monday of April.",
+    "after": "No Cranberry Township case goes down to that term. I expect to bring our cases from these hills to the spring sitting, on the third Monday of April."
+  },
+  {
+    "id": "E09",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Make the toll question about Joshua’s actual practice, pending a check of the 1878 state statute.",
+    "before": "“North Carolina law still fixes a public miller’s toll at one part in eight?”",
+    "after": "“You take one part in eight for fine meal?”"
+  },
+  {
+    "id": "E10",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "H",
+      "K"
+    ],
+    "reason": "Match Harper’s second reference to Parrish’s paraphrase, not a purported word-for-word reading.",
+    "before": "“You watch his table while he read out that sixty-eight law?” Harper asked through the dark.",
+    "after": "“You watch his table while he spoke about that sixty-eight law?” Harper asked through the dark."
+  },
+  {
+    "id": "E11",
+    "chapter": 3,
+    "file": "03-the-office.md",
+    "lenses": [
+      "C",
+      "H",
+      "J"
+    ],
+    "reason": "Follow R-22: an agent applies through the proper collector; do not assign a general summons power to agents.",
+    "before": "“Where hard money is scarce,” Parrish observed calmly as his pen dried, “trade leaves as clear a track as silver. When Congress abolished the district supervisors, it transferred to agents in my service their authority under section thirty-one sixty-three to summon any person and examine any merchant’s day book, freight bill, or store ledger touching commodities subject to tax. Ten gallons of spirits traded across a crossroads counter for bar iron or coffee sit as plain on paper as a bank draft.”",
+    "after": "“Where hard money is scarce,” Parrish observed calmly as his pen dried, “trade leaves as clear a track as silver. When I need a man summoned or his books examined, I apply to the proper collector. Ten gallons of spirits traded across a crossroads counter for bar iron or coffee sit as plain on paper as a bank draft.”"
+  },
+  {
+    "id": "E12",
+    "chapter": 4,
+    "file": "04-what-a-no-costs.md",
+    "lenses": [
+      "E",
+      "K"
+    ],
+    "reason": "Avoid suggesting that a finger test establishes ounce-level balance of a waterwheel.",
+    "before": "He tested the rim with two fingers. The big wheel hung dead level on its center. Not an ounce favored either side.",
+    "after": "He tested the rim with two fingers. The big wheel held still on its center."
+  },
+  {
+    "id": "E13",
+    "chapter": 4,
+    "file": "04-what-a-no-costs.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Remove categorical voucher and witness-process assurances while retaining the proposed monthly sum as Parrish’s bargain, not a verified payment.",
+    "before": "“That is why I rode up here alone at noon instead of coming with deputy marshals before day,” Parrish said. “Washington repealed moieties in seventy-two, as I told your neighbors. What the commissioner does authorize under the detective appropriation is regular per-diem subsistence and information vouchers paid in United States notes upon my certificate alone. No voucher prints a local name on any court roll at Statesville. No witness summons ever issues.”",
+    "after": "“That is why I rode up here alone at noon instead of coming with deputy marshals before day,” Parrish said. “Washington repealed moieties in seventy-two, as I told your neighbors. I can recommend payment for information on a voucher. I would not put your name on a list I mean to send to the court.”"
+  },
+  {
+    "id": "E14",
+    "chapter": 4,
+    "file": "04-what-a-no-costs.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Replace an overbroad legal assertion with the narrower Dobbins situation: an owner leased property as a distillery but did not know the tenant’s fraud. The application to Joshua is contested.",
+    "before": "“You think silence sits in the middle between your brother and the law,” Parrish said without heat. “Before sixty-eight, silence did sit in the middle. Under the present statute it does not. This January the Supreme Court ruled flatly upon section forty-four. A land forfeiture under that section does not try the owner’s temper. It tries the ground used in the business.”",
+    "after": "“You think silence sits in the middle between your brother and the law,” Parrish said without heat. “This January the Supreme Court upheld a forfeiture where a man leased his distillery to another. The tenant’s fraud cost the owner his property, though he had not known of it.”"
+  },
+  {
+    "id": "E15",
+    "chapter": 4,
+    "file": "04-what-a-no-costs.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "The neighboring mill and road are proposed government claims, not automatically forfeited connected premises.",
+    "before": "“Where untaxed spirits are run in an unbonded barn on one deed,” Parrish said, “and the meal comes coarse off the adjoining stones, the condensing water runs out of the adjoining race, and one unfenced cart road carries wood and kegs across the line without a gate, the libel joins the whole connected premise.”",
+    "after": "“Where untaxed spirits are run in an unbonded barn on one deed,” Parrish said, “and the meal comes coarse off the adjoining stones, the condensing water runs out of the adjoining race, and one unfenced cart road carries wood and kegs across the line without a gate, I can ask that the libel include the connected ground.”"
+  },
+  {
+    "id": "E16",
+    "chapter": 4,
+    "file": "04-what-a-no-costs.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Preserve Parrish’s criminal and financial threat without unsupported exact penalties or automatic priority over the creditor.",
+    "before": "“More than that,” he said. “Under sections thirty-two eighty-one and fifty-four forty, any proprietor who knowingly suffers or permits his mill water or his road to serve an illicit distillery answers by indictment alongside the man firing the furnace. Six months to two years in prison, a thousand-dollar fine, and the United States forfeiture lien cutting clean ahead of your creditor. A man with an encumbrance at Bakersville cannot afford a federal lien ahead of his creditor, Mister Brennan.”",
+    "after": "“More than that,” he said. “If a man knowingly helps a distiller, I can send the facts to the attorney as well as put them in the land case. A man with an encumbrance at Bakersville cannot afford a claim against his ground, Mister Brennan.”"
+  },
+  {
+    "id": "E17",
+    "chapter": 4,
+    "file": "04-what-a-no-costs.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "An advance statement is a coercive offer, not a legally verified guarantee that the oak line will hold.",
+    "before": "“Come up my stair in Bakersville on any Tuesday before hard freeze, Mister Brennan,” Parrish said, “and file a plain sworn statement setting out where your mill use ends at that granite post. Do that before a warrant issues, and the line holds at that oak. Wait until deputy marshals ride down your cart track behind a gauger, and I must certify the whole connected premise from the dam apron to the lower barn.”",
+    "after": "“Come up my stair in Bakersville on any Tuesday before hard freeze, Mister Brennan,” Parrish said, “and give me a statement setting out where your mill use ends at that granite post. It would stand beside my description when the attorney looked at your ground. Wait until deputy marshals ride down your cart track behind a gauger, and they will send their own account.”"
+  },
+  {
+    "id": "E18",
+    "chapter": 5,
+    "file": "05-keep-making-it.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Attribute the reach of the proposed land claim to Parrish rather than calling every connected premise already forfeited.",
+    "before": "“Section forty-four doesn’t ask whose debt is on the paper,” Joshua said. “It takes the ground the still stands on, and every premise connected with it.”",
+    "after": "“Parrish says they can claim the ground the still stands on,” Joshua said, “and any ground connected with it.”"
+  },
+  {
+    "id": "E19",
+    "chapter": 5,
+    "file": "05-keep-making-it.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Do not imply Joshua’s separate mortgage automatically defeats a bond for the still on Margaret’s separate land.",
+    "before": "“Ninety cents cash coin on every hundred-proof gallon before the bung goes in,” Joshua said. “Half again what Tyler allows you in salt and cloth. And you couldn’t sign their bond if you had a bushel basket of silver dollars on that bench.”",
+    "after": "“Ninety cents cash coin on every hundred-proof gallon before the bung goes in,” Joshua said. “Half again what Tyler allows you in salt and cloth. And it isn’t as easy as signing their bond, even with a bushel basket of silver dollars on that bench.”"
+  },
+  {
+    "id": "E20",
+    "chapter": 5,
+    "file": "05-keep-making-it.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Make Joshua’s connected-premises concern conditional; do not state an unverified exact fine or that Hoss’s consent is necessarily required.",
+    "before": "“Because no collector can approve a distiller’s bond unless the ground stands clear in the distiller’s own name, or every man holding a deed or a mortgage on the connected premise signs a writing at the courthouse putting the United States ahead of his own lien,” Joshua said. “Go ask Hoss Tyler to sign away first call on my four hundred dollars so you can boil corn. And even if Hoss lost his wits and signed it, section twelve forbids any still inside a barn, shed, or yard connected with a dwelling house. A five-hundred-dollar fine and up to two years.”",
+    "after": "“A collector wants clear title to the ground where the still stands, or a writing from the owner and any man with a lien putting the United States first,” Joshua said. “They could call my ditch part of it. Go ask Hoss Tyler to put the United States ahead of his four hundred dollars so you can boil corn. And even if Hoss signed it, section twelve forbids a still in a shed or yard connected with a dwelling house. They could put you in jail for it.”"
+  },
+  {
+    "id": "E21",
+    "chapter": 5,
+    "file": "05-keep-making-it.md",
+    "lenses": [
+      "H",
+      "K"
+    ],
+    "reason": "Make Amos’s recollection consistent with Parrish speaking from the book rather than giving a verbatim reading.",
+    "before": "Tell these boys straight what the man read out of his book.",
+    "after": "Tell these boys straight what the man said from his book."
+  },
+  {
+    "id": "E22",
+    "chapter": 5,
+    "file": "05-keep-making-it.md",
+    "lenses": [
+      "C",
+      "H",
+      "J"
+    ],
+    "reason": "Reconcile Joshua’s meeting-room warning with the preceding qualified land and penalty language.",
+    "before": "“Ninety cents in lawful money on every hundred-proof gallon,” Joshua said. “Nearly a full ten-hour day’s axe-hire on every single gallon in your jug. A five-hundred-dollar fine and up to two years at Statesville for any copper set in a barn or yard near a house. And under section forty-four, where untaxed whiskey runs on a deed, the government forfeits the kettle, the beasts, the tract of land itself, and every premise connected with it—cutting ahead of any man’s mortgage.”",
+    "after": "“Ninety cents in lawful money on every hundred-proof gallon,” Joshua said. “Nearly a full ten-hour day’s axe-hire on every single gallon in your jug. A man can be fined and jailed for keeping a still in a barn or yard connected with a house. And the government can claim the kettle and the ground used with it, even if another man holds a mortgage.”"
+  },
+  {
+    "id": "E23",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "K"
+    ],
+    "reason": "A three-gallon volume of spirit alone cannot weigh nearly thirty pounds. The empty vessel’s weight is not established.",
+    "before": "Nearly thirty pounds of clear spirit sat inside it, stoppered with a shaved hickory peg and carrying no scrap of government paper on its shoulder.",
+    "after": "It held clear spirit. A shaved hickory peg stoppered its mouth, and no scrap of government paper showed on its shoulder."
+  },
+  {
+    "id": "E24",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "K"
+    ],
+    "reason": "Remove the suspect 109-to-104 downward temperature correction; retain 104 proof as a fictional corrected result and 3 × 1.04 = 3.12 proof gallons, pending period-table verification.",
+    "before": "“Reads one hundred and nine on the stem at fifty-six degrees, Mister Parrish,” Kerr said in the dry, even voice of a man who measured fifty casks a week down at the Statesville warehouses. “True correction makes one hundred and four proof—two parts stronger than half pure spirit. Vessel holds three wine gallons even. Three and twelve-hundredths taxable proof gallons, unstamped.”",
+    "after": "“Fifty-six degrees, Mister Parrish,” Kerr said in the dry, even voice of a man who measured fifty casks a week down at the Statesville warehouses. “The table gives one hundred and four proof. Vessel holds three wine gallons even. Three and twelve-hundredths proof gallons, unstamped.”"
+  },
+  {
+    "id": "E25",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "K"
+    ],
+    "reason": "Physically stage the fictional collector-channel summons and the dated receipt as distinct papers.",
+    "before": "He laid a single folded sheet of printed Treasury foolscap across the walnut slant of Tyler’s desk, beside the two thick calfskin-bound ledgers holding eighteen winters of Cranberry Township trade.",
+    "after": "He laid a folded summons from the collector across the walnut slant of Tyler’s desk, beside the two thick calfskin-bound ledgers holding eighteen winters of Cranberry Township trade. A smaller dated receipt lay beneath it."
+  },
+  {
+    "id": "E26",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Replace the superseded direct-agent §3163 assertion with the selected R-22 route. Whether this produced custody or a local form remains unverified.",
+    "before": "“Under section thirty-four fifty-three, Mister Kerr will seal and remove the unstamped jug to Bakersville,” Parrish said calmly. “As to how spirits move across this counter without coin, Congress abolished the old district supervisors in August of seventy-six and transferred their full powers under section thirty-one sixty-three of the Revised Statutes to internal revenue agents. That section authorizes me to enter any building where taxable articles are kept and examine all books of account, invoices, or memoranda touching commodities subject to tax.”",
+    "after": "“Mister Kerr will take the jug to Bakersville,” Parrish said calmly. “As to how spirits move across this counter without coin, I applied to the collector. He has sent a summons for the books.”"
+  },
+  {
+    "id": "E27",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "H",
+      "K"
+    ],
+    "reason": "The twenty-eighth is the fictional date named on the receipt, not a ten-day statutory custody period; hand the receipt to Tyler.",
+    "before": "“I am not a county sheriff, Mister Tyler,” Parrish said with unhurried courtesy. “To spare your trade inconvenience while customers wait, I am serving a formal ten-day examination receipt returnable at Bakersville on the twenty-eighth of January. Only the two store day books go into my oilcloth today. Nothing in your iron safe underneath is touched.”",
+    "after": "“I am not a county sheriff, Mister Tyler,” Parrish said with unhurried courtesy. “My receipt is dated today and names the twenty-eighth of January for their return. Only the two store day books go into my oilcloth today. Nothing in your iron safe underneath is touched.”\n\nParrish slid the receipt across the desk. Tyler laid it beside the inkwell."
+  },
+  {
+    "id": "E28",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "I"
+    ],
+    "reason": "Keep Tyler’s protest as his witnessed assertion rather than a narrator-certified effect.",
+    "before": "Three seconds passed while Parrish read the witnessed lines in which Hosea Tyler certified every page of both books in his own hand.",
+    "after": "Three seconds passed while Parrish read Tyler’s witnessed protest."
+  },
+  {
+    "id": "E29",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "C",
+      "K"
+    ],
+    "reason": "Show Tyler producing both books under protest; the mechanics and validity of retaining them remain an open historical gate.",
+    "before": "Carefully folding the foolscap protest once down the middle so neither signature creased, Parrish opened the front calfskin cover of the *eighteen seventy-two to eighteen seventy-nine* ledger. He laid Tyler’s signed protest inside the flyleaf and shut the heavy leather board. Unrolling a square of black tarred oilcloth on the counter, he stacked both calfskin volumes inside. Two leather straps buckled crosswise round the parcel.",
+    "after": "Tyler pushed both books across the walnut board. Carefully folding the foolscap protest once down the middle so neither signature creased, Parrish opened the front calfskin cover of the *eighteen seventy-two to eighteen seventy-nine* ledger. He laid Tyler’s signed protest inside the flyleaf and shut the heavy leather board. Unrolling a square of black tarred oilcloth on the counter, he stacked both calfskin volumes inside. Two leather straps buckled crosswise round the parcel."
+  },
+  {
+    "id": "E30",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "I",
+      "J"
+    ],
+    "reason": "Remove a prediction of where unseen books will lie; retain the dated return promise.",
+    "before": "Strapped behind that bay saddle rode both calfskin books, carrying Joshua’s mill page near the middle and the boy’s unpaid winter balance near the back, going down to lie open under a revenue lamp for ten nights.",
+    "after": "Strapped behind that bay saddle rode both calfskin books, carrying Joshua’s mill page near the middle and the boy’s unpaid winter balance near the back. Parrish’s receipt named the twenty-eighth."
+  },
+  {
+    "id": "E31",
+    "chapter": 7,
+    "file": "07-the-store-debt.md",
+    "lenses": [
+      "C",
+      "I",
+      "K"
+    ],
+    "reason": "Retain the ten elapsed nights but remove a nonexistent statutory receipt and Joshua’s unsupported view of the books under a lamp.",
+    "before": "Five weeks back, on Tuesday, the twenty-eighth of January, a revenue clerk from Bakersville had laid Hoss Tyler’s two calfskin ledgers back on the walnut desk unblotted and untorn, keeping Parrish’s ten-day statutory receipt to the hour. Ten winter nights those two books had lain open under a brass lamp in town.",
+    "after": "Five weeks back, on Tuesday, the twenty-eighth of January, a revenue clerk from Bakersville had laid Hoss Tyler’s two calfskin ledgers back on the walnut desk unblotted and untorn, on the day named in Parrish’s receipt. The books had been away for ten winter nights."
+  },
+  {
+    "id": "E32",
+    "chapter": 7,
+    "file": "07-the-store-debt.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Preserve the March taking and a receipt as story events without presenting an unverified commissioner’s subpoena-and-seizure form as established practice.",
+    "before": "“Subpoena and seizure receipt out of the United States commissioner’s office at Bakersville, Mister Tyler,” the deputy marshal read out. “Impounding both original day books of Hosea Tyler—eighteen sixty-one to eighteen seventy-one and eighteen seventy-two to eighteen seventy-nine—for production before the Circuit Court of the United States at Statesville on the third Monday of April next.”",
+    "after": "“These two day books are to go to the United States Circuit Court at Statesville in April, Mister Tyler,” the deputy marshal said. “The paper is your receipt.”"
+  },
+  {
+    "id": "E33",
+    "chapter": 7,
+    "file": "07-the-store-debt.md",
+    "lenses": [
+      "C",
+      "I"
+    ],
+    "reason": "The protest is an object and a claim by its writer, not a self-authenticating certification of the books for federal court.",
+    "before": "Down on the open page shone his own wet receipt—*by order of the agent*—bound inside the same book his January protest had certified true for federal court.",
+    "after": "Down on the open page shone his own wet receipt—*by order of the agent*. His January protest lay inside the front cover."
+  },
+  {
+    "id": "E34",
+    "chapter": 7,
+    "file": "07-the-store-debt.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Preserve the refused appointment and Parrish’s manipulation without inventing a blanket Raum regulation.",
+    "before": "“That is a difficulty of the service, Matthew,” Parrish said gently. “Under Commissioner Raum’s rules since August of seventy-six, no internal revenue agent holds authority to commission deputies or place any written promise of office in a witness’s hand before court. A letter from me today would taint my return at Washington and ruin your standing on the April docket.”",
+    "after": "“That is a difficulty of the service, Matthew,” Parrish said gently. “I cannot commission you or give you a promise of office for this. A letter from me today may come before the court and spoil the case.”"
+  },
+  {
+    "id": "E35",
+    "chapter": 7,
+    "file": "07-the-store-debt.md",
+    "lenses": [
+      "I",
+      "F"
+    ],
+    "reason": "Replace an unseen pocket and a prophetic claim with the money and papers Joshua can actually observe.",
+    "before": "Matthew stood rigid beside the salt barrels. Not a silver dime sat in his pocket. Not a scrap of paper carried his name. Out behind Tyler’s corncrib stood a bay mule the boy could not ride back up Elk Cove.",
+    "after": "Matthew stood rigid beside the salt barrels. The silver lay in Tyler’s till; Parrish had given him no paper."
+  },
+  {
+    "id": "E36",
+    "chapter": 7,
+    "file": "07-the-store-debt.md",
+    "lenses": [
+      "K"
+    ],
+    "reason": "Correct the flour-sack blocking: both bags are already in the scale room; do not invent their return to the mare.",
+    "before": "Reaching his claybank mare, Joshua snatched her halter strap loose, drew his clasp knife with his teeth, and slashed twice upward through the rawhide pack lashings. Both two-bushel bags of bolted flour thudded heavy into the red mud beside Tyler’s sill.",
+    "after": "Reaching his claybank mare, Joshua snatched her halter strap loose."
+  },
+  {
+    "id": "E37",
+    "chapter": 8,
+    "file": "08-the-cold-still.md",
+    "lenses": [
+      "C",
+      "I"
+    ],
+    "reason": "Qualify the unverified exact fire date and claim that every deed copy everywhere was destroyed; the 1873 Boone fire is supported, not exclusive survival of this fictional deed.",
+    "before": "Six springs back, on the twenty-third of March in seventy-three, fire had taken the wooden Watauga courthouse over at Boone down to red brick and white ash. Every antebellum deed book in that county went up the chimney in smoke. No other copy of her father’s root title existed anywhere on earth.",
+    "after": "Fire had taken the Watauga courthouse over at Boone in seventy-three, and many of the county’s deed books with it. Her father’s paper was the only copy she had ever seen."
+  },
+  {
+    "id": "E38",
+    "chapter": 8,
+    "file": "08-the-cold-still.md",
+    "lenses": [
+      "K"
+    ],
+    "reason": "Attach fifty pounds only to the salt sack, not to coffee and shirting.",
+    "before": "Equally plain stood the fifty-pound bags of Kanawha salt, green coffee, and heavy Piedmont shirting brought back from Cranberry Forks without a silver coin leaving the shelf.",
+    "after": "Equally plain stood the fifty-pound sack of Kanawha salt, the green coffee, and the heavy Piedmont shirting brought back from Cranberry Forks without a silver coin leaving the shelf."
+  },
+  {
+    "id": "E39",
+    "chapter": 8,
+    "file": "08-the-cold-still.md",
+    "lenses": [
+      "C",
+      "I"
+    ],
+    "reason": "Make the protection of the separate estate Margaret’s understanding, not a categorical statement about every creditor or federal claim.",
+    "before": "No clerk had needed to tell her why an eighty-gallon copper kettle sat bricked inside her father’s log barn instead of Joshua’s mortgaged mill lot. Under North Carolina law no storekeeper’s judgment touched a wife’s separate land. Nor could any husband lease or charge one foot of his wife’s dirt unless a county clerk or magistrate took her privy examination apart from her husband and certified her free consent under seal.",
+    "after": "No clerk had needed to tell her why an eighty-gallon copper kettle sat bricked inside her father’s log barn instead of Joshua’s mortgaged mill lot. She had been told that a husband’s creditor could not touch a wife’s separate land, and that Jacob could not lease it without her consent taken apart from him and certified by a clerk or magistrate."
+  },
+  {
+    "id": "E40",
+    "chapter": 8,
+    "file": "08-the-cold-still.md",
+    "lenses": [
+      "C",
+      "H"
+    ],
+    "reason": "Keep the search and inventory as Parrish’s directions, not an unsupported universal requirement under §3453.",
+    "before": "“Under section thirty-four fifty-three, madam,” Parrish said, “the sworn appraisers are required to walk through connected structures to verify no unstamped spirits stand concealed indoors and to note personal chattels upon the schedule. Give them room by the hearth, and nothing of yours will be disordered.”",
+    "after": "“My appraisers will walk through the connected rooms, madam,” Parrish said. “They’ll look for untaxed spirits and note what they find. Give them room by the hearth, and nothing of yours will be disordered.”"
+  },
+  {
+    "id": "E41",
+    "chapter": 8,
+    "file": "08-the-cold-still.md",
+    "lenses": [
+      "C",
+      "I",
+      "J"
+    ],
+    "reason": "Remove repeated notice explanation and the narrator’s claim that no other copy of the deed exists.",
+    "before": "The notice named land alone, not the still or other goods. The government named all forty acres. No judgment had made every acre forfeit. The court would decide which land, if any, served the still. Her title lay on one folded Watauga sheet on the mantel. The burned courthouse had left no other copy.",
+    "after": "The notice named land alone, not the still or other goods. No judgment had made the forty acres forfeit. Her father’s Watauga deed lay on the mantel. The entry at Boone had burned."
+  },
+  {
+    "id": "E42",
+    "chapter": 9,
+    "file": "09-the-term-1879.md",
+    "lenses": [
+      "C",
+      "H",
+      "I"
+    ],
+    "reason": "Keep Margaret’s understanding consistent with the qualified deed-copy language; this is not a finding that no other copy survives.",
+    "before": "“There isn’t another. The book at Boone burned.”",
+    "after": "“It’s the only one I know of. The book at Boone burned.”"
+  },
+  {
+    "id": "E43",
+    "chapter": 11,
+    "file": "11-margarets-book.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Spell the spoken honorific consistently with the manuscript’s usual Mister form.",
+    "before": "“Mr. Parrish,” he said. “He asked us to measure the forty acres.”",
+    "after": "“Mister Parrish,” he said. “He asked us to measure the forty acres.”"
+  },
+  {
+    "id": "E44",
+    "chapter": 11,
+    "file": "11-margarets-book.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Spell the spoken honorific consistently with the manuscript’s usual Mister form.",
+    "before": "The man leaned the stake against the stone and opened the sheet, flattening a curled corner. “A description Mr. Parrish sent me. My name is Buchanan. This is Gray.”",
+    "after": "The man leaned the stake against the stone and opened the sheet, flattening a curled corner. “A description Mister Parrish sent me. My name is Buchanan. This is Gray.”"
+  },
+  {
+    "id": "E45",
+    "chapter": 11,
+    "file": "11-margarets-book.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Spell the spoken honorific consistently with the manuscript’s usual Mister form.",
+    "before": "“That’s the barn named in Mr. Parrish’s notice. You may put the building on your drawing.”",
+    "after": "“That’s the barn named in Mister Parrish’s notice. You may put the building on your drawing.”"
+  },
+  {
+    "id": "E46",
+    "chapter": 11,
+    "file": "11-margarets-book.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Spell the spoken honorific consistently with the manuscript’s usual Mister form.",
+    "before": "“I can’t say where it will go after I give it to Mr. Parrish.”",
+    "after": "“I can’t say where it will go after I give it to Mister Parrish.”"
+  },
+  {
+    "id": "E47",
+    "chapter": 11,
+    "file": "11-margarets-book.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Spell the spoken honorific consistently with the manuscript’s usual Mister form.",
+    "before": "He tucked the sample back under his arm, then reached into his coat. “I came by Mr. Tyler’s yesterday. He had this for you.”",
+    "after": "He tucked the sample back under his arm, then reached into his coat. “I came by Mister Tyler’s yesterday. He had this for you.”"
+  },
+  {
+    "id": "E48",
+    "chapter": 11,
+    "file": "11-margarets-book.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Spell the spoken honorific consistently with the manuscript’s usual Mister form.",
+    "before": "“I asked at the Forge last time I went,” Thomas said. “It hadn’t come then. Mr. Tyler said I could bring it over.”",
+    "after": "“I asked at the Forge last time I went,” Thomas said. “It hadn’t come then. Mister Tyler said I could bring it over.”"
+  },
+  {
+    "id": "E49",
+    "chapter": 14,
+    "file": "14-the-burning.md",
+    "lenses": [
+      "B",
+      "C",
+      "K"
+    ],
+    "reason": "Keep the hired man’s intentional ignition while avoiding the unverified assertion that spilled whiskey carries the flame at this temperature.",
+    "before": "The straw caught along the broken staves. A low flame ran through the spilled whiskey and lifted where it reached dry chaff.",
+    "after": "The straw caught along the broken staves. A low flame lifted through the dry chaff along the floor."
+  },
+  {
+    "id": "E50",
+    "chapter": 16,
+    "file": "16-first-blood.md",
+    "lenses": [
+      "E",
+      "G"
+    ],
+    "reason": "Trim one repeated adjustment during the long aid sequence while retaining the deputy’s voice, care, death, and Joshua’s choices.",
+    "before": "The deputy swallowed once. Joshua wet his lips again, then returned to the pad. A thread had come loose from the neckcloth and lay across the man’s shirt. Joshua tucked it beneath his hand.",
+    "after": "The deputy swallowed once. Joshua wet his lips again, then returned to the pad."
+  },
+  {
+    "id": "E51",
+    "chapter": 6,
+    "file": "06-gaugers-work.md",
+    "lenses": [
+      "H"
+    ],
+    "reason": "Apply R-17’s federal register: Parrish uses Bureau language for untaxed spirits, not the mountain term blockade.",
+    "before": "“No special-tax stamp hangs posted above your shelf, Mister Tyler,” Parrish said pleasantly. “And three gallons of untaxed blockade spirit sit behind your molasses cask.”",
+    "after": "“No special-tax stamp hangs posted above your shelf, Mister Tyler,” Parrish said pleasantly. “And three gallons of untaxed spirit sit behind your molasses cask.”"
+  }
+]

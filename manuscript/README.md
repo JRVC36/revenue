@@ -3,6 +3,45 @@
 **One canonical Markdown file per chapter** (Style Guide §6.1). Nothing else lives here — no outlines,
 no notes, no "chapter 2 draft FINAL v3".
 
+## Chapter index
+
+The links below open the editable Git source. For a continuous read, use the [full browser copy](../deliverables/REVENUE-full-manuscript.html) or [Markdown copy](../deliverables/REVENUE-full-manuscript.md).
+
+### Act One: The Threshold
+
+- [01 — The Water Is Right](01-the-water-is-right.md)
+- [02 — Powder on the Ridge](02-powder-on-the-ridge.md)
+- [03 — The Office](03-the-office.md)
+- [04 — What a No Costs](04-what-a-no-costs.md)
+- [05 — Keep Making It](05-keep-making-it.md)
+- [06 — Gauger’s Work](06-gaugers-work.md)
+- [07 — The Store Debt](07-the-store-debt.md)
+- [08 — The Cold Still](08-the-cold-still.md)
+### Act Two: The Weight of It
+
+- [09 — The Term, 1879](09-the-term-1879.md)
+- [10 — The Empty Year](10-the-empty-year.md)
+- [11 — Margaret’s Book](11-margarets-book.md)
+- [12 — The Name](12-the-name.md)
+- [13 — Johnson City](13-johnson-city.md)
+- [14 — The Burning](14-the-burning.md)
+- [15 — The Missing Page](15-the-missing-page.md)
+- [16 — First Blood](16-first-blood.md)
+- [17 — The Letters](17-the-letters.md)
+### Act Three: The Reckoning
+
+- [18 — “We End It.”](18-we-end-it.md)
+- [19 — The Warning](19-the-warning.md)
+- [20 — The Return](20-the-return.md)
+- [21 — The Ambush](21-the-ambush.md)
+- [22 — The Search](22-the-search.md)
+- [23 — The Deposition](23-the-deposition.md)
+- [24 — The Surrender](24-the-surrender.md)
+- [25 — The Term, 1881](25-the-term-1881.md)
+- [26 — Did She Know?](26-did-she-know.md)
+- [27 — The Mill Sold](27-the-mill-sold.md)
+- [28 — The Far Side of the Ridge](28-the-far-side-of-the-ridge.md)
+
 **Current drafts:** `09-the-term-1879.md` runs from the April 18 departure through the trial and
 Caleb's April 26 request. `10-the-empty-year.md` continues at the mill gate and runs through the
 November 11 boundary encounter. `11-margarets-book.md` ends with Caleb's hand extended for Matthew's
@@ -10,20 +49,33 @@ letter; `12-the-name.md` ends November 13 as Caleb summons three companions and 
 bridle. `13-johnson-city.md` continues that ending through the encounter with Matthew and the return
 to Harper's gate on November 17. `14-the-burning.md` continues at the barn; `15-the-missing-page.md`
 carries the examination into January; `16-first-blood.md` follows the road shooting; and
-`17-the-letters.md` reaches December 11, 1880. **Chapters 9–13 have been reviewed and primarily
-approved by the author**. Chapters 14–17 have received editorial continuity and quality checks but
-await author review; see `docs/act-2-draft-review.md`. Historical and legal checks remain open. The
-compiler includes every numbered chapter, currently 1–17.
+`17-the-letters.md` reaches December 11, 1880. `18-we-end-it.md` begins at that handoff, and
+Chapters 19–28 continue through the November 1881 ending. **Prior versions of Chapters 9–13 received
+qualified primary approval.** Other local revisions remain under review except for specific author
+decisions in the revision log. Chapters 14–28 await broader author review; see `docs/editorial-revisions.md`, `docs/act-2-draft-review.md`
+and `docs/act-3-draft-review.md`.
+The three documentary epilogue pieces are separate and not yet drafted. Historical and legal checks
+remain open. The shared compiler includes every numbered chapter, currently 1–28; its TTS output has
+known conversion defects and is not production-ready.
 
 Chapter 1's newer Drive opening and Chapter 8's land-only notice are reconciled into Git. The separate
 Drive working compilation still includes only Chapters 1–12 and labels Chapters 9–12 reviewed and
 primarily approved; the [Chapter 13 working Doc](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
-is separate and carries the same qualified status. The earlier eight-chapter compilation remains a reference.
-Chapters 14–17 are separate [Drive review drafts](../docs/drive-sync-status.md#manuscript-and-review-files),
-not additions to the older compilation or Chapter 13 Doc. `tools/stage_review.py` builds a scoped
-1–12 review from source and stages the separate Chapter 13; `--through 13` creates a differently
-named, labeled 1–13 review build locally, and `--through 17` creates a 1–17 build plus separate
-chapter files that label 14–17 as awaiting author review.
+is separate and carries the same qualified status. Chapters 14–17 are separate [Drive review drafts](../docs/drive-sync-status.md#manuscript-and-review-files).
+A new [1–28 working Google Doc](https://docs.google.com/document/d/1137eja4V9hT0xZzPArpA74Buexx8amAp8nlW3zke548/edit)
+and [local browser copy](../deliverables/REVENUE-full-manuscript.html) both cover all 28 chapters, but
+**the Drive Doc predates this local revision**. Chapters 18–28 are included in that combined Doc, not in
+separate individual Drive Docs. At the earlier export, its chapter text, paragraph and scene breaks, and
+italics matched the preserved pre-revision sources; comments, suggestions, later edits and visual pagination
+were not checked.
+
+`tools/stage_review.py` builds a scoped 1–12 review and stages Chapter 13; `--through 13` or
+`--through 17` builds different local review scopes. `tools/build_full_manuscript.py` and
+`tools/build_act_three.py` build the complete and Act Three local reading copies. None uploads or merges
+Drive edits. The frozen 1–17 editorial proposal was not approved wholesale; 44 changes initially overlapped
+the local pass; five now have further adaptations and E42 was reversed at the author's direction. The
+toll passage was separately rephrased. See
+`docs/editorial-revisions.md`.
 
 The six-bushel meal transactions at forty cents per bushel are fictional quotations, not verified market
 prices. The Chapter 9 travel-money piles are the characters' estimates, not verified lodging or feed
@@ -39,7 +91,11 @@ are documented in the Chapter 13 section of `docs/period-audit.md`; local medica
 Chapters 14–17 introduce a fictional barn search and fire, selected records and examination, a deputy's
 death, questioning, partial interest payment, and prison correspondence. Their legal forms, authority,
 medical and fire mechanics, mortgage terms, correspondence, and local procedures remain open research
-questions; see the Chapters 14–17 checkpoint in the period audit.
+questions; see the Chapters 14–17 checkpoint in the period audit. Chapters 18–28 add fictional travel,
+a wound and inquiry, court and custody scenes, and a private sale while a government claim remains
+unresolved. Their prices and legal, medical, and recording mechanics are not verified. The October
+1881 *Scott v. Battle* decision date and circulation are a specific open issue; see the Act Three
+review and period audit before treating the hearing's argument as historically settled.
 
 The land scene stages Margaret leaving a written statement with a clerk; the draft has **not established
 a completed filing or receipt**. The author permits inventing the small detail of the land-claim filing.
@@ -52,14 +108,15 @@ sale. The [Early Office Museum](https://www.officemuseum.com/Pens.htm) reports a
 particular equipment is fictional. For the evidence and optional archival inquiry, see the
 [provisional Statesville research checkpoint](../docs/statesville-land-claim-research.md).
 See the [sync status](../docs/drive-sync-status.md) before any Drive update. R-22 and Gate 1/2 research
-are recorded in Git; Chapters 3, 4, 6, and 7 still need later separate legal-language passes. All nine
-reconciled working Docs were created as separate copies; compare Drive before any future update.
+are recorded in Git; a local pass revised the legal language in Chapters 3, 4, 6, and 7, but the
+underlying historical questions remain open. All nine reconciled working Docs were created as separate
+copies; compare Drive before any future update.
 
 ## Naming
 
 ```
-01-the-measured-hollow.md
-02-the-second-chain.md
+01-the-water-is-right.md
+02-powder-on-the-ridge.md
 10-the-empty-year.md
 ```
 

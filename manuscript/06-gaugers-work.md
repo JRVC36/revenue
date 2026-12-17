@@ -56,7 +56,7 @@ Hoss Tyler stood behind his high pine counter in his striped ticking apron. His 
 
 Nearest the window stood William Parrish in his long dark riding coat, hat quiet in his left hand, damp riding gloves tucked through his belt. Beside him worked a gray-whiskered stranger past fifty in gold-wired spectacles, laying a brass-cornered leather instrument case open across the cheese board: Arthur Kerr, sworn United States gauger up from the collector’s office at Statesville. Over by the stove lounged a rawboned Bakersville hostler named Carson. Red road mud crusted his knees. A Colt belt pistol rode high on his hip below a tarnished pewter deputy badge pinned crooked to his sheepskin vest.
 
-Out from behind Tyler’s big New Orleans molasses barrel they had dragged a brown three-gallon stoneware jug. Nearly thirty pounds of clear spirit sat inside it, stoppered with a shaved hickory peg and carrying no scrap of government paper on its shoulder.
+Out from behind Tyler’s big New Orleans molasses barrel they had dragged a brown three-gallon stoneware jug. It held clear spirit. A shaved hickory peg stoppered its mouth, and no scrap of government paper showed on its shoulder.
 
 Joshua walked past Carson without slowing. He carried his flour sack to the meal bin at the back of the room and stood it upright against the boards.
 
@@ -72,7 +72,7 @@ The weighted bulb sank. Twice it bobbed, then settled dead still in the clear li
 
 Bending at the waist, Kerr sighted level with the surface ring. He opened a thumb-worn red leather table book at his elbow.
 
-“Reads one hundred and nine on the stem at fifty-six degrees, Mister Parrish,” Kerr said in the dry, even voice of a man who measured fifty casks a week down at the Statesville warehouses. “True correction makes one hundred and four proof—two parts stronger than half pure spirit. Vessel holds three wine gallons even. Three and twelve-hundredths taxable proof gallons, unstamped.”
+“Fifty-six degrees, Mister Parrish,” Kerr said in the dry, even voice of a man who measured fifty casks a week down at the Statesville warehouses. “The table gives one hundred and four proof. Vessel holds three wine gallons even. Three and twelve-hundredths proof gallons, unstamped.”
 
 Carson chuckled low by the stove, shifting his tobacco into his cheek as he eyed Tyler’s bare pine wall. “Old man tucked her snug behind the sorghum hoop, didn’t he? Reckon you wasn’t looking for revenuers before dinner, Uncle Hoss.”
 
@@ -84,7 +84,7 @@ Carson shut his mouth. He spat into the sand box.
 
 Parrish stepped straight before Hoss Tyler’s slant-top desk and glanced up at the bare pine boards above the coffee drawers, where federal law required every merchant trading spirits under five gallons to tack a twenty-five-dollar annual Retail Liquor Dealer stamp. Since New Year’s Day Washington redeemed every paper greenback dollar for dollar in gold coin, yet five full weeks of a mountain axe-hand’s cash wages still went into that single square of green paper.
 
-“No special-tax stamp hangs posted above your shelf, Mister Tyler,” Parrish said pleasantly. “And three gallons of untaxed blockade spirit sit behind your molasses cask.”
+“No special-tax stamp hangs posted above your shelf, Mister Tyler,” Parrish said pleasantly. “And three gallons of untaxed spirit sit behind your molasses cask.”
 
 Tyler neither blinked nor moved a thumb. “Wagoners out of Carter County and North Fork tie at my rail six days the week to warm their toes and buy tenpenny nails,” the old storekeeper said. “Men set jugs, butter firkins, and axe-head pokes behind that barrel till they come back down the creek so stray hounds don’t knock them over. I bought no whiskey, sold no whiskey, and drank none.”
 
@@ -94,9 +94,9 @@ Tyler neither blinked nor moved a thumb. “Wagoners out of Carter County and No
 
 ---
 
-Parrish showed neither heat nor surprise. Reaching inside the breast of his dark coat, he drew out no warrant of arrest and no pistol. He laid a single folded sheet of printed Treasury foolscap across the walnut slant of Tyler’s desk, beside the two thick calfskin-bound ledgers holding eighteen winters of Cranberry Township trade.
+Parrish showed neither heat nor surprise. Reaching inside the breast of his dark coat, he drew out no warrant of arrest and no pistol. He laid a folded summons from the collector across the walnut slant of Tyler’s desk, beside the two thick calfskin-bound ledgers holding eighteen winters of Cranberry Township trade. A smaller dated receipt lay beneath it.
 
-“Under section thirty-four fifty-three, Mister Kerr will seal and remove the unstamped jug to Bakersville,” Parrish said calmly. “As to how spirits move across this counter without coin, Congress abolished the old district supervisors in August of seventy-six and transferred their full powers under section thirty-one sixty-three of the Revised Statutes to internal revenue agents. That section authorizes me to enter any building where taxable articles are kept and examine all books of account, invoices, or memoranda touching commodities subject to tax.”
+“Mister Kerr will take the jug to Bakersville,” Parrish said calmly. “As to how spirits move across this counter without coin, I applied to the collector. He has sent a summons for you to produce the books.”
 
 Over by the meal bin Joshua’s hands stopped still on the hemp sack tie.
 
@@ -104,7 +104,9 @@ Tyler’s gray brows drew together behind his steel rims. One thick veined hand 
 
 “My books hold forty widows’ meal accounts, blacksmith iron, coffin plank, and private mortgage notes,” Tyler said, his deep voice dropping low. “No sheriff in Mitchell County carries my day books off this counter.”
 
-“I am not a county sheriff, Mister Tyler,” Parrish said with unhurried courtesy. “To spare your trade inconvenience while customers wait, I am serving a formal ten-day examination receipt returnable at Bakersville on the twenty-eighth of January. Only the two store day books go into my oilcloth today. Nothing in your iron safe underneath is touched.”
+“I am not a county sheriff, Mister Tyler,” Parrish said with unhurried courtesy. “My receipt is dated today and names the twenty-eighth of January for their return. Only the two store day books go into my oilcloth today. Nothing in your iron safe underneath is touched.”
+
+Parrish slid the receipt across the desk. Tyler laid it beside the inkwell.
 
 Parrish’s forefinger rested beside the two heavy calfskin spines by the inkstand. First lay the grease-darkened volume lettered *eighteen sixty-one to eighteen seventy-one* in faded black ink across the back. Beside it lay the thick current book marked *eighteen seventy-two to eighteen seventy-nine*, carrying Joshua’s mill page near the middle and Matthew’s unpaid page near the back.
 
@@ -128,11 +130,11 @@ Kerr dipped Tyler’s pen. Beneath the flourish he signed *Arthur Kerr, United S
 
 Tyler pushed the foolscap sheet across the walnut board into Parrish’s palm like a cocked rifle.
 
-Three seconds passed while Parrish read the witnessed lines in which Hosea Tyler certified every page of both books in his own hand.
+Three seconds passed while Parrish read Tyler’s witnessed protest.
 
 “You keep a clear hand, Mister Tyler,” Parrish said.
 
-Carefully folding the foolscap protest once down the middle so neither signature creased, Parrish opened the front calfskin cover of the *eighteen seventy-two to eighteen seventy-nine* ledger. He laid Tyler’s signed protest inside the flyleaf and shut the heavy leather board. Unrolling a square of black tarred oilcloth on the counter, he stacked both calfskin volumes inside. Two leather straps buckled crosswise round the parcel.
+Tyler pushed both books across the walnut board. Carefully folding the foolscap protest once down the middle so neither signature creased, Parrish opened the front calfskin cover of the *eighteen seventy-two to eighteen seventy-nine* ledger. He laid Tyler’s signed protest inside the flyleaf and shut the heavy leather board. Unrolling a square of black tarred oilcloth on the counter, he stacked both calfskin volumes inside. Two leather straps buckled crosswise round the parcel.
 
 ---
 
@@ -158,7 +160,7 @@ Neither Joshua nor Matthew lifted a hand.
 
 Four sets of iron shoes backed clear of the rail and wheeled south into the frozen ruts of Yellow Mountain Turnpike. As they struck into a brisk road-trot toward Bakersville, the axed sheet-copper cap rang thin and hollow against the packsaddle wood at every stride until the hemlock bend hid them.
 
-Matthew stood still on the bottom step. His eyes stayed fixed down the empty red ruts. Strapped behind that bay saddle rode both calfskin books, carrying Joshua’s mill page near the middle and the boy’s unpaid winter balance near the back, going down to lie open under a revenue lamp for ten nights.
+Matthew stood still on the bottom step. His eyes stayed fixed down the empty red ruts. Strapped behind that bay saddle rode both calfskin books, carrying Joshua’s mill page near the middle and the boy’s unpaid winter balance near the back. Parrish’s receipt named the twenty-eighth.
 
 Inside the doorway Hoss Tyler spoke without inflection. “Bring your other sack in off the mare, Joshua. I’ll chalk your two hundred and twenty-four pounds on the bin lid till the twenty-eighth.”
 

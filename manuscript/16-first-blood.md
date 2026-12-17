@@ -188,7 +188,7 @@ Joshua tucked the coat around his shoulders as far as his own hands would reach.
 
 After a while the deputy asked for water. A narrow stream ran in the ditch beside them. Joshua kept one hand on the pad while he broke the thin edge of ice with the other, then cupped a little water in his palm and touched it to the man’s lips.
 
-The deputy swallowed once. Joshua wet his lips again, then returned to the pad. A thread had come loose from the neckcloth and lay across the man’s shirt. Joshua tucked it beneath his hand.
+The deputy swallowed once. Joshua wet his lips again, then returned to the pad.
 
 The deputy’s eyes were open. His gaze rested somewhere above the road. Joshua stayed where he could be seen.
 

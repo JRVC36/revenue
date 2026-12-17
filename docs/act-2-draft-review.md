@@ -1,6 +1,6 @@
 # Act Two: drafting and continuity review
 
-**Status:** Working editorial checks, not author approval or historical/legal certification. Chapters 9–13 remain reviewed and primarily approved by the author; new Chapters 14–17 await the author's review. Preliminary reviews were made in chapter order before drafting the next chapter; these entries also record later cross-chapter corrections. Word counts include dialogue and headings and are approximate.
+**Status:** These are earlier working editorial checks, not author approval or historical/legal certification. Prior versions of Chapters 9–13 received qualified primary approval; later revisions remain under review except for specific decisions recorded in the revision log. Chapters 14–17 await the author's broader review. Preliminary reviews were made in chapter order before drafting the next chapter; historical counts are approximate. For the subsequent local revisions, preserved baseline, and current checks see [editorial revisions](editorial-revisions.md).
 
 ## Chapter 14 — The Burning
 

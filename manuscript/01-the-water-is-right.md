@@ -46,7 +46,7 @@ Joshua unhooked the sack. “Your father hasn’t wagoned shelled corn to Morgan
 
 Matthew shut his mouth and took the lower corner. Together they hoisted the bag breast-high and poured the hard yellow kernels into the wide pine hopper above the millstones.
 
-North Carolina fixed a miller’s share by how close he set his stones. When Joshua lowered the upper French buhrstone almost touching the granite bedstone to grind soft white meal for a woman’s bread pan, the law gave him one-eighth of the corn, seven pounds out of every fifty-six-pound bushel. When he turned the iron adjusting screw half a round to lift the upper stone the thickness of shoe leather and crack coarse chop for livestock, his toll dropped to one-fourteenth. Four pounds to the bushel fed hogs in December. Here at the end of three dry August weeks, with old corn scarce and new field ears still milky in the shuck, every farmer up Elk Cove who rode to Joshua’s door before breakfast asked for coarse chop. Nobody fattened hogs in August.
+Joshua took his toll according to how close he set his stones. When he lowered the upper French buhrstone almost touching the granite bedstone to grind soft white meal for a woman’s bread pan, he took seven pounds out of every fifty-six-pound bushel. When he turned the iron adjusting screw half a round to lift the upper stone the thickness of shoe leather and crack coarse chop for livestock, his toll dropped to four pounds a bushel. Here at the end of three dry August weeks, with old corn scarce and new field ears still milky in the shuck, every farmer up Elk Cove who rode to Joshua’s door before breakfast asked for coarse chop. Nobody fattened hogs in August.
 
 Joshua gave the iron screw its half-turn upward. He pulled the long wooden gate lever.
 
@@ -66,7 +66,7 @@ Joshua shoved the gate lever halfway shut at once. Outside, the big wheel slowed
 
 “Hold through noon if I wedge it,” Joshua said. Reaching down with his wooden maul, he drove a tapered white-oak wedge tight between the sprung plank and the spoke.
 
-Back inside, he dipped six level four-pound scoops of chop out of the trough for his toll on the first three bags. Then he lowered the upper stone close for five minutes to sift out Margaret’s seven-pound half-peck poke of soft white bread meal before cracking the rest coarse. On the pine tally board behind the door, beneath his brother Jacob’s notched mark, Joshua chalked eight bushels ground, toll paid.
+Back inside, he dipped six level four-pound scoops of chop out of the trough for his toll on the first three bags. Then he lowered the upper stone close for five minutes to sift out Margaret’s seven-pound half-peck poke of soft white bread meal before cracking the rest coarse. On the pine tally board behind the door, beneath his brother Jacob’s notched mark, Joshua chalked eight bushels ground.
 
 Joshua shut the dam gate tight. Outside, the pond mark had dropped nine inches. It would take until one o’clock for the thin August creek to fill the dam high enough to grind those twelve bushels of white bread corn waiting against the wall.
 
@@ -106,7 +106,7 @@ Halfway down stood a forked white oak. Three old surveyor’s chops were healed 
 
 Two paces uphill of that stone, where a flat slab of blue slate was wedged tight into the clay bank, Joshua’s ditch turned sharp left on his own ground and tumbled down a rocky gully into Elk Cove Creek. Not a drop of mill water crossed the grass onto the lower tract.
 
-Joshua stepped past the granite post without slowing. Below that stone lay forty unmortgaged acres belonging not to his younger brother Jacob, who at forty-five had owed wagoners and storekeepers off and on since before the war, but to Jacob’s wife Margaret alone. Her father had deeded the tract clear out of his old Watauga land so no husband’s creditor could ever touch her roof.
+Joshua stepped past the granite post without slowing. Below that stone lay forty unmortgaged acres belonging not to his younger brother Jacob, who at forty-five had owed wagoners and storekeepers off and on since before the war, but to Jacob’s wife Margaret alone. Her father had deeded the tract clear out of his old Watauga land to keep a husband’s creditor from her roof.
 
 Up at the double-log house Margaret came out onto the breezeway planks carrying an empty salt gourd.
 
@@ -238,7 +238,7 @@ Joshua carried the six-foot bar of flat iron up into his millhouse, stood it bes
 
 Sitting on his three-legged stool, Joshua opened his mill book under the lamp. First he checked the morning’s chop line. Then he turned to the back leaf where his cash debts stood alone.
 
-Everything inside Elk Cove ran round a circle small enough for one pack mule to walk between breakfast and dark so long as trade stayed in cornmeal, whiskey jugs, and bar iron. Sixteen bushels of shelled corn hauled two wagon trips over Jonas Ridge to Morganton brought barely four dollars in small silver when valley merchants bought corn at all. Cracked coarse under Joshua’s lifted stone, malted with sprouted corn, and run twice through Jacob’s eighty-gallon kettle on Margaret’s forty acres, those sixteen bushels might make twenty gallons of clear whiskey near a hundred proof. Across Hoss Tyler’s counter that could bring twelve dollars and fifty cents in salt, coffee, cloth, and forged iron without a single United States note crossing Cranberry Creek.
+Everything inside Elk Cove ran round a circle small enough for one pack mule to walk between breakfast and dark so long as trade stayed in cornmeal, whiskey jugs, and bar iron. Sixteen bushels of corn hauled in two wagon trips over Jonas Ridge might bring four dollars in silver. Cracked coarse and run twice through Jacob’s kettle on Margaret’s ground, the same corn might make twenty gallons of whiskey. Across Hoss Tyler’s counter that could bring twelve dollars and fifty cents in store trade, not cash.
 
 On the back leaf stood the tenth of November and his mortgage interest. Twenty-four dollars in lawful money fell due at Bakersville upon the four hundred owing to Hoss Tyler against the eighty-six acres, the dam, the corn, and the road: more cash coin than a cove axe-hand cleared in a solid month of ten-hour days. No stoneware jug paid that line. Six silver dollars toward it had sat ready in those twelve bushels against his wall at noon, and now his pond lay a foot below the grinding mark while Margaret’s salt sack sat full in her kitchen.
 

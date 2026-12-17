@@ -130,7 +130,7 @@ The first hired man took a twist of dry straw from beside the crib. He struck a 
 
 “Come back!” Parrish called from the road. “Both of you, come out of there!”
 
-The straw caught along the broken staves. A low flame ran through the spilled whiskey and lifted where it reached dry chaff. The man who had lit it stepped over the hole and came through the door. His companion followed, carrying the bar. The deputy shouted for water.
+The straw caught along the broken staves. A low flame lifted through the dry chaff along the floor. The man who had lit it stepped over the hole and came through the door. His companion followed, carrying the bar. The deputy shouted for water.
 
 Thomas ran into the north crib. The cow pulled at her rope as he freed it from the post. Joshua went after him; behind them the flame climbed a strip of straw against the wall. Thomas got the rope over the cow’s head, and Joshua pushed the animal toward the passage. She turned from the heat and wedged her shoulder against the frame.
 

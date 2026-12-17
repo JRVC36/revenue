@@ -6,7 +6,7 @@ Down in the drained wheel pit Joshua braced one boot against the wet stone wall.
 
 He stepped back on the slick plank. With his boot heel he knocked the oak scotch out.
 
-Slowly the twelve-foot wheel crept half a bucket downward toward the iron patch, pulled heavy by the bolted iron strap, then stopped still. Joshua reached into his apron pocket, drew out a strip of hammered lead saved from old tea-chest lining, and tacked it beneath the opposite bucket rim with three short clout nails. He tested the rim with two fingers. The big wheel hung dead level on its center. Not an ounce favored either side. He took the cow horn of warm mutton tallow from the wall chink and greased the iron axle neck.
+Slowly the twelve-foot wheel crept half a bucket downward toward the iron patch, pulled heavy by the bolted iron strap, then stopped still. Joshua reached into his apron pocket, drew out a strip of hammered lead saved from old tea-chest lining, and tacked it beneath the opposite bucket rim with three short clout nails. He tested the rim with two fingers. The big wheel held still on its center. He took the cow horn of warm mutton tallow from the wall chink and greased the iron axle neck.
 
 Alone beneath the dripping buckets, he counted days against meal.
 
@@ -62,7 +62,7 @@ Wind rattled a loose shingle over the garner loft. A dry yellow leaf blew across
 
 “No,” Joshua said.
 
-“That is why I rode up here alone at noon instead of coming with deputy marshals before day,” Parrish said. “Washington repealed moieties in seventy-two, as I told your neighbors. What the commissioner does authorize under the detective appropriation is regular per-diem subsistence and information vouchers paid in United States notes upon my certificate alone. No voucher prints a local name on any court roll at Statesville. No witness summons ever issues.”
+“That is why I rode up here alone at noon instead of coming with deputy marshals before day,” Parrish said. “Washington repealed moieties in seventy-two, as I told your neighbors. I can recommend payment for information on a voucher. I would not put your name on a list I mean to send to the court.”
 
 Parrish drew neither pocketbook nor greenback into the light. Both gloved hands stayed quiet at his coat buttons.
 
@@ -76,15 +76,19 @@ Parrish did not blink or shift weight. “Every public miller in North Carolina 
 
 Joshua’s fingers stayed still on the cold iron wrench.
 
-“You think silence sits in the middle between your brother and the law,” Parrish said without heat. “Before sixty-eight, silence did sit in the middle. Under the present statute it does not. This January the Supreme Court ruled flatly upon section forty-four. A land forfeiture under that section does not try the owner’s temper. It tries the ground used in the business.”
+“You think silence sits in the middle between your brother and the law,” Parrish said without heat. “The Supreme Court upheld a forfeiture where a man leased his distillery to another. The tenant’s fraud cost the owner his property, though he had not known of it.”
 
 He turned his head two inches toward the open mill door. Beyond the sill the rutted track dropped past the white oak.
 
-“Where untaxed spirits are run in an unbonded barn on one deed,” Parrish said, “and the meal comes coarse off the adjoining stones, the condensing water runs out of the adjoining race, and one unfenced cart road carries wood and kegs across the line without a gate, the libel joins the whole connected premise.”
+“Where untaxed spirits are run in an unbonded barn on one deed,” Parrish said, “and the meal comes coarse off the adjoining stones, the condensing water runs out of the adjoining race, and one unfenced cart road carries wood and kegs across the line without a gate, the mill goes with the barn. The dam, the road, all of it. A second deed will not keep it out.”
 
 Parrish lifted one gloved hand an inch and let it settle back against his coat skirt.
 
-“More than that,” he said. “Under sections thirty-two eighty-one and fifty-four forty, any proprietor who knowingly suffers or permits his mill water or his road to serve an illicit distillery answers by indictment alongside the man firing the furnace. Six months to two years in prison, a thousand-dollar fine, and the United States forfeiture lien cutting clean ahead of your creditor. A man with an encumbrance at Bakersville cannot afford a federal lien ahead of his creditor, Mister Brennan.”
+“More than that,” he said. “If a man knowingly helps a distiller, I can send the facts to the attorney as well as put them in the land case. A man with an encumbrance at Bakersville cannot afford a claim against his ground, Mister Brennan.”
+
+“You told the men a land claim must go before the court,” Joshua said.
+
+“And you know what it costs a man to answer one.”
 
 “My dam waters my wheel,” Joshua said. “What runs past my wheel goes down the natural hollow where water ran before North Carolina was surveyed.”
 
@@ -92,7 +96,7 @@ Parrish lifted one gloved hand an inch and let it settle back against his coat s
 
 Five slow breaths went past between them on the dim floor. Neither raised his chin or dropped his gaze.
 
-“Come up my stair in Bakersville on any Tuesday before hard freeze, Mister Brennan,” Parrish said, “and file a plain sworn statement setting out where your mill use ends at that granite post. Do that before a warrant issues, and the line holds at that oak. Wait until deputy marshals ride down your cart track behind a gauger, and I must certify the whole connected premise from the dam apron to the lower barn.”
+“Come up my stair in Bakersville on any Tuesday before hard freeze, Mister Brennan,” Parrish said, “and give me a statement setting out where your mill use ends at that granite post. It would stand beside my description when the attorney looked at your ground. Wait until deputy marshals ride down your cart track behind a gauger, and they will send their own account.”
 
 “No,” Joshua said.
 

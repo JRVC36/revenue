@@ -20,15 +20,15 @@ On top lay her home-stitched household book, sewn from clean half-sheets. Nobody
 
 While the brown ink dried, her palm rested on two folded sheets beneath the book.
 
-Bottommost lay a heavy rag-paper deed dated November of eighteen fifty-four and headed *State of North Carolina, County of Watauga*, conveying forty acres of creek bottom and chestnut slope on Elk Cove to her father in fee simple. Six springs back, on the twenty-third of March in seventy-three, fire had taken the wooden Watauga courthouse over at Boone down to red brick and white ash. Every antebellum deed book in that county went up the chimney in smoke. No other copy of her father’s root title existed anywhere on earth.
+Bottommost lay a heavy rag-paper deed dated November of eighteen fifty-four and headed *State of North Carolina, County of Watauga*, conveying forty acres of creek bottom and chestnut slope on Elk Cove to her father in fee simple. Fire had taken the Watauga courthouse over at Boone in seventy-three, and many of the county’s deed books with it. She had never seen another copy of her father’s deed, and she was certain this was the only one left.
 
 Above it lay her own crisp postwar deed recorded down at Bakersville in sixty-eight, setting apart those same forty acres as her separate estate under article ten, section six of the new state constitution.
 
 Cold mist drifted through the half-open doorway across wet grass. Forty paces down the gentle slope, the breadth of a fenced cabbage patch, stood her father’s hewn white-oak log barn. Both heavy plank doors hung shut on wooden pins. Not a thread of woodsmoke rose through the wet shingles, nor any sour breath of cooked corn on the air. At midnight Saturday the fire under that brick arch had gone out cold.
 
-Twenty winters Margaret had boiled Jacob’s mash-stiffened shirts every Monday morning. Every autumn she had tallied to the peck what coarse chop came down Joshua’s cart road past the forked white oak. Equally plain stood the fifty-pound bags of Kanawha salt, green coffee, and heavy Piedmont shirting brought back from Cranberry Forks without a silver coin leaving the shelf.
+Twenty winters Margaret had boiled Jacob’s mash-stiffened shirts every Monday morning. Every autumn she had tallied to the peck what coarse chop came down Joshua’s cart road past the forked white oak. Equally plain stood the fifty-pound sack of Kanawha salt, the green coffee, and the heavy Piedmont shirting brought back from Cranberry Forks without a silver coin leaving the shelf.
 
-No clerk had needed to tell her why an eighty-gallon copper kettle sat bricked inside her father’s log barn instead of Joshua’s mortgaged mill lot. Under North Carolina law no storekeeper’s judgment touched a wife’s separate land. Nor could any husband lease or charge one foot of his wife’s dirt unless a county clerk or magistrate took her privy examination apart from her husband and certified her free consent under seal.
+No clerk had needed to tell her why an eighty-gallon copper kettle sat bricked inside her father’s log barn instead of Joshua’s mortgaged mill lot. She had been told that a husband’s creditor could not touch a wife’s separate land, and that Jacob could not lease it without her consent taken apart from him and certified by a clerk or magistrate.
 
 Twenty years she had kept that wall whole with her own two feet. Never once since the copper went in had Margaret set her shoe across the white-oak sill of that lower barn. Never once had her hand touched a jug. Never had she signed a paper at Bakersville. Store creditors stopped at her fence. County sheriffs stopped at her fence.
 
@@ -76,7 +76,7 @@ Jacob held both callused wrists forward together without a word. Steel ratchets 
 
 Parrish turned back toward the porch steps, hat in hand. Behind him waited the two Bakersville appraisers with board and pencil.
 
-“Under section thirty-four fifty-three, madam,” Parrish said, “the sworn appraisers are required to walk through connected structures to verify no unstamped spirits stand concealed indoors and to note personal chattels upon the schedule. Give them room by the hearth, and nothing of yours will be disordered.”
+“My appraisers will walk through the connected rooms, madam,” Parrish said. “They’ll look for untaxed spirits and note what they find. Give them room by the hearth, and nothing of yours will be disordered.”
 
 Margaret stepped silently two paces left beside her stone jamb. Both arms stayed folded across her apron band.
 
@@ -202,7 +202,7 @@ Leaning close in the failing light, Margaret read every line under her breath.
 
 “United States Internal Revenue, Sixth Collection District of North Carolina—Notice of Seizure of Land. Take notice that the United States seized on the fourth day of March, eighteen seventy-nine, as property alleged to be forfeitable under section forty-four of the Act of the twentieth of July, eighteen sixty-eight, the tract of forty acres, more or less, on Elk Cove Creek in Cranberry Township, County of Mitchell, State of North Carolina. The United States alleges that the tract, or a portion of it, was used in connection with unlawful distilling. The claim names the tract and the log barn and outbuildings connected with it; the extent of any forfeiture remains for decision in the land case. Persons claiming any right, title, or interest in the land may appear before the United States court sitting at Statesville on the third Monday of April, eighteen seventy-nine, to answer the claim. The still, worm, mash tubs, and other personal property are not included.”
 
-Ninety wagon miles led down the mountains to Statesville. The road took three full days each way across three county lines. The notice named land alone, not the still or other goods. The government named all forty acres. No judgment had made every acre forfeit. The court would decide which land, if any, served the still. Her title lay on one folded Watauga sheet on the mantel. The burned courthouse had left no other copy.
+Ninety wagon miles led down the mountains to Statesville. The road took three full days each way across three county lines. The notice named land alone, not the still or other goods. No judgment had made the forty acres forfeit. Her father’s Watauga deed lay on the mantel. The entry at Boone had burned.
 
 Margaret pulled none of the four bright tacks out of the oak. Standing still in the cold grass, she read the printed sheet a second time from top line to last line until every statute date, boundary word, and April Monday sat whole inside her head.
 

@@ -58,7 +58,7 @@ Folded across the back corner lay Matthew’s heavy double-knit winter mittens, 
 
 Joshua lifted both wool mittens in one broad palm. Outside the window, white frost already silvered the wet oak shingles of the wheel shed. A mountain boy riding two miles down to the river turnpike at sundown and coming back up Elk Cove after dark never left thick wool mittens behind on a grain chest when March air bit raw against iron stirrups.
 
-Seven weeks to the day stood between tonight and the third Monday of April at Statesville. Five weeks back, on Tuesday, the twenty-eighth of January, a revenue clerk from Bakersville had laid Hoss Tyler’s two calfskin ledgers back on the walnut desk unblotted and untorn, keeping Parrish’s ten-day statutory receipt to the hour. Ten winter nights those two books had lain open under a brass lamp in town. Joshua’s mill page sat near the middle; Matthew’s nineteen dollars and forty cents stood near the back.
+Seven weeks to the day stood between tonight and the third Monday of April at Statesville. Five weeks back, on Tuesday, the twenty-eighth of January, a revenue clerk from Bakersville had laid Hoss Tyler’s two calfskin ledgers back on the walnut desk unblotted and untorn, on the day named in Parrish’s receipt. The books had been away for ten winter nights. Joshua’s mill page sat near the middle; Matthew’s nineteen dollars and forty cents stood near the back.
 
 Creek water roared steady over the dam outside. Joshua stood still beside the chest. Slowly he laid both walnut-dyed mittens side by side on the window ledge near the oak door bar, where hands coming home in the dark would touch them first. He pinched out his tallow dip between thumb and finger and dropped the heavy bar into its iron hooks.
 
@@ -148,9 +148,9 @@ Tyler lifted his perforated tin shaker. Dry blotting sand whispered across the w
 
 Before the cover rose an inch, the deputy United States marshal stepped one pace from the front door. He laid a stiff, thrice-folded foolscap sheet beside the stoneware inkwell.
 
-“Subpoena and seizure receipt out of the United States commissioner’s office at Bakersville, Mister Tyler,” the deputy marshal read out. “Impounding both original day books of Hosea Tyler—eighteen sixty-one to eighteen seventy-one and eighteen seventy-two to eighteen seventy-nine—for production before the Circuit Court of the United States at Statesville on the third Monday of April next.”
+“These two day books are to go to the United States Circuit Court at Statesville in April, Mister Tyler,” the deputy marshal said. “The paper is your receipt.”
 
-Three full heartbeats passed. Hoss Tyler’s big veined hands stayed locked on the edges of his open ledger while nineteen dollars and forty cents of government silver sat warm inside his till drawer underneath. His gray jaw set hard as creek flint. Down on the open page shone his own wet receipt—*by order of the agent*—bound inside the same book his January protest had certified true for federal court.
+Three full heartbeats passed. Hoss Tyler’s big veined hands stayed locked on the edges of his open ledger while nineteen dollars and forty cents of government silver sat warm inside his till drawer underneath. His gray jaw set hard as creek flint. Down on the open page shone his own wet receipt—*by order of the agent*. His January protest lay inside the front cover.
 
 Slowly Tyler took his hands off the leather. Without another word he closed the heavy cover over folio one hundred and fourteen.
 
@@ -174,7 +174,7 @@ Matthew took half a step closer to the counter. Both hands twisted the damp wool
 
 Parrish drew his wet right glove back over his bare knuckles. He hooked the brass throat chain of his cape into its link. His face held neither contempt nor hurry, only grave, level courtesy.
 
-“That is a difficulty of the service, Matthew,” Parrish said gently. “Under Commissioner Raum’s rules since August of seventy-six, no internal revenue agent holds authority to commission deputies or place any written promise of office in a witness’s hand before court. A letter from me today would taint my return at Washington and ruin your standing on the April docket.”
+“That is a difficulty of the service, Matthew,” Parrish said gently. “I cannot commission you or give you a promise of office for this. A letter from me today may come before the court and spoil the case.”
 
 Matthew’s thumbs stopped dead on his cap brim. All color drained out of his young face under the yellow lamp.
 
@@ -182,7 +182,7 @@ Matthew’s thumbs stopped dead on his cap brim. All color drained out of his yo
 
 “I heard what you asked, and two parts of it stand kept to the letter,” Parrish answered in that same unhurried, courteous tone. “After the Statesville sitting closes in April, I shall forward a voucher to Washington recommending such discretionary allowance as the commissioner and the secretary approve. Leave a post-office direction with the postmaster at Johnson City when you cross the state line, so the Treasury order reaches you.”
 
-Matthew stood rigid beside the salt barrels. Not a silver dime sat in his pocket. Not a scrap of paper carried his name. Out behind Tyler’s corncrib stood a bay mule the boy could not ride back up Elk Cove.
+Matthew stood rigid beside the salt barrels. The silver lay in Tyler’s till; Parrish had given him no paper.
 
 ---
 
@@ -202,7 +202,7 @@ Neither man spoke a word. Tyler did not bar the rear door and offered no excuse.
 
 Joshua stepped backward without a sound on the flour-dusted boards. He eased the rear crib door open six inches and slipped out into the blind white fog.
 
-Behind the log corncrib Matthew’s bay mule turned its head over the cedar rail as Joshua ran past. Reaching his claybank mare, Joshua snatched her halter strap loose, drew his clasp knife with his teeth, and slashed twice upward through the rawhide pack lashings. Both two-bushel bags of bolted flour thudded heavy into the red mud beside Tyler’s sill.
+Behind the log corncrib Matthew’s bay mule turned its head over the cedar rail as Joshua ran past. Reaching his claybank mare, Joshua snatched her halter strap loose.
 
 Muffled hoofbeats and curb chains already clinked up the lower creek road at the mouth of Elk Cove, five mounted men and a laden packhorse falling in ahead of Parrish and the marshal. Joshua swung himself belly-down across the bare wooden pack tree without stirrups and wrenched the mare’s head hard left off the gravel. Driving both boot heels into her ribs, he sent her straight up the steep rocky sheep trace through dripping laurel and black hemlock behind Beech Knob.
 

@@ -5,8 +5,12 @@
 **Cross-checked against:** `Books/Appalachian Drama/` (The Bound Tree: `appalachian-drama.md`,
 `period-audit.md`, the four bibles), for house conventions.
 **Date:** 2026-10-26 · **Status:** historical questions and research leads, not current canon. Author
-rulings are recorded in `canon/canon-v1.md` (now through R-21); specific research gates remain open in
+rulings are recorded in `canon/canon-v1.md` (now through R-22); specific research gates remain open in
 `docs/act-2-beat-sheet.md`. Earlier proposals in this document are not requests to reopen settled decisions.
+Chapters 18–28 are now drafted but await author review. The [Act Three checkpoint](period-audit.md)
+and [chapter review](act-3-draft-review.md) qualify this earlier log, especially venue, *Scott v. Battle*,
+federal property reach, the private sale and deed-of-trust release, sentence, and the closing sound. The
+1881 legal outcome and all local proceedings remain unverified.
 
 ---
 
@@ -416,8 +420,9 @@ not proof of fraud. Contiguity alone does not establish forfeiture of an entire 
 The author's selected land-only notice does not make the land safe or decide the case. Section 3460's
 $250 costs bond is for a distinct qualifying goods process, conditional on statutory scope and an
 appraisal at $500 or less; it does not establish a land bond or two freeholder sureties. The exact local
-land-claim form and any separate security, appraisal, sale timing, and authority for destruction of the
-tubs remain open. The Chapter 9 draft leaves a statement with a clerk and stages no sale. See
+land-claim form and any separate security, appraisal, and sale timing remain open. The March 1, 1879
+amendment to §3332 provides conditional seizure-time authority for tubs, but its fit to this raid remains
+open; see the raid-destruction finding in the Period Audit. The Chapter 9 draft leaves a statement with a clerk and stages no sale. See
 [Period Audit Gate 1](period-audit.md) and the [Statesville checkpoint](statesville-land-claim-research.md).
 
 ## 3. Questions: direction, characters, style, voice

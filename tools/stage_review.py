@@ -4,8 +4,9 @@
 The default compilation is Chapters 1–12 even if later chapters exist. Use
 ``--through 13`` or ``--through 17`` for separately named and correctly labeled
 1–13 or 1–17 builds. Chapters beyond the author's primarily approved range are
-marked as awaiting author review. Each build uses its selected sources, never the
-all-chapter dist/revenue.* outputs. If Chapter 13 exists, its separate working-copy
+marked as awaiting author review. Qualified approval refers to prior versions,
+not automatic approval of later revisions. Each build uses its selected sources,
+never the all-chapter dist/revenue.* outputs. If Chapter 13 exists, its separate working-copy
 HTML is also staged; a wider build additionally stages each later chapter through N
 with its individual review status.
 The TTS file is text, not generated audio. [[PAGE_BREAK]] markers in compilations
@@ -44,8 +45,8 @@ def chapter_span(first: int, last: int, spoken: bool = False) -> str:
 def primary_statement(through: int, spoken: bool = False) -> str:
     last = min(through, LAST_PRIMARILY_APPROVED)
     span = chapter_span(FIRST_REVIEWED, last, spoken)
-    verb = "has" if last == FIRST_REVIEWED else "have"
-    return f"{span} {verb} been reviewed and primarily approved by the author"
+    return (f"Prior versions of {span.lower()} were reviewed and primarily approved by the author; "
+            "any subsequent changes await review")
 
 
 def pending_statement(through: int, spoken: bool = False) -> str:
@@ -72,11 +73,10 @@ def label_html(source: str, through: int = 12) -> str:
         f'<p style="text-align:center"><b>WORKING COPY — Chapters 1–{through}. '
         f'{status} The novel is unfinished.</b></p>'
     )
-    reviewed = chapter_span(FIRST_REVIEWED, min(through, LAST_PRIMARILY_APPROVED))
     pending_note = f" {pending}." if pending else ""
     act_notice = (
-        f'<p style="text-align:center"><b>{reviewed}: reviewed and primarily approved '
-        f'by the author.{pending_note} Historical and legal research remains open.</b></p>'
+        f'<p style="text-align:center"><b>{primary}.{pending_note} '
+        f'Historical and legal research remains open.</b></p>'
     )
     return source.replace(title_page, title_page + "\n" + title_notice, 1).replace(
         act_two, act_two + "\n" + act_notice, 1
@@ -92,7 +92,8 @@ def label_tts(source: str, through: int = 12) -> str:
     pending = pending_statement(through, spoken=True)
     pending_note = f" {pending}." if pending else ""
     status = f"{primary}.{pending_note} Historical and legal research remains open."
-    notice = f"Working copy. Chapters one through {last}. {status} The novel is unfinished.\n\n"
+    notice = (f"Working copy. Chapters one through {last}. {status} The novel is unfinished. "
+              "This text to speech script has known conversion defects and is not production ready.\n\n")
     return notice + source.replace(act_two, act_two + status + "\n\n", 1)
 
 
@@ -128,7 +129,8 @@ def render_separate_chapter(chapters: list[dict], number: int) -> str | None:
     if source.count("<body>") != 1:
         raise ValueError("Unexpected chapter HTML layout; review status was not added")
     if FIRST_REVIEWED <= number <= LAST_PRIMARILY_APPROVED:
-        status = f"Chapter {number} has been reviewed and primarily approved by the author."
+        status = (f"A prior version of Chapter {number} was reviewed and primarily approved by the author; "
+                  "any subsequent changes await review.")
     elif number > LAST_PRIMARILY_APPROVED:
         status = f"Chapter {number} awaits author review."
     else:

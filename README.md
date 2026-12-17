@@ -3,7 +3,16 @@
 **A novel. Western North Carolina, 1878–1881.** The whiskey tax at ninety cents on the proof gallon, and
 the law that takes the land underneath the still. A railroad is coming the whole time and never shows up.
 
-Status: **Act One drafted and line-edited** (`manuscript/01..08.md`), with several legal-language passages flagged for later revision; its blueprint is `docs/act-1-beat-sheet.md`. **Act Two's detailed outline is author-approved** (R-21). Chapters 9–13 have been reviewed and primarily approved by the author. Chapters 14–17 are drafted and editor-reviewed, and await the author's review; Chapter 18 onward is not drafted. Historical research gates remain open. Git is the working source; Drive copies and their scope are recorded in the [sync status](docs/drive-sync-status.md). Working title `REVENUE`; the subtitle is working.
+Status: **All 28 main-story chapters are drafted and a local editorial revision is ready for review.** Prior versions of Chapters 9–13 received qualified primary approval; other revisions remain under review except for specific decisions in the revision log. Chapters 14–28 await broader author review. The separate three-document epilogue is unwritten, and important historical and legal research remains open. The [revision log](docs/editorial-revisions.md) records the changes and their overlap with—but not wholesale adoption of—the [frozen 1–17 proposal](editorial-review/README.md). The earlier draft is [preserved](snapshots/pre-editorial-revisions/README.md). Drive snapshots predate this local revision; see [sync status](docs/drive-sync-status.md).
+
+## Start here
+
+- **Read the revised Chapters 1–28:** [browser copy](deliverables/REVENUE-full-manuscript.html) · [Markdown](deliverables/REVENUE-full-manuscript.md). The [earlier Google Doc](https://docs.google.com/document/d/1137eja4V9hT0xZzPArpA74Buexx8amAp8nlW3zke548/edit) does not include this local revision.
+- **Find a chapter or document:** [chapter index](manuscript/README.md#chapter-index) · [project index](docs/project-index.md) · [Drive Start Here](https://docs.google.com/document/d/1hJipzxkbnWDz7w9uF1cNUiF16FrHRm8U43eGgrZk-KY/edit).
+- **Read Act Three only:** [browser copy](deliverables/REVENUE-act-three.html) · [Markdown](deliverables/REVENUE-act-three.md) · [chapter checks](docs/act-3-draft-review.md).
+- **Review changes:** [revision log](docs/editorial-revisions.md) · [exact diff](docs/editorial-revisions.patch) · [earlier draft](snapshots/pre-editorial-revisions/README.md) · [frozen 1–17 proposal](editorial-review/README.md).
+
+Reading copies are snapshots, not a two-way sync. At the earlier export, the native Google Doc's chapter bodies, paragraph and scene breaks, and italics matched the **pre-revision** sources. Later Drive edits, comments, suggestions, and visual pagination were not checked. Compare those before replacing or merging any Drive document.
 
 ---
 
@@ -24,6 +33,7 @@ docs/
   act-1-beat-sheet.md             detailed scene-by-scene blueprint for Act One (Chapters 1–8)
   act-2-beat-sheet.md             author-approved outline and research gates for Act Two (Chapters 9–17)
   act-2-draft-review.md           chapter-by-chapter editorial checks and open gates (Chs. 14–17)
+  act-3-draft-review.md           per-chapter quality/continuity checks and open gates (Chs. 18–28)
   act-1-style-audit.md            prose-level historical-fiction style audit & change logs (Chs. 1–8)
   author-style-guide.md           standing craft rules (verbatim from Drive; repo copy wins)
   outline-v1-verbatim.md          the outline as written in Drive, unaltered, with line numbers
@@ -34,9 +44,13 @@ docs/
   query-letter.md                 original query draft (not submission-ready)
   revision-drafts/                separate query, lean Chapter 1, and author-review notes
   statesville-land-claim-research.md   provisional Chapter 9 research checkpoint
-  drive-sync-status.md            review copies, verification limits, and sync precautions
+  project-index.md                task-oriented map of current, proposed, and historical material
+  drive-start-here.md             local counterpart of the Drive landing guide
+  drive-sync-status.md            Drive locations, verification limits, and sync precautions
   drive-snapshots/                preserved references from earlier native Drive Docs
   six-phase-editorial-report.md   historical eight-chapter evaluation
+  editorial-revisions.md          current pass, review boundaries, and remaining research
+  editorial-revisions.patch       exact changes relative to preserved chapter sources
   bibles/
     character-bible.md            who wants what, what they will not say, and how each of them talks
     historical-context-bible.md   the 1878–82 revenue war, the court, the railroad, what is invented
@@ -44,9 +58,21 @@ docs/
     related-documents-bible.md    what exists where, and the archive list still owed
 manuscript/
   NN-chapter-slug.md              one file per chapter (see manuscript/README.md)
+deliverables/
+  README.md                       guide to generated snapshots
+  REVENUE-full-manuscript.*       browser and Markdown reading copies, Chapters 1–28
+  REVENUE-act-three.*             browser and Markdown reading copies, Chapters 18–28
+  REVENUE-editorial-proposal-1-17.zip  separate, unapproved proposal snapshot
+editorial-review/                 frozen 1–17 proposal, not adopted wholesale
+snapshots/pre-editorial-revisions/  28 original chapters and four earlier reading copies
 tools/
   check.py                        anachronism + continuity linter, built FROM the vocabulary bible
   readability.py                  narration-only sentence and syllable diagnostics
+  build_full_manuscript.py        deterministic local 1–28 reading copies; no Drive upload
+  build_act_three.py              deterministic local Act Three reading copies; no Drive upload
+  verify_google_doc_export.py     compare DOCX/text exports with chosen 1–28 sources
+  verify_frozen_proposal.py       verify preserved snapshot and original proposal, read-only
+  package_editorial_review.py     package or verify the separate proposal ZIP
   compile.py                      dist/revenue.md · dist/revenue.html · dist/revenue-audiobook.txt
   drive_stage.py                  dist/drive/{chapters,docs}/*.html staged for Google Docs sync
   stage_review.py                 scope and label review builds; stage standalone Chapter 13
@@ -64,7 +90,16 @@ python3 tools/check.py                      # lint manuscript/ — a BAN exits 1
 python3 tools/check.py --stats              # Pass-4 audit: the tic count, dash and filter budgets
 python3 tools/check.py --all                # sweep the outline and the gap list too (bibles excluded)
 python3 tools/readability.py                # per-chapter rhythm report (dialogue is not scored)
-python3 tools/compile.py                    # build dist/ (md + typeset html + TTS script)
+python3 tools/build_full_manuscript.py       # local browser and Markdown copies, Chs. 1–28
+python3 tools/build_full_manuscript.py --check # verify copies against sources, read-only
+python3 tools/build_act_three.py             # local browser and Markdown reading copies, Chs. 18–28
+python3 tools/build_act_three.py --check     # verify reading copies against current source, read-only
+python3 tools/verify_google_doc_export.py path/to/export.docx --text path/to/export.txt # compare with current sources
+python3 tools/verify_google_doc_export.py path/to/export.docx --source snapshots/pre-editorial-revisions/manuscript # compare earlier snapshot
+python3 tools/verify_frozen_proposal.py      # verify the proposal against its preserved baseline
+python3 tools/package_editorial_review.py --check # verify the proposal ZIP
+python3 tools/compile.py --only md          # all chapters; import build contains page-break markers
+python3 tools/compile.py --only html        # all chapters; Docs import requires follow-up formatting
 python3 tools/drive_stage.py                # stage individual chapters & docs HTML for Drive sync
 python3 tools/stage_review.py               # stage 1–12 review and separate Chapter 13
 python3 tools/stage_review.py --through 13  # optional distinct 1–13 review and TTS
@@ -77,29 +112,18 @@ No third-party packages, Python 3.9 standard library only. **Git is the working 
 `docs/`, and `manuscript/`). Drive is a sharing and review workspace that may also contain newer edits:
 compare before mirroring, and do not replace a native Doc wholesale merely because it has the same name.
 Google Docs uploads of the compiled HTML require a document-wide Georgia font pass and conversion of the
-`[[PAGE_BREAK]]` markers into real page breaks in reverse index order.
+`[[PAGE_BREAK]]` markers into real page breaks in reverse index order. The shared compiler's TTS conversion
+has known corruption of ordinary `am`/`ma’am`, some dialogue `No.` and interruptions; do not treat its output
+as production-ready. The separate 1–17 proposal has its own guarded TTS build, which still needs listening.
 
-### Current Drive sync
+### Current Drive workspace
 
-- The newer Drive Chapter 1 opening and Chapter 8 land-only notice have been reconciled into Git.
-  Chapters 1–12 have individual Drive copies; Chapters 9–13 are **reviewed and primarily approved**.
-- The [1–12 working compilation](https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit)
-  and [current TTS text script](https://drive.google.com/file/d/1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF/view)
-  carry the updated status. [Chapter 13](https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit)
-  is a separate working Doc, not part of that compilation. The new [Chapters 14–17](docs/drive-sync-status.md#manuscript-and-review-files)
-  are separate Drive drafts awaiting author review; their editorial ledger remains in the repository.
-  No existing Drive document or TTS script has been replaced. The pre-approval 1–12 TTS script and
-  earlier eight-chapter compilation and TTS files remain as historical references.
-- Original and revised queries, the unapproved lean Chapter 1, review notes, and the provisional
-  Statesville research checkpoint are in [Author Review](https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6).
-- R-22 and Gates 1–2 have been selectively reconciled alongside continuity and sentencing cautions.
-  All nine new reconciled working Docs have been created and export-checked; the canon and audit include
-  the Chapter 13 continuity and research checkpoint. Earlier native Docs keep their bodies and carry sync notices.
-  Copies are not a live sync: see [status](docs/drive-sync-status.md) and [manifest](tools/drive-manifest.json),
-  and compare Drive revisions and comments before future writes.
-- The legal prose in Chapters 3, 4, 6, and 7 still needs separate author-review passes. Local filing,
-  sentencing, ledger custody and evidence, and the extent of any property claim are not verified by the
-  fictional scenes or by R-22.
+- The [Drive Start Here guide](https://docs.google.com/document/d/1hJipzxkbnWDz7w9uF1cNUiF16FrHRm8U43eGgrZk-KY/edit) and six numbered folders separate the current 1–28 reading snapshots, individual Chapters 1–12, Chapters 13–17 and author review, research, original source material, and earlier compilations and scripts.
+- The [1–28 Google Doc](https://docs.google.com/document/d/1137eja4V9hT0xZzPArpA74Buexx8amAp8nlW3zke548/edit), [downloadable HTML](https://drive.google.com/file/d/1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS/view), and Act Three checks are separate **pre-revision** snapshots, not mirrors of this local pass. Chapters 18–28 are present in the combined copy, not as individual Drive chapter Docs.
+- [Chapters 14–17](docs/drive-sync-status.md#manuscript-and-review-files) also have separate pending-review Drive Docs. The [frozen 1–17 proposal folder](https://drive.google.com/drive/folders/11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY) was not adopted wholesale; [44 changes initially overlapped](docs/editorial-revisions.md) the local pass; E42 was later reversed at the author's direction.
+- Earlier 1–8 and 1–12 compilations, TTS scripts, and reconciled working Docs remain available with their existing IDs; they may be older than the repository. None of the existing document bodies or TTS files was overwritten during the reorganization.
+- There is **no automatic two-way sync**. Compare each Drive revision, suggestions, and comments with Git before incorporating edits or replacing a Doc. At the earlier export, the native 1–28 Doc's chapter text, paragraph and scene breaks, and italics matched the pre-revision sources; visual layout and later changes were not checked. See [Drive status](docs/drive-sync-status.md) and the [manifest](tools/drive-manifest.json). TTS files are text, not verified recordings.
+- The local pass revised legal wording in Chapters 3, 4, 6, and 7, including the R-22 collector route. Local filing, sentencing, ledger custody, the March re-taking, property claims, and related mechanisms still require research.
 
 ## The rulings that govern everything
 
@@ -197,20 +221,15 @@ knows what shape the book is in:
     floor over his Act One *don't* (R-11), and Parrish's hired raid party staves in the kegs and fires the barn
     without Parrish's order. In *The Deposition* (Ch. 23), Margaret requires Parrish to strike `"a boy"` and
     write **`Elisha Councill`** in his Commissioner's report (*E1*, R-10/R-12), then swears one strictly true
-    sentence about what she witnessed — Parrish gave no order to fire the barn within her hearing and called
-    his hired men back as the split kegs caught — helping save his career while putting proof of stored spirits
-    into the federal record against the cove. She cannot testify to a private order she did not hear (R-21).
-20. **R-20 — *Did She Know?* (Ch. 26): Margaret's unburned Watauga deed and the absence of any certified privy
-    examination stall `Parcel B` into `"the tract remains in contest"` (*E1*).** At the October 1881 Statesville
-    sitting (Judge Robert P. Dick named, never voiced, R-13), Margaret produces her folded pre-1861 Watauga
-    root deed (the sole copy left after the 23 March 1873 Boone courthouse fire, R-15) and stands on `NC Const.
-    1868 Art. X §6`, N.C. Laws 1848–49 ch. 41, and *Scott v. Battle*, 85 N.C. 184 (1881): no clerk's
-    privy-examination certificate exists anywhere giving Jacob or any man a lease or estate in her barn, and a
-    married woman cannot lose her separate realty by estoppel without one. In her single spoken sentence on
-    knowledge she refuses to clear `Parcel B` by naming Caleb or Joshua — holding `Parcel B` over on exceptions
-    (`"the tract remains in contest"` in Parrish's 1882 report, R-12), while mortgage and defense costs force
-    Joshua to sell the mill (`Parcel A`) in Ch. 27 (*The Mill Sold*). **Closes all three `canon §12` scene
-    proposals.**
+    sentence about what she witnessed — Parrish gave no fire-setting order within her hearing and called his
+    men back as fire caught beside the kegs and whiskey ran. She cannot testify to a private order she did not
+    hear (R-21); the planned 1882 Bureau outcome belongs to the unwritten epilogue.
+20. **R-20 — *Did She Know?* (Ch. 26): Margaret presents her deed and answers narrowly.** The current
+    provisional draft does not establish that her copy is the only one or that a limited record search proves
+    no examination exists anywhere. Bell raises state-law arguments; the *Scott v. Battle* decision's date and
+    availability remain open, and neither state case settles federal forfeiture. The government offers her
+    Harper statement, Bell objects, and no admission ruling or final land result is shown. Joshua later weighs
+    alternatives and chooses to sell; foreclosure is not automatic. The intended *E1* remains unwritten.
 
 21. **R-21 — Act Two's chronology and written disclosure are accepted.** In November 1879 Joshua writes
     Matthew's name for Caleb but does not identify him aloud as the informer until Chapter 24. The Johnson

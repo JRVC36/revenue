@@ -1,5 +1,17 @@
 {
   "canonical_source": "git:JRVC36/revenue@arena/47074491-revenue",
+  "local_act_three": {
+    "scope": "Chapters 18–28; separate documentary epilogue not yet drafted",
+    "review_status": "working_drafts_awaiting_author_review",
+    "drive_status": "included_in_separate_1_28_review_snapshot_and_checks_snapshots_not_individual_chapter_docs_or_automatic_sync",
+    "reading_copies": [
+      "deliverables/REVENUE-act-three.html",
+      "deliverables/REVENUE-act-three.md"
+    ],
+    "chapter_checks": "docs/act-3-draft-review.md",
+    "prior_chapters_editorial_proposal": "editorial-review/README.md — frozen proposal, not adopted wholesale; 44 initial overlaps, with E42 since reversed locally",
+    "note": "Act Three-only reading copies reflect the local editorial revision. Drive combined manuscript and checks snapshots predate it; there is no automatic sync."
+  },
   "folders": {
     "revenue_root": {
       "id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-",
@@ -8,116 +20,160 @@
     },
     "manuscript_chapters": {
       "id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
-      "name": "Manuscript Chapters",
-      "url": "https://drive.google.com/drive/folders/1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "name": "02 — Individual Chapters 1–12",
+      "url": "https://drive.google.com/drive/folders/1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
     },
     "canon_and_docs": {
       "id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y",
-      "name": "Canon & Docs",
-      "url": "https://drive.google.com/drive/folders/1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
+      "name": "04 — Canon, Bibles & Research",
+      "url": "https://drive.google.com/drive/folders/1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y",
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
     },
     "author_review": {
       "id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
-      "name": "Author Review — Queries, Chapter 1 & Research",
-      "url": "https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "name": "03 — Chapters 13–17 & Author Review",
+      "url": "https://drive.google.com/drive/folders/141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
     },
     "reconciled_working_docs": {
       "id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe",
       "name": "Reconciled Working Documents — Git",
-      "url": "https://drive.google.com/drive/folders/1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
+      "url": "https://drive.google.com/drive/folders/1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
+    },
+    "current_manuscript": {
+      "id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+      "name": "01 — Current Manuscript & Checks",
+      "url": "https://drive.google.com/drive/folders/1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
+    },
+    "original_source_material": {
+      "id": "10QCyxGGIbwCvpmWi6ccQlhSTcDcj858V",
+      "name": "05 — Original Source Material",
+      "url": "https://drive.google.com/drive/folders/10QCyxGGIbwCvpmWi6ccQlhSTcDcj858V",
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
+    },
+    "earlier_compilations_and_tts": {
+      "id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+      "name": "06 — Earlier Compilations & TTS",
+      "url": "https://drive.google.com/drive/folders/1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
+    },
+    "pending_editorial_proposal": {
+      "id": "11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
+      "name": "Pending 1–17 Editorial Proposal (Not Applied)",
+      "url": "https://drive.google.com/drive/folders/11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     }
   },
   "compiled": {
     "dist/revenue.html": {
       "id": "1KxzRl1-AFuwumHfH4Vf1Q2ZKDq7ZbIqHfDwvoArS8Go",
-      "name": "REVENUE — Manuscript (Compiled)",
+      "name": "REVENUE — Manuscript Chapters 1–8 (Earlier Compilation)",
       "url": "https://docs.google.com/document/d/1KxzRl1-AFuwumHfH4Vf1Q2ZKDq7ZbIqHfDwvoArS8Go/edit",
-      "status": "legacy_eight_chapter_reference_do_not_replace"
+      "status": "legacy_eight_chapter_reference_do_not_replace",
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
     },
     "dist/revenue-audiobook.txt": {
       "id": "1dC2SCNTwdwO35KTpHy5R12Qk0131JnfA",
       "name": "REVENUE — Audiobook Script (TTS).txt",
       "url": "https://drive.google.com/file/d/1dC2SCNTwdwO35KTpHy5R12Qk0131JnfA/view",
-      "status": "legacy_eight_chapter_reference_do_not_replace"
+      "status": "legacy_eight_chapter_reference_do_not_replace",
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
     },
     "dist/drive/revenue-review-chapters-01-12.html": {
       "id": "153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0",
       "name": "REVENUE — Manuscript Chapters 1–12 (Working Copy)",
       "url": "https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit",
       "status": "chapters_9_to_12_reviewed_primarily_approved_research_open",
-      "verification": "post_status_export_matches_prior_body_paragraphs_italics_and_page_breaks"
+      "verification": "post_status_export_matches_prior_body_paragraphs_italics_and_page_breaks",
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
     },
     "dist/drive/revenue-review-chapters-01-12-tts.txt": {
       "id": "1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF",
       "name": "REVENUE — Chapters 1–12 TTS Script (Chapters 9–12 Primarily Approved).txt",
       "url": "https://drive.google.com/file/d/1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF/view",
-      "status": "chapters_9_to_12_reviewed_primarily_approved_research_open"
+      "status": "chapters_9_to_12_reviewed_primarily_approved_research_open",
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
     }
   },
   "chapters": {
     "manuscript/01-the-water-is-right.md": {
       "id": "1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg",
       "name": "Chapter 01 — The Water Is Right",
-      "url": "https://docs.google.com/document/d/1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg/edit"
+      "url": "https://docs.google.com/document/d/1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/02-powder-on-the-ridge.md": {
       "id": "1AOgPtoijYvuEVPOogs9aUD_OPZo4hIMMQ_zfL2Gsv7A",
       "name": "Chapter 02 — Powder on the Ridge",
-      "url": "https://docs.google.com/document/d/1AOgPtoijYvuEVPOogs9aUD_OPZo4hIMMQ_zfL2Gsv7A/edit"
+      "url": "https://docs.google.com/document/d/1AOgPtoijYvuEVPOogs9aUD_OPZo4hIMMQ_zfL2Gsv7A/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/03-the-office.md": {
       "id": "1GFLzi5lhVrEZb9kJf_puEkO4fTdGxt6aSRmHzMJ7y3w",
       "name": "Chapter 03 — The Office",
-      "url": "https://docs.google.com/document/d/1GFLzi5lhVrEZb9kJf_puEkO4fTdGxt6aSRmHzMJ7y3w/edit"
+      "url": "https://docs.google.com/document/d/1GFLzi5lhVrEZb9kJf_puEkO4fTdGxt6aSRmHzMJ7y3w/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/04-what-a-no-costs.md": {
       "id": "1v29gZdOjtxS9ZdcetOzVGNncEPSFif60rr3xqdha4Ww",
       "name": "Chapter 04 — What a No Costs",
-      "url": "https://docs.google.com/document/d/1v29gZdOjtxS9ZdcetOzVGNncEPSFif60rr3xqdha4Ww/edit"
+      "url": "https://docs.google.com/document/d/1v29gZdOjtxS9ZdcetOzVGNncEPSFif60rr3xqdha4Ww/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/05-keep-making-it.md": {
       "id": "1eTIoPEBVQp64-5bF7PhLaTKM1Je_aqhD7pNLgOH7iRw",
       "name": "Chapter 05 — Keep Making It",
-      "url": "https://docs.google.com/document/d/1eTIoPEBVQp64-5bF7PhLaTKM1Je_aqhD7pNLgOH7iRw/edit"
+      "url": "https://docs.google.com/document/d/1eTIoPEBVQp64-5bF7PhLaTKM1Je_aqhD7pNLgOH7iRw/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/06-gaugers-work.md": {
       "id": "1vgFLbqIacWWwwOK3NKyfXoCe6qAhLD_pd9-ltsEga4Y",
       "name": "Chapter 06 — Gauger’s Work",
-      "url": "https://docs.google.com/document/d/1vgFLbqIacWWwwOK3NKyfXoCe6qAhLD_pd9-ltsEga4Y/edit"
+      "url": "https://docs.google.com/document/d/1vgFLbqIacWWwwOK3NKyfXoCe6qAhLD_pd9-ltsEga4Y/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/07-the-store-debt.md": {
       "id": "1BEGalIM6qsvp0VKETeI4r0T4F6Bekq-gAnUYr7LYYrQ",
       "name": "Chapter 07 — The Store Debt",
-      "url": "https://docs.google.com/document/d/1BEGalIM6qsvp0VKETeI4r0T4F6Bekq-gAnUYr7LYYrQ/edit"
+      "url": "https://docs.google.com/document/d/1BEGalIM6qsvp0VKETeI4r0T4F6Bekq-gAnUYr7LYYrQ/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/08-the-cold-still.md": {
       "id": "126ET-piTNU4PPXxfitQqQ5TQUZz3kYrc5Vx5TQ0WqG8",
       "name": "Chapter 08 — The Cold Still",
-      "url": "https://docs.google.com/document/d/126ET-piTNU4PPXxfitQqQ5TQUZz3kYrc5Vx5TQ0WqG8/edit"
+      "url": "https://docs.google.com/document/d/126ET-piTNU4PPXxfitQqQ5TQUZz3kYrc5Vx5TQ0WqG8/edit",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/09-the-term-1879.md": {
       "id": "15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE",
       "name": "Chapter 09 — The Term, 1879",
       "url": "https://docs.google.com/document/d/15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE/edit",
-      "review_status": "reviewed_and_primarily_approved"
+      "review_status": "reviewed_and_primarily_approved",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/10-the-empty-year.md": {
       "id": "1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU",
       "name": "Chapter 10 — The Empty Year",
       "url": "https://docs.google.com/document/d/1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU/edit",
-      "review_status": "reviewed_and_primarily_approved"
+      "review_status": "reviewed_and_primarily_approved",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/11-margarets-book.md": {
       "id": "1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY",
       "name": "Chapter 11 — Margaret’s Book",
       "url": "https://docs.google.com/document/d/1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY/edit",
-      "review_status": "reviewed_and_primarily_approved"
+      "review_status": "reviewed_and_primarily_approved",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     },
     "manuscript/12-the-name.md": {
       "id": "1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo",
       "name": "Chapter 12 — The Name",
       "url": "https://docs.google.com/document/d/1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo/edit",
-      "review_status": "reviewed_and_primarily_approved"
+      "review_status": "reviewed_and_primarily_approved",
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
     }
   },
   "docs": {
@@ -125,136 +181,160 @@
       "id": "1LQwrfrieViHipktrC60fGM579UYWHpTVqGDaHl-y3vI",
       "name": "Canon v1 — REVENUE",
       "url": "https://docs.google.com/document/d/1LQwrfrieViHipktrC60fGM579UYWHpTVqGDaHl-y3vI/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/author-style-guide.md": {
       "id": "14w5nZSSmtwPwizW9m4nE859MLwZad6Hh8Rk-KTkUReA",
       "name": "Author Style & Craft Guide — Kevin Russell",
-      "url": "https://docs.google.com/document/d/14w5nZSSmtwPwizW9m4nE859MLwZad6Hh8Rk-KTkUReA/edit"
+      "url": "https://docs.google.com/document/d/14w5nZSSmtwPwizW9m4nE859MLwZad6Hh8Rk-KTkUReA/edit",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/act-1-beat-sheet.md": {
       "id": "1ziIn4wPmx3O4N3wcuAcsQVCDYs6tQHzPo7O1RvIFByU",
       "name": "Act One Beat Sheet (Chs. 1–8)",
       "url": "https://docs.google.com/document/d/1ziIn4wPmx3O4N3wcuAcsQVCDYs6tQHzPo7O1RvIFByU/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/act-2-beat-sheet.md": {
       "id": "1njb8-gq-yfna71t8KYQawzzOZfQMV1SH7p_U3nn85_w",
       "name": "Act Two Detailed Outline (Chs. 9–17)",
       "url": "https://docs.google.com/document/d/1njb8-gq-yfna71t8KYQawzzOZfQMV1SH7p_U3nn85_w/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/act-1-style-audit.md": {
       "id": "1cpyVyXXhjD843i0tg9E_6mfqKP7T5LQ-krho4TAPbD8",
       "name": "Act One Style Audit (Chs. 1–8)",
       "url": "https://docs.google.com/document/d/1cpyVyXXhjD843i0tg9E_6mfqKP7T5LQ-krho4TAPbD8/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/period-audit.md": {
       "id": "1ILysTDbrdQMw7qeJcD-6dfvqFyZnWpwBb1bqsqVn0C4",
       "name": "Period & Historical Audit",
       "url": "https://docs.google.com/document/d/1ILysTDbrdQMw7qeJcD-6dfvqFyZnWpwBb1bqsqVn0C4/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/research-gaps-and-questions.md": {
       "id": "19jnU88dMMKGWa8-OD3GcvAv8zLjsMqw1an_4A-TFVd8",
       "name": "Research Gaps & Rulings Log",
       "url": "https://docs.google.com/document/d/19jnU88dMMKGWa8-OD3GcvAv8zLjsMqw1an_4A-TFVd8/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/pitch-and-blurb.md": {
       "id": "1GOhNMQZIOY8CyM-VYh4r0sLCKXW327wG9zwJm3grcxI",
       "name": "Pitch & Blurb",
       "url": "https://docs.google.com/document/d/1GOhNMQZIOY8CyM-VYh4r0sLCKXW327wG9zwJm3grcxI/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/beta-reader-note.md": {
       "id": "1OkDquoL4Ddw4y3OKjPSqsnFCxgX4UsR0O4pOQTIMtBg",
       "name": "Beta-Reader Note",
-      "url": "https://docs.google.com/document/d/1OkDquoL4Ddw4y3OKjPSqsnFCxgX4UsR0O4pOQTIMtBg/edit"
+      "url": "https://docs.google.com/document/d/1OkDquoL4Ddw4y3OKjPSqsnFCxgX4UsR0O4pOQTIMtBg/edit",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/bibles/character-bible.md": {
       "id": "1a3Voz5-Uk-NLd141qUoAQXH_3OHJQREnqv_NXBaMkz4",
       "name": "Bible — Characters",
       "url": "https://docs.google.com/document/d/1a3Voz5-Uk-NLd141qUoAQXH_3OHJQREnqv_NXBaMkz4/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/bibles/historical-context-bible.md": {
       "id": "1AlXpPzdcF983LS73vu7n_6B4z5Tl0PuC8J1dDT7sgf0",
       "name": "Bible — Historical Context",
       "url": "https://docs.google.com/document/d/1AlXpPzdcF983LS73vu7n_6B4z5Tl0PuC8J1dDT7sgf0/edit",
-      "status": "earlier_reference_with_sync_notice_not_current_mirror"
+      "status": "earlier_reference_with_sync_notice_not_current_mirror",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/bibles/related-documents-bible.md": {
       "id": "1hEqtXh6JOtY-sUZ20eq4I_V005jj7SU1ZDlmj_4PowY",
       "name": "Bible — Related Documents",
-      "url": "https://docs.google.com/document/d/1hEqtXh6JOtY-sUZ20eq4I_V005jj7SU1ZDlmj_4PowY/edit"
+      "url": "https://docs.google.com/document/d/1hEqtXh6JOtY-sUZ20eq4I_V005jj7SU1ZDlmj_4PowY/edit",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/bibles/vocabulary-tone-bible.md": {
       "id": "1kvHpfQakjRKXSy3oOfmwLOTbbjxesekmvQHn4TBuVEk",
       "name": "Bible — Vocabulary & Tone",
-      "url": "https://docs.google.com/document/d/1kvHpfQakjRKXSy3oOfmwLOTbbjxesekmvQHn4TBuVEk/edit"
+      "url": "https://docs.google.com/document/d/1kvHpfQakjRKXSy3oOfmwLOTbbjxesekmvQHn4TBuVEk/edit",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     },
     "docs/six-phase-editorial-report.md": {
       "id": "1trrzFjv-mT1Rua8KZVRoOycpRF-JwW93S9CFYHUyr9E",
       "name": "REVENUE — Six-Phase Editorial Evaluation (2026-11-02)",
       "url": "https://docs.google.com/document/d/1trrzFjv-mT1Rua8KZVRoOycpRF-JwW93S9CFYHUyr9E/edit",
-      "status": "historical_eight_chapter_review"
+      "status": "historical_eight_chapter_review",
+      "parent_id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y"
     }
   },
   "legacy_dated_tts": {
     "id": "1uSUk592L45X4aPkWe-1XHNnhoM1K3bEi",
     "name": "REVENUE — Audiobook Script (TTS) — 2026-11-02.txt",
     "url": "https://drive.google.com/file/d/1uSUk592L45X4aPkWe-1XHNnhoM1K3bEi/view",
-    "status": "legacy_eight_chapter_reference_do_not_replace"
+    "status": "legacy_eight_chapter_reference_do_not_replace",
+    "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
   },
   "reconciled_working_docs": {
     "docs/act-2-beat-sheet.md": {
       "id": "144xomGZAeeVCciDgtz62iP9dgzJcZuPfqQhi8JW2oLI",
       "name": "REVENUE — Act Two Outline (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/144xomGZAeeVCciDgtz62iP9dgzJcZuPfqQhi8JW2oLI/edit"
+      "url": "https://docs.google.com/document/d/144xomGZAeeVCciDgtz62iP9dgzJcZuPfqQhi8JW2oLI/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/bibles/character-bible.md": {
       "id": "11Izijo_yQhWQNylxaVIYe3WxjFXUwzfVa5TvkJybkI8",
       "name": "REVENUE — Character Bible (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/11Izijo_yQhWQNylxaVIYe3WxjFXUwzfVa5TvkJybkI8/edit"
+      "url": "https://docs.google.com/document/d/11Izijo_yQhWQNylxaVIYe3WxjFXUwzfVa5TvkJybkI8/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/act-1-beat-sheet.md": {
       "id": "1i7loTX0b24qm6lgcQg2zuT1wbNoaYhHNRGTFC6o7Axk",
       "name": "REVENUE — Act One Beat Sheet (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/1i7loTX0b24qm6lgcQg2zuT1wbNoaYhHNRGTFC6o7Axk/edit"
+      "url": "https://docs.google.com/document/d/1i7loTX0b24qm6lgcQg2zuT1wbNoaYhHNRGTFC6o7Axk/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/act-1-style-audit.md": {
       "id": "152cYlDDXNCR_UuXojBTNglFfG_-2TBFxMXsWEXrCkz4",
       "name": "REVENUE — Act One Style Audit (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/152cYlDDXNCR_UuXojBTNglFfG_-2TBFxMXsWEXrCkz4/edit"
+      "url": "https://docs.google.com/document/d/152cYlDDXNCR_UuXojBTNglFfG_-2TBFxMXsWEXrCkz4/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/bibles/historical-context-bible.md": {
       "id": "1SuJzzp16-MPKeyvGIkDfVQqHgTN3E5pLa-GQ4trkvn0",
       "name": "REVENUE — Historical Context Bible (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/1SuJzzp16-MPKeyvGIkDfVQqHgTN3E5pLa-GQ4trkvn0/edit"
+      "url": "https://docs.google.com/document/d/1SuJzzp16-MPKeyvGIkDfVQqHgTN3E5pLa-GQ4trkvn0/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/research-gaps-and-questions.md": {
       "id": "1pw097acru-QAISatCu1Wbs2L3OzQizq-ihF-KsqIing",
       "name": "REVENUE — Research Gaps & Rulings Log (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/1pw097acru-QAISatCu1Wbs2L3OzQizq-ihF-KsqIing/edit"
+      "url": "https://docs.google.com/document/d/1pw097acru-QAISatCu1Wbs2L3OzQizq-ihF-KsqIing/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/pitch-and-blurb.md": {
       "id": "1AppwLaQB57y0AkIVaQ5krtfU76F6Nopt4V3eEij_GE8",
       "name": "REVENUE — Pitch & Blurb (Reconciled Working Copy)",
-      "url": "https://docs.google.com/document/d/1AppwLaQB57y0AkIVaQ5krtfU76F6Nopt4V3eEij_GE8/edit"
+      "url": "https://docs.google.com/document/d/1AppwLaQB57y0AkIVaQ5krtfU76F6Nopt4V3eEij_GE8/edit",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "canon/canon-v1.md": {
       "id": "1dYZKzh2r0HH0Gyj9iDrnOu3Z2JeuJ1Pzoi1rl6przns",
       "name": "REVENUE — Canon v1 (Reconciled Working Copy)",
       "url": "https://docs.google.com/document/d/1dYZKzh2r0HH0Gyj9iDrnOu3Z2JeuJ1Pzoi1rl6przns/edit",
-      "status": "post_status_export_verified_normalized_text_after_currency_repair"
+      "status": "post_status_export_verified_normalized_text_after_currency_repair",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     },
     "docs/period-audit.md": {
       "id": "1M_F2NdA2bfEXy5Q-H6ck-Z_fz8bdWtAT3GaqWVp02YY",
       "name": "REVENUE — Period & Historical Audit (Reconciled Working Copy — Chapter 13 Provisional)",
       "url": "https://docs.google.com/document/d/1M_F2NdA2bfEXy5Q-H6ck-Z_fz8bdWtAT3GaqWVp02YY/edit",
-      "status": "post_status_export_verified_normalized_text"
+      "status": "post_status_export_verified_normalized_text",
+      "parent_id": "1ZVRigNiDx2g8aatmc3B1E4-urXhI9JWe"
     }
   },
   "pending_reconciled_working_docs": {},
@@ -262,68 +342,195 @@
     "docs/query-letter.md": {
       "id": "1z_FnYCYEAYirYm4IhhKOb3aEkevvsqwlOC_HN854JXA",
       "name": "REVENUE — Query Letter (Original Draft — Not for Submission)",
-      "url": "https://docs.google.com/document/d/1z_FnYCYEAYirYm4IhhKOb3aEkevvsqwlOC_HN854JXA/edit"
+      "url": "https://docs.google.com/document/d/1z_FnYCYEAYirYm4IhhKOb3aEkevvsqwlOC_HN854JXA/edit",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "docs/revision-drafts/query-letter-agent-feedback.md": {
       "id": "1igB1DPXumYm2l-CBSkacTK8nGc0ymrMgnUNyXzl1ZTc",
       "name": "REVENUE — Query Letter (Agent Feedback Review — Not for Submission)",
-      "url": "https://docs.google.com/document/d/1igB1DPXumYm2l-CBSkacTK8nGc0ymrMgnUNyXzl1ZTc/edit"
+      "url": "https://docs.google.com/document/d/1igB1DPXumYm2l-CBSkacTK8nGc0ymrMgnUNyXzl1ZTc/edit",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "docs/revision-drafts/chapter-01-lean.md": {
       "id": "1ZkHWLM1DvA0BMy_R9tFN5UxdxYCGFlkYA5Kjny2rBYY",
       "name": "REVENUE — Chapter 1 Lean (Unapproved Author Review)",
-      "url": "https://docs.google.com/document/d/1ZkHWLM1DvA0BMy_R9tFN5UxdxYCGFlkYA5Kjny2rBYY/edit"
+      "url": "https://docs.google.com/document/d/1ZkHWLM1DvA0BMy_R9tFN5UxdxYCGFlkYA5Kjny2rBYY/edit",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "docs/revision-drafts/README.md": {
       "id": "1bvfWR1JvlmYhhv4C-hQ_ORqfsVDKq-0G5ECteH87qr4",
       "name": "REVENUE — Query and Chapter 1 Review Notes",
-      "url": "https://docs.google.com/document/d/1bvfWR1JvlmYhhv4C-hQ_ORqfsVDKq-0G5ECteH87qr4/edit"
+      "url": "https://docs.google.com/document/d/1bvfWR1JvlmYhhv4C-hQ_ORqfsVDKq-0G5ECteH87qr4/edit",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "docs/statesville-land-claim-research.md": {
       "id": "1ItXXtMtAcUP_eQNniA4GkkSRZkHgjK11o5-8BIECbtQ",
       "name": "REVENUE — Statesville Land-Claim Research Checkpoint (Provisional)",
-      "url": "https://docs.google.com/document/d/1ItXXtMtAcUP_eQNniA4GkkSRZkHgjK11o5-8BIECbtQ/edit"
+      "url": "https://docs.google.com/document/d/1ItXXtMtAcUP_eQNniA4GkkSRZkHgjK11o5-8BIECbtQ/edit",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "manuscript/13-johnson-city.md": {
       "id": "1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o",
       "name": "REVENUE — Chapter 13: Johnson City (Reviewed — Primarily Approved)",
       "url": "https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit",
       "status": "reviewed_and_primarily_approved_research_open",
-      "verification": "post_status_export_matches_prior_body_paragraphs_and_italics"
+      "verification": "post_status_export_matches_prior_body_paragraphs_and_italics",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "manuscript/14-the-burning.md": {
       "id": "1iQW3VOAsqVtA_1Fy8_hGWxRBwJsITgYwRTtWkd0NVuY",
       "name": "REVENUE — Chapter 14: The Burning (Draft — Awaiting Author Review)",
       "url": "https://docs.google.com/document/d/1iQW3VOAsqVtA_1Fy8_hGWxRBwJsITgYwRTtWkd0NVuY/edit",
       "status": "draft_awaiting_author_review_research_open",
-      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "manuscript/15-the-missing-page.md": {
       "id": "1v3Er-P4lSisiMG06R5LrhZGap8Pm0HfTLtjRjSFleOc",
       "name": "REVENUE — Chapter 15: The Missing Page (Draft — Awaiting Author Review)",
       "url": "https://docs.google.com/document/d/1v3Er-P4lSisiMG06R5LrhZGap8Pm0HfTLtjRjSFleOc/edit",
       "status": "draft_awaiting_author_review_research_open",
-      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "manuscript/16-first-blood.md": {
       "id": "1sWt-lnf9-kAtivf9qaWs1Irsd7NTYjXlmIYphdyKCFQ",
       "name": "REVENUE — Chapter 16: First Blood (Draft — Awaiting Author Review)",
       "url": "https://docs.google.com/document/d/1sWt-lnf9-kAtivf9qaWs1Irsd7NTYjXlmIYphdyKCFQ/edit",
       "status": "draft_awaiting_author_review_research_open",
-      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     },
     "manuscript/17-the-letters.md": {
       "id": "1a-q3peMO6RU5LTswONw4yUsQGRge8udNfMTfUHsGgfQ",
       "name": "REVENUE — Chapter 17: The Letters (Draft — Awaiting Author Review)",
       "url": "https://docs.google.com/document/d/1a-q3peMO6RU5LTswONw4yUsQGRge8udNfMTfUHsGgfQ/edit",
       "status": "draft_awaiting_author_review_research_open",
-      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts"
+      "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
     }
   },
   "historical_chapters_01_12_tts": {
     "id": "1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O",
     "name": "REVENUE — Chapters 1–12 Review TTS Script (Historical Pre-Approval).txt",
     "url": "https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view",
-    "status": "historical_pre_approval_stale_spoken_status"
+    "status": "historical_pre_approval_stale_spoken_status",
+    "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+  },
+  "landing_guide": {
+    "id": "1hJipzxkbnWDz7w9uF1cNUiF16FrHRm8U43eGgrZk-KY",
+    "name": "00 — START HERE — REVENUE",
+    "url": "https://docs.google.com/document/d/1hJipzxkbnWDz7w9uF1cNUiF16FrHRm8U43eGgrZk-KY/edit",
+    "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-",
+    "local_counterpart": "docs/drive-start-here.md",
+    "status": "navigation_snapshot_not_automatic_sync"
+  },
+  "current_review_snapshots": {
+    "complete_manuscript_google_doc": {
+      "id": "1137eja4V9hT0xZzPArpA74Buexx8amAp8nlW3zke548",
+      "name": "REVENUE — Complete Manuscript 1–28 (Working Review Copy)",
+      "url": "https://docs.google.com/document/d/1137eja4V9hT0xZzPArpA74Buexx8amAp8nlW3zke548/edit",
+      "parent_id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+      "source": "snapshots/pre-editorial-revisions/reading-copies/REVENUE-full-manuscript.html",
+      "verification": "DOCX_export_exact_3918_body_and_heading_paragraphs_96_scene_breaks_61_italic_spans_and_Georgia_font_declarations; plain_text_export_exact; cover_contents_visual_pagination_comments_suggestions_and_later_edits_not_verified",
+      "status": "pre_revision_working_snapshot_not_updated_in_later_local_pass_does_not_merge_drive_edits_or_comments",
+      "verification_tool": "tools/verify_google_doc_export.py"
+    },
+    "complete_manuscript_html": {
+      "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
+      "name": "REVENUE — Complete Manuscript 1–28 (Downloadable Reading Copy).html",
+      "url": "https://drive.google.com/file/d/1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS/view",
+      "parent_id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+      "source": "snapshots/pre-editorial-revisions/reading-copies/REVENUE-full-manuscript.html",
+      "md5_at_upload": "f9589b5085fd1f95e3c093d120387738",
+      "verification": "drive_md5_matched_local_source_verified_html_at_upload",
+      "status": "pre_revision_html_upload_not_updated_in_later_local_pass"
+    },
+    "act_three_checks_markdown": {
+      "id": "1WAraQdPefDBE_n6RBRFEmpKWnL6yrEOT",
+      "name": "REVENUE — Act Three Checks (Original Handoff Snapshot).md",
+      "url": "https://drive.google.com/file/d/1WAraQdPefDBE_n6RBRFEmpKWnL6yrEOT/view",
+      "parent_id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+      "source": "docs/act-3-draft-review.md",
+      "md5_at_upload": "76c0c4620c5b78b5bf460c5df89c4b15",
+      "verification": "drive_md5_matched_local_at_upload; local_ledger_later_gained_organization_note",
+      "status": "historical_handoff_statement_about_drive_predates_later_reorganization"
+    },
+    "act_three_checks_readable": {
+      "id": "1aZjSTZODsBJZZAlGu1tBUZUoOA89uulVNb73YBi3K5Q",
+      "name": "REVENUE — Act Three Review & Checks (Readable Snapshot)",
+      "url": "https://docs.google.com/document/d/1aZjSTZODsBJZZAlGu1tBUZUoOA89uulVNb73YBi3K5Q/edit",
+      "parent_id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+      "source": "docs/act-3-draft-review.md",
+      "verification": "plain_text_export_all_102_nonblank_lines_match_staged_adaptation; extra_blank_paragraphs_and_later_post_handoff_note; markdown_formatting_not_preserved",
+      "status": "readable_plain_text_adaptation_with_post_handoff_note_not_automatic_sync"
+    },
+    "editorial_proposal_zip": {
+      "id": "1HjVLddPMfwCRg3Z3CxzRWvtMoB_C-Sdn",
+      "name": "REVENUE — Pending Editorial Proposal 1–17 (ZIP).zip",
+      "url": "https://drive.google.com/file/d/1HjVLddPMfwCRg3Z3CxzRWvtMoB_C-Sdn/view",
+      "parent_id": "11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
+      "source": "deliverables/REVENUE-editorial-proposal-1-17.zip",
+      "md5_at_upload": "24de0ea7992d1c4a0e9317038e1fe50c",
+      "verification": "drive_md5_matched_local_at_upload",
+      "status": "frozen_proposal_not_approved_wholesale_44_selected_overlaps_in_later_local_revision"
+    },
+    "editorial_report_markdown": {
+      "id": "1O1dwdKHVrdnadlSQfHV7weLjTbu_rOr5",
+      "name": "REVENUE — Editorial Evaluation 1–17 (Pending).md",
+      "url": "https://drive.google.com/file/d/1O1dwdKHVrdnadlSQfHV7weLjTbu_rOr5/view",
+      "parent_id": "11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
+      "source": "editorial-review/SIX-PHASE-REPORT.md",
+      "md5_at_upload": "78e4d1d9ad00096261a66205c347a88b",
+      "verification": "drive_md5_matched_local_at_upload",
+      "status": "frozen_1_17_evaluation_precedes_act_three_draft"
+    },
+    "editorial_report_readable": {
+      "id": "1yCYi4BYYUpCtTsUIEiuW8qgwOGwTPhCmksqzxH96KhA",
+      "name": "REVENUE — Editorial Evaluation 1–17 (Readable, Pending)",
+      "url": "https://docs.google.com/document/d/1yCYi4BYYUpCtTsUIEiuW8qgwOGwTPhCmksqzxH96KhA/edit",
+      "parent_id": "11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
+      "source": "editorial-review/SIX-PHASE-REPORT.md",
+      "verification": "plain_text_export_all_262_nonblank_lines_match_staged_adaptation; extra_blank_paragraphs; markdown_formatting_simplified",
+      "status": "readable_adaptation_frozen_1_17_evaluation_precedes_act_three_draft"
+    }
+  },
+  "original_source_material": {
+    "historic_distilling": {
+      "id": "123c2x28HaYMvMv1EEqmoiIjFQDbh92nFLBJouIN7kZw",
+      "name": "NW NC Historic Distilling",
+      "parent_id": "10QCyxGGIbwCvpmWi6ccQlhSTcDcj858V",
+      "url": "https://docs.google.com/document/d/123c2x28HaYMvMv1EEqmoiIjFQDbh92nFLBJouIN7kZw/edit",
+      "status": "preserved_original_reference_not_current_canon"
+    },
+    "original_outline": {
+      "id": "1irvWzVMPyEDN7p1G9Lg9y3zT0NKiBdMViWWQHncze3c",
+      "name": "OUTLINE: REVENUE",
+      "parent_id": "10QCyxGGIbwCvpmWi6ccQlhSTcDcj858V",
+      "url": "https://docs.google.com/document/d/1irvWzVMPyEDN7p1G9Lg9y3zT0NKiBdMViWWQHncze3c/edit",
+      "status": "preserved_original_reference_not_current_canon"
+    },
+    "rough_research": {
+      "id": "1gomhbzPzjauJiqTcNLSa1uqO8V58k_Iv2m2VJgB7Pv0",
+      "name": "Rough Research",
+      "parent_id": "10QCyxGGIbwCvpmWi6ccQlhSTcDcj858V",
+      "url": "https://docs.google.com/document/d/1gomhbzPzjauJiqTcNLSa1uqO8V58k_Iv2m2VJgB7Pv0/edit",
+      "status": "preserved_original_reference_not_current_canon"
+    },
+    "daily_life_research": {
+      "id": "1jfUa57dGbgUU8OqyXeecRP5OB26ySSL6GgRjZUL-k6M",
+      "name": "What was daily life like in north western NC in 1...",
+      "parent_id": "10QCyxGGIbwCvpmWi6ccQlhSTcDcj858V",
+      "url": "https://docs.google.com/document/d/1jfUa57dGbgUU8OqyXeecRP5OB26ySSL6GgRjZUL-k6M/edit",
+      "status": "preserved_original_reference_not_current_canon"
+    }
+  },
+  "local_editorial_revision": {
+    "status": "revised_local_manuscript_ready_for_author_review_not_automatically_synced",
+    "revision_log": "docs/editorial-revisions.md",
+    "pre_revision_snapshot": "snapshots/pre-editorial-revisions",
+    "drive_snapshots": "created_before_local_revision_not_updated_in_this_pass",
+    "prior_1_17_proposal": "not_approved_wholesale_44_initial_overlaps_38_exact_five_adapted_E42_reversed_plus_independent_E01_related_toll_revision",
+    "previous_approval": "prior_versions_of_9_13_qualified_primary_approval_revisions_under_review_except_individual_author_decisions"
   }
 }

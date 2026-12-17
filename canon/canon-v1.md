@@ -4,18 +4,98 @@ Single source of truth for *REVENUE*: timeline, cast, technical and legal mechan
 and continuity rulings. **When an earlier outline or bible conflicts with a choice that works on the
 page, update this file to match the manuscript** (Style Guide §6.1, Precedence Rule).
 
-**Reconciliation status:** The newer Drive opening of Chapter 1 and land-only notice in Chapter 8 are
-now in `manuscript/`; the earlier local versions remain in Git history. R-22 and the Gate 1/2 research
-below are incorporated from the live Drive documents; preserved reference snapshots are indexed in
-`docs/drive-snapshots/README.md`. Chapters 3, 4, 6, and 7 still contain legal-language passages flagged
-for later separate review; recording a ruling here has not silently rewritten those chapters. The
-historical application of any federal claim to Joshua's separate mill, Margaret's estate, and the
-fictional final outcome remain research questions, not automatic forfeitures.
+**Reconciliation status:** The newer Drive opening of Chapter 1 and land-only notice in Chapter 8 were
+previously reconciled into `manuscript/`; preserved Drive references are indexed in
+`docs/drive-snapshots/README.md`. A subsequent local editorial pass revised Chapters 3, 4, 6 and 7,
+including the R-22 collector-channel language. The dated receipt is a story device, not a statutory
+custody period. Local procedure, any federal claim against Joshua's separate mill or Margaret's estate,
+and the fictional outcome remain open research questions, not automatic forfeitures.
 
-**Author-review status:** Chapters 9–13 have been reviewed and primarily approved by the author. This
-is not final-publication sign-off or historical or legal verification; research gates remain open.
-Chapters 14–17 are now drafted and editor-reviewed, but await the author's review. Their draft-continuity
-notes below record provisional story choices, not new author rulings or verified historical practice.
+**Author-review status:** Prior versions of Chapters 9–13 received qualified primary approval; later
+revisions have not been individually approved except where explicitly noted below. Chapters 14–28 await
+the author's broader review. Except for explicitly labeled author decisions, the continuity entries below
+describe provisional story continuity, not new rulings or historical/legal certification. The three
+documentary epilogue pieces remain unwritten. The frozen 1–17 proposal was not approved or adopted
+wholesale: the pass initially overlapped 44 selected changes. Five now have further adaptations, including
+the revisions to Parrish's threat and Margaret's deed conviction, and the author has restored the original
+Chapter 9 line (E42).
+The toll passage was independently revised along the lines of E01. See `docs/editorial-revisions.md` and the immutable
+`snapshots/pre-editorial-revisions/` baseline. Drive snapshots were not updated or merged. Earlier dated
+entries retain their historical context; the current draft-continuity update below controls wherever they
+conflict.
+
+**Recent author decisions on the working draft:**
+
+- **Chapter 26 / R-20:** Use the appellate decision in *Scott v. Battle* in Bell's argument if research
+  confirms that the decision was available to him by the October 1881 hearing. If availability cannot be
+  confirmed or the decision was not yet available, revisit the scene with the author. The current reference
+  to the earlier trial and appeal remains provisional; neither the date nor communication to Statesville
+  is established, and the case does not itself decide the federal forfeiture claim.
+- **Chapter 25:** Jacob stays home to bring in the corn rather than attend Caleb's trial, as in the
+  revised working draft. This settles his attendance, not approval of every line of the chapter.
+- **Chapter 8:** Keep the officers' destruction of the six tubs and research the authority and practice.
+  The choice does not establish that the destruction was lawful or decide that it was deliberately unlawful.
+- **Chapter 7 / flour sacks:** Keep the current blocking: Joshua leaves both unloaded sacks at Hoss's
+  store and rides to warn the family; their later fate is unstated. Do not restore the muddy-sacks image.
+- **Chapter 4 / Parrish's land threat:** Parrish deliberately overstates the reach or certainty of his
+  claim as a pressure tactic, without the narrative establishing his threat as law. The author chose to keep
+  the current wording: he claims the mill goes with the barn; Joshua recalls that a land claim goes to court,
+  and Parrish shifts to its cost. This story choice does not settle the law; the legal research remains open,
+  and the separate properties and pending outcome remain distinct.
+- **Chapter 4–5 seam:** Keep the gap after Joshua begins his first warning; do not add a bridge or a full
+  conversation to show the exchange.
+- **Chapter 14 / fire:** Keep the revised straw-and-chaff fire rather than restoring flame running through
+  spilled whiskey. The hired man's deliberate ignition remains; the wider fire mechanics still need review.
+- **Chapter 9 / deed:** Restore Margaret's earlier line, “There isn’t another. The book at Boone burned.”
+  The local chapter and reading copies now use that line. It is her assertion, not historical proof that no
+  other copy survived; surviving records and period practice still require research.
+- **Chapter 26 / hearing aftermath:** Keep Margaret and Joshua's quiet disagreement and her taking charge
+  of the deed parcel. Her narrow courtroom answer and the unresolved land case remain unchanged.
+- **Chapter 19 / Gouge's:** Keep the added scene in which Joshua sees Tom cutting wood and carrying water
+  for pay while Caleb tends the copper, preparing for Tom's later testimony. Tom's knowledge and the
+  separate question of a bond remain limited to what the text establishes.
+- **Chapter 24 / Joshua and Caleb:** Keep the added exchange in which Joshua says he named Caleb and Rafe
+  but could not see who fired. Caleb asks whether Joshua will report him if he returns to the mill; Joshua
+  does not answer directly. The shooter remains unidentified.
+- **Chapter 27 / sale:** Keep the practical reckoning over past costs, feed, and Hoss's partial offer to
+  wait. The sale remains Joshua's choice rather than an established legal inevitability; the existing
+  account and unresolved land question are unchanged.
+- **Chapter 19 / Rafe's message:** Keep the added exchange in which Joshua weighs the errand against his
+  meal delivery and agrees to pass Rafe's request to Larkin.
+- **Chapter 24 / Margaret and Matthew:** Keep her question asking whether Joshua knew Matthew had informed
+  when he went after him, and Joshua's answer. This does not alter when he first speaks the identification.
+- **Chapter 27 / departure:** Keep Jacob's offer of room and Joshua's concern about another mouth to feed,
+  together with his stated intention to look for work. His sale and departure remain voluntary choices.
+- **Chapter 24 / Margaret's reply:** Keep her quiet return to the reply begun in Chapter 11: she adds an
+  unseen line and puts it away with Matthew's letter. No news, address, or delivery is invented.
+- **Chapter 26 / Harper statement:** Keep the lawyer's explicit proposed link between the later kegs and
+  the road. Bell objects, no admission ruling is shown, and admissibility remains open research.
+- **Chapter 5 / swept floor:** Keep the explanatory sentence about thirteen men and the clean floor cut;
+  Joshua's sweeping and the water still crossing the boundary remain.
+- **Chapter 21 / Gouge's warning:** Keep Luke's named account: Gouge's wife told Thomas the men came to
+  the shed and sent him to Caleb with word. Luke does not say what the visitors found.
+- **Chapter 27 / return home:** Keep Jacob's questions about the hearing, Margaret's account of her narrow
+  answer, and his question about whether she will be asked again. No land outcome is implied.
+- **Chapter 1 / economic comparison:** Keep the shortened comparison of the corn's cash value with its
+  whiskey trade value. Prices and yield remain fictional estimates requiring historical review.
+- **Chapter 8 / deed narration:** Strengthen Margaret's conviction that her father's paper is the only copy
+  left, without establishing the fate of all other records. The working sentence now distinguishes what
+  she has seen from what she is certain of; her approved Chapter 9 line remains unchanged.
+- **Chapter 25 / verdict:** Keep Margaret asking about Parrish and Sloan distinguishing the liquor verdict
+  from the still-unresolved questions about the road. Neither shooter is identified.
+- **Chapter 3 / public briefing:** Keep Parrish's shorter paraphrase of the bond and land claim, rather
+  than restoring an apparently verbatim legal reading. This does not settle the historical law.
+- **Chapter 23 / Sarah's response:** Give Sarah a firmer voice about what she wants remembered, without
+  making her endorse or forgive Margaret's bargain. The working addition has her ask that they record
+  where Lish was going: “He was on his way to the store.” Her wish is not proof that the report includes it.
+- **Chapter 27 / Morrow's purchase:** Keep his existing reasons and his decision after seeking advice about
+  the disclosed, unresolved claim. The $500 sale remains Joshua's choice, not a legal resolution.
+
+These are individual decisions, not wholesale approval of Chapters 14–28 or the frozen 1–17 proposal.
+The exact Chapter 9 line was restored locally after the author's choice; the current Chapter 4 wording
+of Parrish's overstated threat was subsequently kept. The new Chapter 8 sentence and Sarah's added
+Chapter 23 lines are working wording for an author read. The latest Chapter 3 and 27 choices retained
+the existing prose. No Drive copy was changed.
 
 **Land-claim drafting permission — `AUTHOR` / `INVENT` (2026-10-29):** The author is comfortable
 inventing the small detail of Margaret's land-claim filing. That is fiction, not verified Statesville
@@ -116,8 +196,11 @@ refused; Caleb, Rafe, and Larkin ride uphill before the deputy and Joshua follow
 On January 22, 1880, Chapter 16 shows Joshua warn the deputy of men ahead and a rifle; a gate and a
 stone in the mare's shoe delay him. One shot sounds, the deputy falls in Joshua's view, and Joshua
 cannot identify the shooter. The gate owner helps him and rides for help before Caleb comes up below
-the bank with a rifle. The fictional, unnamed deputy dies; no second person or animal dies. Joshua
-steps toward approaching riders, who arrive at the start of Chapter 17.
+the bank with a rifle. The fictional deputy dies; he is unnamed in the current draft, although R-9
+calls for a name other than Burns. This remains an implementation gap, not a change to the ruling.
+The 1879 deputy who shot Lish is to remain unnamed; the draft does not establish whether they are the
+same man. The 1880 shooter remains unidentified. No second person or animal dies. Joshua steps toward
+approaching riders, who arrive at the start of Chapter 17.
 
 Joshua tells the arriving man about the warning, the fall, and the helper but does not volunteer that
 Caleb appeared. The man says he will see the deputy's paper delivered; Margaret has not received it by
@@ -128,6 +211,66 @@ compounding, or automatic foreclosure are established. On December 11 Margaret r
 his reference to April 21 is a hope, not a verified release procedure. Caleb takes his rifle and asks
 Joshua to look at a road; Joshua opens the door and goes with him. Chapter 18 begins from that choice.
 The detailed review and open gates are in `docs/act-2-draft-review.md` and `docs/period-audit.md`.
+
+**Chapters 18–28 draft continuity — provisional, awaiting author review:** Chapters 18–19 carry the
+December 1880 road warning into a broader network. Jacob's **fictional** release is April 21, 1881;
+he reaches the cove April 25, and Caleb returns the next afternoon. On June 20 Parrish is wounded in
+the **right upper arm**, and his bay gelding is hurt near its near foreleg; Joshua cannot identify the
+shooter. The inquiry follows, not precedes, the ambush. During the house search Henson takes Jacob's
+powder horn and leaves Margaret a receipt; she sees only the outside of a sealed Treasury envelope.
+
+On August 4 Margaret requires **Elisha Councill** in Parrish's new report before signing a narrowly
+bounded account of Harper's fire. The older field note is not changed, and her statement does not
+establish what Parrish did outside her hearing. She tells Sarah and Harper what she did. In September
+Joshua first speaks Matthew's identification as informer and Caleb gives himself up to the court;
+neither unseen shooter is identified. On October 17, Caleb is convicted on fictional liquor counts and
+given two years and an unspecified fine; the shooting matter is separate and unresolved.
+
+Margaret's land hearing and later visit to Caleb take place October 18. A limited record search does
+not locate the relevant examination, but does not prove none exists everywhere. Bell makes a state-law
+argument, and neither tract receives a final federal decision. **Research qualification to R-20:** the
+exact decision date of *Scott v. Battle* and any advance circulation by October 18 are unverified. The
+draft refers to the earlier trial and appeal rather than claiming its appellate outcome was then known.
+The author has directed use of the appellate decision if its availability is verified; otherwise revisit
+the scene. The Boone fire alone does not prove that Margaret's paper is the sole surviving copy. See
+`docs/act-3-draft-review.md` for sources and limits.
+
+Joshua and Margaret reach home October 21 after paying for part of their return with work. On November
+10 Morrow agrees to buy Joshua's mill tract for a fictional $500 with the pending federal matter
+disclosed and a Caleb road provision in the deed. From the price Joshua pays Hoss $449, repays Boone's
+$10 loan, and gives Margaret $7 to hold for Bell; $34 remains. The next day he buys feed and cord for
+25¢, leaving $33.75. The sale does **not** establish that the government's claim has vanished, that the
+deed-of-trust release is complete, or that the right of way is legally effective; all remain research
+questions. Joshua leaves with his mare and mill book, writes but does not send a short note, and
+continues after an unlocated blast from beyond the ridge. No train or railway whistle appears. The full
+per-chapter checks are in `docs/act-3-draft-review.md`; the frozen 1–17 proposal is a separate artifact.
+
+**Current editorial-pass continuity — provisional, for author review:** The chapter-by-chapter history
+above describes the pre-pass draft where it differs. Chapter 19 now lets Joshua weigh Rafe's errand
+against the Forge delivery, then see Tom carrying water and cutting wood for pay at Gouge's while Caleb
+tends copper. Tom says Gouge hired him, not what he knew about a bond. In Chapter 21, Luke attributes
+news of men at Gouge's shed to Gouge's wife through Thomas; he does not say what they found or establish
+a raid. The later ambush, Joshua's sworn identification of Caleb and Rafe, and Tom's limited firsthand
+liquor testimony remain distinct; neither shooter is identified.
+
+At Harper's November 17, 1879 fire, a hired man lights straw near the split kegs. Margaret hears
+Parrish call his men back and sees fire beside the kegs and whiskey running; her August 1881 statement
+in Chapter 23 does not assert that whiskey itself carried the flame. Joshua tells Caleb in Chapter 24
+that he named him and Rafe but could not see who fired. He then tells Margaret he already knew Matthew gave
+the day when he rode after him; she adds to her earlier unfinished reply and leaves it in the box.
+Jacob wants to attend Caleb's October trial but stays to harvest. In Chapter 26 the government offers
+Margaret's Harper statement to suggest continuity with the earlier operation; Bell objects, no ruling
+on its admission is shown, and neither land result is decided. Margaret and Joshua's disagreement
+has an immediate personal cost without deciding the legal issue.
+
+In Chapter 27 Hoss offers to leave the old $20 until spring and discuss the current year's shortfall;
+he does not promise to extend every sum. Joshua weighs selling feed against winter work and recalls the
+$18 of $24 paid in 1879, his $4 contribution to Caleb's surrender, and the $1.60 from four bushels for
+the October trip. The $500 allocation remains $449 to Hoss, $10 to Boone, $7 held for Bell and $34 for
+Joshua. Morrow wants his son's milling opportunity and accepts an unresolved risk after inquiry; Joshua
+chooses to leave for possible work, not a legally compelled departure. His note is still unsent and the
+last blast unexplained. Costs and all hearing, sale, title, evidentiary, and historical mechanisms remain
+fictional or unverified. See `docs/editorial-revisions.md` for the exact changes and research gates.
 
 Status tags used below:
 
@@ -334,22 +477,22 @@ Consequences, binding:
   so Parrish's second move, and the one that makes him dangerous rather than merely correct, is to argue
   **the two places are one premise**. `LEAD` on the statutory phrase; the argument's strength is `INVENT`
   and must be built out of what an 1878 appraiser could actually walk.
-- **Knowledge is now aimed at the woman, and she is the one character who can answer it.** Under *Stowell*,
-  an owner's land is forfeit where he "knowingly has suffered or permitted" the distilling; under
-  *Dobbins*, **an owner forfeits even when the tenant's fraud was unknown to him**; and under *Two Barrels
-  Whisky*, the interest-holder who genuinely did not know is protected. Margaret is the only Brennan whose
-  innocence is legally *worth something* — and the only one whose admission is legally worth everything.
-  Her Act Three scene is not testimony about her husband. It is the decision of whether to say a sentence
-  that saves her land by damning her family or loses her land by saving nothing.
+- **Knowledge is aimed at the woman, and she is the one character who can answer it.** *Dobbins* involved an
+  owner who knowingly leased for distilling but did not know of the tenant's fraud; it does not automatically
+  decide Margaret's facts. *Stowell* is an 1890 comparator unavailable to the characters, and the reach of
+  the federal statute and the interests at issue remain open. The dramatic question is what Margaret will
+  say about use and permission without naming her family, not an established choice between two guaranteed
+  legal outcomes.
 - **She can convey.** The separate-estate clause makes her the only person in the book who can sign away
   ground of her own — and NC required a **privy examination**, the wife's assent taken apart from her
   husband and certified by the officer, for any conveyance or husband's lease of a wife's land to be valid
   at all `LEAD` (N.C. Laws 1848–49, ch. 41; N.C. Const. 1868, Art. X §6; *Towles v. Fisher*, 77 N.C. 443
   [1877]; *Scott v. Battle*, 85 N.C. 184 [1881] — holding a *feme covert* cannot divest or charge her
-  separate realty even by estoppel without written spousal assent and certified privy examination). **RULED
-  → R-20 (*Did She Know?*, Ch. 26):** Margaret lays down her folded pre-1861 Watauga deed (sole copy after
-  the 1873 Boone courthouse fire, R-15) and stands on the total absence of any certified privy examination,
-  stalling the *in rem* decree against `Parcel B` into *E1*'s `"the tract remains in contest"` (R-12).
+  separate realty even by estoppel without written spousal assent and certified privy examination). **R-20,
+  provisional draft:** Margaret produces her old deed and invokes a limited search for an examination. The
+  Boone fire does not establish exclusive survival; the search does not prove no record exists anywhere. The
+  state cases do not settle the federal claim, and the timing and circulation of *Scott* remain open. *E1*
+  contemplates `"the tract remains in contest"` (R-12), but the epilogue has not been written.
 - **Old Councill's and Harper's parcels stay as the outline has them.** The cove's meeting in Act One is at
   **Joshua's mill** (his barn, his hospitality — the record of his not-knowing is a record of who he fed).
   The burned barn in Act Two is **Harper's** — storage, not distilling, which is why the burning is a crime
@@ -868,8 +1011,9 @@ onstage party politics).
   Councill`** (R-10, producing *E1*'s exact spelling in R-12).
 - **The double-edged truth.** As an authorial fact, Parrish did not order the fire. Margaret's single sworn
   sentence is confined to what she saw and heard: **during the exchange she witnessed, he gave no order to set
-  a fire and stood in the road calling his hired men back as it caught in the split kegs on Harper's floor.**
-  She cannot testify about a private instruction outside her hearing (R-21). Her account helps clear Parrish
+  a fire and stood in the road calling his hired men back as fire caught beside the split kegs and whiskey
+  ran on Harper's floor.** She cannot testify about a private instruction outside her hearing (R-21), and
+  the revised wording does not assert that the whiskey itself carried the flame. Her account helps clear Parrish
   with Washington (`"closed without adverse finding"`, R-9) while putting proof of stored untaxed spirits on
   Harper's premises into the federal record against the cove. Neither of them calls it a favor.
 
@@ -893,19 +1037,19 @@ contingent scene proposals in `canon §12`.**
   443 (1877)**, and ***Scott v. Battle*, 85 N.C. 184 (1881)**, a married woman could not divest or charge her
   separate real estate — **even by estoppel or implied consent** — without written spousal assent and a
   clerk's/justice's **privy examination** taken separately and apart from her husband and duly certified.
-  Margaret lays down her folded pre-1861 Watauga root deed (the sole copy in the world after the **23 March
-  1873 Boone courthouse fire**, R-15) and stands on the total absence of any certified privy examination in
-  Bakersville giving Jacob or any man a lease, license, or estate in her barn.
+  Margaret lays down her folded pre-1861 Watauga root deed; the Boone fire does not establish that no other
+  copy survived. A witness searches specified Mitchell books for a certified examination giving Jacob an
+  interest; that search is not proof that no relevant record exists anywhere.
 - **Her single spoken sentence — and why `Parcel B` *"remains in contest"* while Joshua still sells (`R-8` +
   `R-12`).** When the U.S. Attorney asks a knowledge question directly (*forty paces from your
   kitchen door*), Margaret faces pressure to testify that Joshua and Caleb used the road and barn without her
   leave. Whether that would clear `Parcel B` or condemn `Parcel A` is not established. She refuses to name them.
   She answers in **one narrow sentence** — that her husband owned no inch of her father's ground and she never
-  went before any clerk to give any man leave upon it — and names nobody. That answer forces a federal-supremacy
-  vs. NC-coverture question of law (`whether federal in rem forfeiture can divest a NC feme covert's separate
-  realty by implied consent without privy examination`) onto exceptions, holding `Parcel B` over past the term
-  and producing Parrish's exact 1882 line in *E1*: **`"the tract remains in contest"`** (R-12) — while private
-  mortgage pressure and defense costs leave Joshua no room left on `Parcel A`, forcing Ch. 27 (*The Mill Sold*).
+  went before any clerk to give any man leave upon it — and names nobody. The draft leaves the federal land
+  question unresolved; it does not show an adjudication of federal law, an evidentiary ruling on the Harper
+  statement, or that this answer alone legally forces a continuance. Parrish's planned 1882 line in the unwritten
+  *E1* is **`"the tract remains in contest"`** (R-12). In Chapter 27 Joshua weighs private debts and alternatives
+  and chooses to sell `Parcel A`; neither an automatic foreclosure nor a compulsory sale is established.
 
 ---
 
@@ -956,7 +1100,8 @@ The choice is informed by the 1879 *Internal-Revenue Manual*, p. 8; it is not ve
 form, temporary-custody authority, the protest's legal effect, authentication, or admissibility. The
 4 March re-impoundment, any qualifying §3173 trigger, the Chapter 7 U.S. Commissioner's subpoena,
 copying/certification, and exact local practice remain open. Folio 114's omission alone does not prove
-fraud. Chapters 3, 6, and 7 still need later manuscript passes to reflect this ruling.
+fraud. The later local pass applies this story route in Chapters 3, 6, and 7 without closing the historical
+research gates; see `docs/editorial-revisions.md`.
 
 ---
 
@@ -977,7 +1122,7 @@ this table can be reordered without breaking them.**
 | 3 | The Office | J | The Arrival of the Excise | Parrish opens; calls on the judge, the sheriff, the leading men. Joshua and **Harper both attend** (R-11). |
 | 4 | What a No Costs | J | The Recruitment of Joshua | Parrish asks for names; Joshua refuses; the last page is his own mortgage and the cart road down onto his brother's wife's ground (R-6/R-7). In the same drawer: the keeping-money ledger line (R-8) and his 1865 Knoxville Union discharge paper (R-16), neither explained. |
 | 5 | Keep Making It | J | Jacob Understands + the cove's choice | The cove decides to continue and to not-know, at Joshua's mill. **Harper says *don't*** and is outvoted (R-11). |
-| 6 | Gauger's Work | J | The Standoff Begins | The still in the barn makes the land a case (R-3). R-22 selects a collector-channel summons and Tyler's production of the books; his protest remains a story event with its legal effect open. The manuscript passage still awaits revision. |
+| 6 | Gauger's Work | J | The Standoff Begins | The still in the barn makes the land a case (R-3). The revised passage uses the R-22 collector-channel summons and Tyler's production of the books; his protest and the dated return remain story events with their legal effect open. |
 | 7 | The Store Debt | J | The Temptation | **R-10's three asks in one chapter:** the day-book line, the date, the appointment not given. |
 | 8 | The Cold Still | M | End of Act One | The raid runs on Matthew's day; the still is cold; **Lish Councill is shot behind Harper's barn**; then the notice, naming the property and her interest (R-10/R-7). Ends unanswered. |
 
@@ -1004,10 +1149,10 @@ this table can be reordered without breaking them.**
 | 20 | The Return | J | Jacob's Release and Return | **Released 21 April 1881** on the two years counted from the April 1879 term. He comes home to a house that has become the site of a second case, and to a wife who has been running it. The law is not cruel; it is complete. |
 | 21 | The Ambush | J | The Ambush (partial) | After Jacob returns, Parrish is hit; the horse goes down and the deputies return fire. A clerk writes "Whistlers" into a deposition and nobody corrects him (R-14). Pin the wound and side. |
 | 22 | The Search | M | The Manhunt | The house on her freehold is searched; she asserts a standing the searchers must answer to. Offstage: the Department's first letter, seen as an envelope. |
-| 23 | The Deposition | M | (new, R-9 / **RULED R-19**) | **Parrish must ask Margaret to save him.** Before signing, she requires him to strike `"a boy"` and enter **`Elisha Councill`** in his Commissioner's report (*E1*); she then swears only to what she saw and heard: Parrish gave no fire-setting order within her hearing and called his hired men back as the split kegs caught. She cannot attest to a private instruction outside her hearing (R-21). Her account helps save Parrish with Washington while putting proof of stored spirits into the federal record against the cove. |
+| 23 | The Deposition | M | (new, R-9 / **RULED R-19**) | **Parrish must ask Margaret to save him.** Before signing, she requires him to strike `"a boy"` and enter **`Elisha Councill`** in his report; she swears to no fire-setting order within her hearing and his call as fire caught beside the split kegs and whiskey ran. She cannot attest to a private instruction outside her hearing. The proposed 1882 outcome remains in the unwritten epilogue. |
 | 24 | The Surrender | J | The Capture | Joshua identifies Matthew aloud as the informer after giving Caleb the name in writing in Ch. 12 (R-21). Caleb gives himself to the court, not to the agent. |
 | 25 | The Term, 1881 | J | (new, R-13) | **Statesville, term opened Monday 17 October 1881.** The circuit, the hotel rooms, the marshal's fees, and the fact that a trial in this district is a schedule before it is a judgment. |
-| 26 | Did She Know? | M | The Broader Tragedy / the trial | **RULED (R-20):** In Statesville (Judge Dick named, never voiced), Margaret lays down her folded pre-1861 Watauga deed (sole copy after the 1873 Boone fire, R-15) and stands on `Art. X §6`, N.C. Laws 1848–49 ch. 41, and *Scott v. Battle*, 85 N.C. 184 (1881) — no certified privy examination exists giving Jacob or any man an interest in her barn. In her one spoken sentence on knowledge she refuses to clear `Parcel B` by naming Caleb or Joshua, stalling the decree into *E1*'s `"the tract remains in contest"` (R-12) while mortgage and defense costs force Joshua to sell `Parcel A` in Ch. 27. |
+| 26 | Did She Know? | M | The Broader Tragedy / the trial | **R-20, provisional draft:** Margaret produces her Watauga and Mitchell deeds; a search of specified books finds no examination. The fire does not prove that her old deed is the only copy. Bell invokes state-law arguments and refers cautiously to the earlier *Scott* trial and appeal; availability of an appellate decision is unverified. The government offers her Harper statement, Bell objects, and no admission or final land judgment is shown. Her narrow answer names neither Caleb nor Joshua. |
 | 27 | The Mill Sold | J | Joshua's End | He sells and leaves; a father leaving the son he raised as his brother's, and neither of them says so (R-8). The only Brennan who dies where the streets have names. |
 | 28 | The Far Side of the Ridge | J | (new, R-5) | November 1881. A blast from the wrong side of a ridge, and he does not go and look. No engine, no rails, no lesson. |
 
@@ -1134,9 +1279,9 @@ birth order. **Joshua is the elder: b. ~1828, 50 in 1878. Jacob b. ~1833, 45 in 
 
 **JACOB BRENNAN** — b. ~1833, so **45** in 1878 (R-6). Younger brother. Distiller on his wife's freehold adjoining his elder brother's
 mortgaged farm. Not a criminal in his own eyes and not a political animal. Competence shown through the still:
-water, drainage, the placing of a garden. The criminal case names Jacob; the separate civil libel reaches
-the apparatus and **his wife's land** (R-7) — the forfeiture falls on the one parcel that was always meant to be beyond him, which is
-why his calm in Act One reads, in hindsight, as a man protected by a marriage he never thanks.
+water, drainage, the placing of a garden. The criminal case names Jacob; separate government proceedings
+seek the apparatus and **his wife's land** (R-7). The land claim remains unresolved, but it threatens the
+parcel always meant to be beyond his debts, complicating his calm in Act One.
 **RULED Q-13 → R-16 (`INVENT` grounded in `LEAD`):** stayed on the mountain in **1862–65** — cutting and
 hauling around Cranberry Forge to stay off the early conscript lists and lying out in the laurel when the Home
 Guard swept the creek — keeping the place and five-year-old Caleb while Joshua served in the Union army, which
@@ -1145,14 +1290,12 @@ R-14).
 
 **MARGARET BRENNAN (née ___)** — 40s in 1878. Wife, mother of the informer, and **owner in fee of the
 tract the still stands on** (R-7): her father's land, her separate estate under NC Const. 1868 Art. X §6,
-not liable for her husband's debts. **RULED Q-4 → R-7; Ch. 26 RULED → R-20.** She is the only character who
-can convey, and the only one whose knowledge is a legal question with an answer worth money — which makes her
-the person the trial is about. `INVENT` her father's name and the postwar Mitchell deed date (suggest 1866–68,
-resting on her father's folded pre-1861 Watauga root deed — the sole copy left after the 23 March 1873 Boone
-courthouse fire, R-15). **RULED → R-20:** in *Did She Know?* (Ch. 26), she lays down that unburned deed and
-stands on the total absence of any certified privy examination giving Jacob or any man an interest in her barn
-(N.C. Laws 1848–49 ch. 41; *Scott v. Battle*, 85 N.C. 184 [1881]), stalling `Parcel B` into *E1*'s `"the
-tract remains in contest"` (R-12).
+not liable for her husband's debts under the claimed separate estate. **RULED Q-4 → R-7; Ch. 26 → R-20.**
+Her knowledge is central to the fictional hearing. The postwar deed is dated 1868 and rests on her father's
+1854 Watauga deed; the Boone fire does not prove no other copy survives. In the provisional Chapter 26 she
+produces both papers and invokes a limited search for an examination; no universal absence or automatic
+federal-law result is established. The availability of *Scott v. Battle* by the hearing remains open.
+The intended *E1* phrase `"the tract remains in contest"` (R-12) is part of the unwritten epilogue.
 
 **MATTHEW BRENNAN** — 19 in 1878 (b. ~1859), Jacob's son, raised as Caleb's brother (R-8). Informs; is
 beaten in Johnson City, breaking his left forearm and two right ribs, and is warned away (R-21); never returns.
@@ -1250,8 +1393,9 @@ claim, not a judgment that all forty acres are forfeited. The author's selected 
 §44 land proceeding from any §3460 goods procedure. The latter is conditional on property within its
 scope and appraisal at $500 or less; its $250 costs bond does **not** establish a land-claim bond or a
 two-freeholder requirement. No local land-security rule, appraisal, or April sale has been verified.
-Section 3332 places destruction of covered apparatus after judgment; it does not by itself justify
-staving the tubs during the raid. The exact form of the land claim and the extent of any claim against
+Section 3332 includes a post-judgment destruction provision; the March 1, 1879 amendment also provides a
+conditional seizure-time route for mash and fermenting tubs. Its conditions and application to the raid
+remain unresolved; see `docs/period-audit.md#raid-destruction-research-lead`. The exact form of the land claim and the extent of any claim against
 Joshua's separate mill remain `OPEN`. See the Gate 1 and Gate 2 research in `docs/period-audit.md`,
 `docs/statesville-land-claim-research.md`, and the preserved Drive snapshots.
 
@@ -1446,9 +1590,9 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   1879**), Sixth-District U.S. Gauger **Arthur Kerr** (Statesville) and hired hostler **Carson** gauge an
   unstamped 3-gal jug behind Tyler's molasses cask at **`104 proof`** (`3.12` proof gal). Under R-22 the
   intended story route is Parrish's application to the proper collector, Tyler's receipt of a
-  collector-channel summons and production of his two calfskin ledgers, and a dated receipt that may
-  retain the ten-day interval (not statutory). Tyler's witnessed protest remains; the Chapter 6 wording
-  still needs a separate revision. In Ch. 7 (**Mon 3 – Tue
+  collector-channel summons and production of his two calfskin ledgers, and a dated receipt for the
+  ten-day story interval (not statutory). Tyler's witnessed protest remains; the Chapter 6 wording was
+  revised locally without resolving the historical form or custody. In Ch. 7 (**Mon 3 – Tue
   4 Mar 1879**), unseen in Tyler's back scale-room at `6:10 a.m.`, Joshua witnesses Parrish pay `$19.40` in
   silver (36 halves, 4 quarters, 4 dimes: `19 Dec 1877` **Doctor Garland** night ride `$6.00`, `8 Apr` chilled
   plow point `$1.40`, `10 Aug` bay mule half-share `$12.00`), Tyler write *“Settled in full, nineteen dollars
@@ -1457,8 +1601,9 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   (authority unverified; R-20/R-22), Matthew confirm
   `Tue 4 Mar` on a cold still, and Parrish courteously refuse a written appointment paper before the carbine
   shot cracks behind Harper's barn. In Ch. 8 (**Tue 4 Mar 1879**, Margaret POV), Margaret's locked cedar box
-  holds her stitched cipher household book, her father's **November 1854 Watauga County deed** (sole copy after
-  the `23 Mar 1873` Boone fire), and her **1868 Mitchell County `Art. X §6` separate-estate deed**; **Deputy
+  holds her stitched cipher household book, her father's **November 1854 Watauga County deed** (the Boone
+  fire does not establish its exclusive survival), and her **1868 Mitchell County `Art. X §6` separate-estate
+  deed**; **Deputy
   U.S. Marshal Hawkins** (Asheville) irons Jacob under `§§ 3258, 3266, 3281`; Bakersville appraiser **Abner
   Vance**'s clerk lists **`One folded dark wool shawl, brass-pinned — forty cents`** (`Elsie's shawl`, struck
   on Margaret's objection); Harper's ox-sled brings **Lish Councill (15)** dead under Margaret's white linen
@@ -1467,8 +1612,8 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   (land only, without the superseded $250/two-freeholder demand) on Margaret's barn doorpost naming her
   `40 acres` for
   **Statesville, third Monday of April, 1879**.
-- **Parrish's wound.** Hit in arm or leg (outline undecided) — pin side and limb; he is on the page
-  afterward holding things differently.
+- **Parrish's wound.** The draft fixes the **right upper arm** in the June 1881 ambush; he holds and
+  writes things differently afterward. The fictional treatment and recovery remain unverified.
 - **Two violent encounters.** Act Two's deputy and Act Three's Parrish must differ in texture or one goes. The killed
   deputy is **not** named Burns (real 1874 killing, WDNC — cite him, do not reuse him: R-9).
 - **Parrish's correspondence (R-9/R-21).** Three documents, dated, in the same hand: the Department's letter
@@ -1525,14 +1670,13 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   **Newland** before 1911–12 (in 1878 say *Old Fields of Toe*, R-15); any depot, post office, or incorporated
   boomtown at **Elk Park** before 1882–85, or company-town scrip/hotel at **Cranberry** before July 1882 (R-15);
   **"moonshiner" / "moonshine" in narration or any mountain mouth** (outside print only, R-17).
-- **Margaret's deed and the privy-examination stall (R-7, R-12, R-15, R-20).** In *Did She Know?* (Ch. 26,
-  October 1881 Statesville term; Judge Robert P. Dick named, never voiced), Margaret lays down her folded
-  pre-1861 Watauga root deed (sole copy after the 23 March 1873 Boone courthouse fire) and stands on `NC
-  Const. 1868 Art. X §6`, N.C. Laws 1848–49 ch. 41, and *Scott v. Battle*, 85 N.C. 184 (1881): no clerk's
-  privy-examination certificate exists giving Jacob or any man a lease or estate in her barn, and in her one
-  spoken sentence on knowledge she refuses to clear `Parcel B` by naming Caleb or Joshua — holding `Parcel B`
-  over on exceptions (`"the tract remains in contest"` in *E1*, R-12) while mortgage and defense costs force
-  Joshua to sell `Parcel A` in Ch. 27 (*The Mill Sold*).
+- **Margaret's deed and the unresolved land hearing (R-7, R-12, R-15, R-20).** In *Did She Know?* (Ch. 26),
+  Margaret produces her old deed; the Boone fire does not establish exclusive survival. A limited record search
+  finds no relevant examination, not proof none exists. Bell advances state-law arguments; the timing and
+  availability of the *Scott* decision remain open. Margaret's narrow answer names neither Caleb nor Joshua.
+  The Harper statement is offered and objected to, without a shown ruling, and the federal land result remains
+  undecided. Mortgage and defense costs inform Joshua's later choice to sell; they do not establish an automatic
+  foreclosure. The contemplated *E1* phrase remains part of an unwritten epilogue.
 - **Closing sound (R-5, R-15).** The final beat's noise is a blast off the state-line ridge or a local hammer —
   never a whistle, never an engine, because Hampton (15.5 air / ~19.9 gorge miles down Doe River Gorge) was the
   rail head in October–November 1881. Pending ask R-13.
@@ -1557,7 +1701,8 @@ Kevin rules each in chat. Each ruling moves from here to §1 as `AUTHOR` and out
   still-barn, and strict single-POV sightlines and acoustics across Chs. 6, 7, and 8.
 
 - **2026-10-26 — Scene Proposal 3 of 3 ruled → R-20 (*Did She Know?*, Ch. 26; all `canon §12` scene proposals
-  CLOSED).** At the October 1881 Statesville term (Judge Dick named, never voiced), Margaret produces her
+  CLOSED).** Historical ruling summary; the current provisional draft, deed-copy and *Scott* qualifications,
+  and unresolved federal outcome are described in the current continuity update above. At the October 1881 Statesville term (Judge Dick named, never voiced), Margaret produces her
   folded pre-1861 Watauga root deed (sole copy after the 23 March 1873 Boone courthouse fire, R-15) and stands
   on `NC Const. 1868 Art. X §6`, N.C. Laws 1848–49 ch. 41, and *Scott v. Battle*, 85 N.C. 184 (1881) — no
   certified privy examination exists giving Jacob or any man an interest in her barn, and a married woman

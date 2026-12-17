@@ -36,15 +36,15 @@ Jacob’s mallet stopped on the hoop edge. He looked up.
 
 Jacob stood up slowly from the barrel, brushing white-oak curls off his knees. “Margaret’s forty acres don’t owe Hoss Tyler a copper cent. Father’s old Watauga grant came down clear through her people, and her Mitchell deed sits in the cedar box in her own name.”
 
-“Section forty-four doesn’t ask whose debt is on the paper,” Joshua said. “It takes the ground the still stands on, and every premise connected with it.”
+“Parrish says they can claim the ground the still stands on,” Joshua said, “and any ground connected with it.”
 
 Jacob let out a short, rough breath through his nose. Turning to the wall bench, he laid the wooden mallet down beside his drawing knife. “What does his blessed government paper even cost down at Statesville, then, if a man wanted to buy their stamp and shut his mouth?”
 
-“Ninety cents cash coin on every hundred-proof gallon before the bung goes in,” Joshua said. “Half again what Tyler allows you in salt and cloth. And you couldn’t sign their bond if you had a bushel basket of silver dollars on that bench.”
+“Ninety cents cash coin on every hundred-proof gallon before the bung goes in,” Joshua said. “Half again what Tyler allows you in salt and cloth. And it isn’t as easy as signing their bond, even with a bushel basket of silver dollars on that bench.”
 
 Jacob frowned. “Why not?”
 
-“Because no collector can approve a distiller’s bond unless the ground stands clear in the distiller’s own name, or every man holding a deed or a mortgage on the connected premise signs a writing at the courthouse putting the United States ahead of his own lien,” Joshua said. “Go ask Hoss Tyler to sign away first call on my four hundred dollars so you can boil corn. And even if Hoss lost his wits and signed it, section twelve forbids any still inside a barn, shed, or yard connected with a dwelling house. A five-hundred-dollar fine and up to two years.”
+“A collector wants clear title to the ground where the still stands, or a writing from the owner and any man with a lien putting the United States first,” Joshua said. “They could call my ditch part of it. Go ask Hoss Tyler to put the United States ahead of his four hundred dollars so you can boil corn. And even if Hoss signed it, section twelve forbids a still in a shed or yard connected with a dwelling house. They could put you in jail for it.”
 
 Silence held under the low oak rafters. Outside, sleet ticked faster on the stacked firewood.
 
@@ -98,11 +98,11 @@ Old Amos Councill leaned both knotted hands on his sourwood staff and cleared th
 
 Nobody laughed. Around the dim ring every man over forty looked down at the plank floor.
 
-Amos Councill looked across the lantern light toward the scale post. “Joshua. You sat in that room at Bakersville with William here. Tell these boys straight what the man read out of his book.”
+Amos Councill looked across the lantern light toward the scale post. “Joshua. You sat in that room at Bakersville with William here. Tell these boys straight what the man said from his book.”
 
 Joshua did not step forward from the post.
 
-“Ninety cents in lawful money on every hundred-proof gallon,” Joshua said. “Nearly a full ten-hour day’s axe-hire on every single gallon in your jug. A five-hundred-dollar fine and up to two years at Statesville for any copper set in a barn or yard near a house. And under section forty-four, where untaxed whiskey runs on a deed, the government forfeits the kettle, the beasts, the tract of land itself, and every premise connected with it—cutting ahead of any man’s mortgage.”
+“Ninety cents in lawful money on every hundred-proof gallon,” Joshua said. “Nearly a full ten-hour day’s axe-hire on every single gallon in your jug. A man can be fined and jailed for keeping a still in a barn or yard connected with a house. And the government can claim the kettle and the ground used with it, even if another man holds a mortgage.”
 
 Nobody spoke for five breaths. Sleet rattled sharp against the north shutter.
 
@@ -178,7 +178,7 @@ He had not spoken one syllable the whole two hours. Turning his thin coat collar
 
 Joshua slid the heavy oak bar across the inside of his mill door.
 
-Alone under the rafters, he hung the spare lantern on the scale hook and took the flat hickory splint broom down from its peg behind the garner. Methodically, working from the far wall toward the race crack, he swept every frozen clod of red turnpike clay, every crushed oat hull, and Rafe Winters’s wet tobacco quid off the wide oak planks. Tomorrow morning widow women and old men like Elihu Burleson would lead mares up to this sill with half-bushels of bread corn. Nothing on Joshua’s floor would show that thirteen men had stood inside his mortgaged walls after dark agreeing not to know their neighbors’ business.
+Alone under the rafters, he hung the spare lantern on the scale hook and took the flat hickory splint broom down from its peg behind the garner. Methodically, working from the far wall toward the race crack, he swept every frozen clod of red turnpike clay, every crushed oat hull, and Rafe Winters’s wet tobacco quid off the wide oak planks. Tomorrow morning widow women and old men like Elihu Burleson would lead mares up to this sill with half-bushels of bread corn.
 
 He leaned the broom back in its corner and cracked the side shutter an inch to shake the dust out over the ditch.
 

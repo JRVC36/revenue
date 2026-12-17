@@ -78,25 +78,25 @@ Old Squire Wiseman cleared his throat once. “We had a deputy collector up from
 
 He drew the upper white paper slip half an inch further from the sheep-bound volume without opening the board.
 
-“Last spring,” Parrish went on, “Commissioner Raum authorized suspended sentences across the western districts for men making untaxed spirits who came into court, surrendered their worms, and gave bond to quit. Over three hundred men in these mountains took that mercy before wheat harvest. Half those furnaces were banked hot again before the September corn hardened. On the twentieth of August Washington shut that door for good.”
+“In some districts,” Parrish went on, “men making untaxed spirits have come into court, pleaded guilty, and been allowed to go with their sentences suspended during good behavior. Some have kept their word. Others have gone back to their furnaces. The law stands.”
 
 Down on Water Street an ox wagon creaked past on dry hubs. Nobody in the half-circle moved a boot.
 
-“The excise on distilled spirits stands where Congress fixed it three Marches ago,” Parrish said. “Ninety cents in lawful money upon every hundred-proof gallon—half again what unbonded whiskey brings in crossroads trade. Any citizen wishing to distill grain or apples in Mitchell County may do so under the law upon filing survey and bond before he lights wood. Because few farmers have read the Act of July eighteen sixty-eight in the text, I will read two short provisions once so no man is misled.”
+“The excise on distilled spirits stands where Congress fixed it three Marches ago,” Parrish said. “Ninety cents in lawful money upon every hundred-proof gallon—half again what unbonded whiskey brings in crossroads trade. Any citizen wishing to distill grain or apples in Mitchell County may do so under the law upon filing survey and bond before he lights wood. Because few farmers have read the Act of July eighteen sixty-eight, I will tell you what it says.”
 
-He opened the upper volume at the first slip. Then he read out the fine print in the dry, level cadence of a clerk calling scale weights.
+He opened the upper volume at the first slip and ran one finger down the fine print.
 
-“Under section eight, no collector may approve a distiller’s bond unless the distiller owns the land in fee simple, wholly unencumbered by any mortgage, judgment, or other lien. Where a mortgage or lien stands of record, the distiller must first file the written consent of the fee owner and of every mortgagee, expressly stipulating that the lien of the United States for taxes and forfeitures shall take priority over the mortgage.”
+“A distiller cannot go on with the business until the collector has approved his bond. The law asks what title he holds to the land and who else holds an interest in it.”
 
 Joshua’s right thumb stayed still on his hat brim. Three chairs along the wall, the register of deeds looked down at the brass ferrule of his rolled map.
 
 Parrish turned three leaves to the second white slip.
 
-“Under section twelve, no person shall use any still, boiler, or other vessel for distilling in any dwelling house, or in any shed, yard, barn, or enclosure connected with a dwelling house. Congress fixed the penalty at not less than a five-hundred-dollar fine and imprisonment up to two years. Under section forty-four, where untaxed spirits are run upon any tract, not only the copper, mash tubs, and work beasts on the ground are forfeited. All right, title, and interest in the lot or tract of land itself—and all premises connected therewith—are forfeited outright to the United States.”
+“Under section twelve, the law bars a still in a dwelling house or an enclosure connected with one. A man who keeps it there risks a fine and prison. The United States may claim the copper and other property used in the work, and the land itself. The land claim must go before the court.”
 
 He closed the thick sheep board without a sound.
 
-“The autumn term of the United States Circuit Court at Statesville sits eleven days from today, on Monday, the twenty-first of October,” Parrish said. “No Cranberry Township case goes down to that term. Every assessment, every book examination, and every seizure made in these hills during the coming winter goes onto Judge Dick’s docket for the third Monday of April. That day is the twenty-first of April, eighteen seventy-nine. Six months and eleven days from noon today.”
+“The autumn term of the United States Circuit Court at Statesville sits eleven days from today, on Monday, the twenty-first of October,” Parrish said. “No Cranberry Township case goes down to that term. I expect to bring our cases from these hills to the spring sitting, on the third Monday of April. That day is the twenty-first of April, eighteen seventy-nine. Six months and eleven days from noon today.”
 
 ---
 
@@ -116,7 +116,7 @@ Squire Wiseman stroked his white chin-beard with three slow fingers. “Hogs tak
 
 Parrish listened to each man with grave, unhurried courtesy. His mouth did not stir. Dipping one steel pen shallow in the pewter stand, he wrote two short lines in a narrow canvas-bound pocket notebook beside the letter press.
 
-“Where hard money is scarce,” Parrish observed calmly as his pen dried, “trade leaves as clear a track as silver. When Congress abolished the district supervisors, it transferred to agents in my service their authority under section thirty-one sixty-three to summon any person and examine any merchant’s day book, freight bill, or store ledger touching commodities subject to tax. Ten gallons of spirits traded across a crossroads counter for bar iron or coffee sit as plain on paper as a bank draft.”
+“Where hard money is scarce,” Parrish observed calmly as his pen dried, “trade leaves as clear a track as silver. When I need a man summoned or his books examined, I apply to the proper collector. Ten gallons of spirits traded across a crossroads counter for bar iron or coffee sit as plain on paper as a bank draft.”
 
 In the corner chair the bloomery timekeeper stopped swinging his foot.
 
@@ -130,7 +130,7 @@ Then Parrish’s gray eyes came across to the window.
 
 “Freezes nights in January,” Joshua said. “Turns by day once I bar the ice off the buckets.”
 
-“North Carolina law still fixes a public miller’s toll at one part in eight?”
+“You take one part in eight for fine meal?”
 
 “One-eighth on fine bread meal,” Joshua said. “One-fourteenth when a neighbor asks coarse chop for stock. Measured level in a wooden twenty-eight-pound half-bushel tub with the county seal burned in the oak.”
 
@@ -178,7 +178,7 @@ Over the eastern Blue Ridge rose a round white Hunter’s moon. Its cold light w
 
 Only when the wide, silver frost-flat of the Old Fields of Toe dropped behind them and overhanging hemlock timber shut out the moon along Cranberry Creek did William Harper check his mare to an easy walk.
 
-“You watch his table while he read out that sixty-eight law?” Harper asked through the dark.
+“You watch his table while he spoke about that sixty-eight law?” Harper asked through the dark.
 
 “Watched his hands,” Joshua said.
 
@@ -190,7 +190,7 @@ Joshua rode twenty paces with the raw creek wind cold against his cheekbones. �
 
 Above Hoss Tyler’s dark storehouse they drew rein beside Harper’s tall double-crib barn. High moonlight gleamed cold along its oak shingles. Inside the notched logs winter steers shifted warm in dry oat straw and blew heavy against the chinking.
 
-“Walk down the hill tomorrow and tell Jacob word for word what that man read out of section twelve,” Harper said, hand on his gate pin in the white frost. “A log barn forty paces below a woman’s kitchen step ain’t a brush shelter up Beech Creek.”
+“Walk down the hill tomorrow and tell Jacob what that man said about section twelve,” Harper said, hand on his gate pin in the white frost. “A log barn forty paces below a woman’s kitchen step ain’t a brush shelter up Beech Creek.”
 
 “I’ll tell him,” Joshua said.
 
