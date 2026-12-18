@@ -1,7 +1,7 @@
 {
-  "canonical_source": "git:JRVC36/revenue@arena/47074491-revenue",
+  "canonical_source": "git:JRVC36/revenue@arena/d9bdf154-revenue",
   "local_act_three": {
-    "scope": "Chapters 18–28; separate documentary epilogue not yet drafted",
+    "scope": "Chapters 18–28; documentary epilogue drafted separately and included in full reading copy",
     "review_status": "working_drafts_awaiting_author_review",
     "drive_status": "included_in_separate_1_28_review_snapshot_and_checks_snapshots_not_individual_chapter_docs_or_automatic_sync",
     "reading_copies": [
@@ -10,7 +10,7 @@
     ],
     "chapter_checks": "docs/act-3-draft-review.md",
     "prior_chapters_editorial_proposal": "editorial-review/README.md — frozen proposal, not adopted wholesale; 44 initial overlaps, with E42 since reversed locally",
-    "note": "Act Three-only reading copies reflect the local editorial revision. Drive combined manuscript and checks snapshots predate it; there is no automatic sync."
+    "note": "New complete-manuscript and standalone epilogue Google Docs include the epilogue; the Act Three-only Doc and older copies do not. No automatic sync."
   },
   "folders": {
     "revenue_root": {
@@ -22,7 +22,8 @@
       "id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
       "name": "02 — Individual Chapters 1–12",
       "url": "https://drive.google.com/drive/folders/1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
-      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-",
+      "drive_cleanup_status": "trashed"
     },
     "canon_and_docs": {
       "id": "1qYukUZZ2dnhtec7duyPDFVdUqamJVy8Y",
@@ -58,13 +59,15 @@
       "id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
       "name": "06 — Earlier Compilations & TTS",
       "url": "https://drive.google.com/drive/folders/1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
-      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-"
+      "parent_id": "1DrJTs0lwEmSxP9cPnxpXOgtRiGoNfmh-",
+      "drive_cleanup_status": "trashed"
     },
     "pending_editorial_proposal": {
       "id": "11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
       "name": "Pending 1–17 Editorial Proposal (Not Applied)",
       "url": "https://drive.google.com/drive/folders/11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     }
   },
   "compiled": {
@@ -73,14 +76,16 @@
       "name": "REVENUE — Manuscript Chapters 1–8 (Earlier Compilation)",
       "url": "https://docs.google.com/document/d/1KxzRl1-AFuwumHfH4Vf1Q2ZKDq7ZbIqHfDwvoArS8Go/edit",
       "status": "legacy_eight_chapter_reference_do_not_replace",
-      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "dist/revenue-audiobook.txt": {
       "id": "1dC2SCNTwdwO35KTpHy5R12Qk0131JnfA",
       "name": "REVENUE — Audiobook Script (TTS).txt",
       "url": "https://drive.google.com/file/d/1dC2SCNTwdwO35KTpHy5R12Qk0131JnfA/view",
       "status": "legacy_eight_chapter_reference_do_not_replace",
-      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "dist/drive/revenue-review-chapters-01-12.html": {
       "id": "153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0",
@@ -88,14 +93,16 @@
       "url": "https://docs.google.com/document/d/153UxntGxWtVWUMStTxIcYloD4H1zVEY0ua1KIw6Qjs0/edit",
       "status": "chapters_9_to_12_reviewed_primarily_approved_research_open",
       "verification": "post_status_export_matches_prior_body_paragraphs_italics_and_page_breaks",
-      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "dist/drive/revenue-review-chapters-01-12-tts.txt": {
       "id": "1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF",
       "name": "REVENUE — Chapters 1–12 TTS Script (Chapters 9–12 Primarily Approved).txt",
       "url": "https://drive.google.com/file/d/1Lb5LtP5PzN9lENuB6NFaiicy_h6CIxuF/view",
       "status": "chapters_9_to_12_reviewed_primarily_approved_research_open",
-      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+      "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+      "drive_cleanup_status": "inside_trashed_folder"
     }
   },
   "chapters": {
@@ -103,77 +110,89 @@
       "id": "1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg",
       "name": "Chapter 01 — The Water Is Right",
       "url": "https://docs.google.com/document/d/1qcP7wrLMDZoh2sn1VQf29-GlB6r5saYbQyvGzNaAQHg/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/02-powder-on-the-ridge.md": {
       "id": "1AOgPtoijYvuEVPOogs9aUD_OPZo4hIMMQ_zfL2Gsv7A",
       "name": "Chapter 02 — Powder on the Ridge",
       "url": "https://docs.google.com/document/d/1AOgPtoijYvuEVPOogs9aUD_OPZo4hIMMQ_zfL2Gsv7A/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/03-the-office.md": {
       "id": "1GFLzi5lhVrEZb9kJf_puEkO4fTdGxt6aSRmHzMJ7y3w",
       "name": "Chapter 03 — The Office",
       "url": "https://docs.google.com/document/d/1GFLzi5lhVrEZb9kJf_puEkO4fTdGxt6aSRmHzMJ7y3w/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/04-what-a-no-costs.md": {
       "id": "1v29gZdOjtxS9ZdcetOzVGNncEPSFif60rr3xqdha4Ww",
       "name": "Chapter 04 — What a No Costs",
       "url": "https://docs.google.com/document/d/1v29gZdOjtxS9ZdcetOzVGNncEPSFif60rr3xqdha4Ww/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/05-keep-making-it.md": {
       "id": "1eTIoPEBVQp64-5bF7PhLaTKM1Je_aqhD7pNLgOH7iRw",
       "name": "Chapter 05 — Keep Making It",
       "url": "https://docs.google.com/document/d/1eTIoPEBVQp64-5bF7PhLaTKM1Je_aqhD7pNLgOH7iRw/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/06-gaugers-work.md": {
       "id": "1vgFLbqIacWWwwOK3NKyfXoCe6qAhLD_pd9-ltsEga4Y",
       "name": "Chapter 06 — Gauger’s Work",
       "url": "https://docs.google.com/document/d/1vgFLbqIacWWwwOK3NKyfXoCe6qAhLD_pd9-ltsEga4Y/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/07-the-store-debt.md": {
       "id": "1BEGalIM6qsvp0VKETeI4r0T4F6Bekq-gAnUYr7LYYrQ",
       "name": "Chapter 07 — The Store Debt",
       "url": "https://docs.google.com/document/d/1BEGalIM6qsvp0VKETeI4r0T4F6Bekq-gAnUYr7LYYrQ/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/08-the-cold-still.md": {
       "id": "126ET-piTNU4PPXxfitQqQ5TQUZz3kYrc5Vx5TQ0WqG8",
       "name": "Chapter 08 — The Cold Still",
       "url": "https://docs.google.com/document/d/126ET-piTNU4PPXxfitQqQ5TQUZz3kYrc5Vx5TQ0WqG8/edit",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/09-the-term-1879.md": {
       "id": "15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE",
       "name": "Chapter 09 — The Term, 1879",
       "url": "https://docs.google.com/document/d/15Jd6fBGpOdl4MVwlaqFEyEtfFhr-CeVc_gpDxoLdxFE/edit",
       "review_status": "reviewed_and_primarily_approved",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/10-the-empty-year.md": {
       "id": "1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU",
       "name": "Chapter 10 — The Empty Year",
       "url": "https://docs.google.com/document/d/1m3m0h6pnXIn2AvmRhTTJo7rlYbvGkgC2zODkBXexdcU/edit",
       "review_status": "reviewed_and_primarily_approved",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/11-margarets-book.md": {
       "id": "1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY",
       "name": "Chapter 11 — Margaret’s Book",
       "url": "https://docs.google.com/document/d/1VQjGfOH5eS3JszbwWtYTpinicKn7lt5JcEbz4meanvY/edit",
       "review_status": "reviewed_and_primarily_approved",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "manuscript/12-the-name.md": {
       "id": "1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo",
       "name": "Chapter 12 — The Name",
       "url": "https://docs.google.com/document/d/1DYnR2XG2l0ZXcY5Gb4Cfm6heALUaGgCs0EGbLpSGcvo/edit",
       "review_status": "reviewed_and_primarily_approved",
-      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7"
+      "parent_id": "1TVtTWRHu2JSIkw1fMBdcAiJ9jLmTYpu7",
+      "drive_cleanup_status": "inside_trashed_folder"
     }
   },
   "docs": {
@@ -277,7 +296,8 @@
     "name": "REVENUE — Audiobook Script (TTS) — 2026-11-02.txt",
     "url": "https://drive.google.com/file/d/1uSUk592L45X4aPkWe-1XHNnhoM1K3bEi/view",
     "status": "legacy_eight_chapter_reference_do_not_replace",
-    "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+    "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+    "drive_cleanup_status": "inside_trashed_folder"
   },
   "reconciled_working_docs": {
     "docs/act-2-beat-sheet.md": {
@@ -355,7 +375,8 @@
       "id": "1ZkHWLM1DvA0BMy_R9tFN5UxdxYCGFlkYA5Kjny2rBYY",
       "name": "REVENUE — Chapter 1 Lean (Unapproved Author Review)",
       "url": "https://docs.google.com/document/d/1ZkHWLM1DvA0BMy_R9tFN5UxdxYCGFlkYA5Kjny2rBYY/edit",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     },
     "docs/revision-drafts/README.md": {
       "id": "1bvfWR1JvlmYhhv4C-hQ_ORqfsVDKq-0G5ECteH87qr4",
@@ -375,7 +396,8 @@
       "url": "https://docs.google.com/document/d/1eZrxXsd2BP4OJUdMQy_BKxWZT8p6TLuHStYmPCnTt1o/edit",
       "status": "reviewed_and_primarily_approved_research_open",
       "verification": "post_status_export_matches_prior_body_paragraphs_and_italics",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     },
     "manuscript/14-the-burning.md": {
       "id": "1iQW3VOAsqVtA_1Fy8_hGWxRBwJsITgYwRTtWkd0NVuY",
@@ -383,7 +405,8 @@
       "url": "https://docs.google.com/document/d/1iQW3VOAsqVtA_1Fy8_hGWxRBwJsITgYwRTtWkd0NVuY/edit",
       "status": "draft_awaiting_author_review_research_open",
       "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     },
     "manuscript/15-the-missing-page.md": {
       "id": "1v3Er-P4lSisiMG06R5LrhZGap8Pm0HfTLtjRjSFleOc",
@@ -391,7 +414,8 @@
       "url": "https://docs.google.com/document/d/1v3Er-P4lSisiMG06R5LrhZGap8Pm0HfTLtjRjSFleOc/edit",
       "status": "draft_awaiting_author_review_research_open",
       "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     },
     "manuscript/16-first-blood.md": {
       "id": "1sWt-lnf9-kAtivf9qaWs1Irsd7NTYjXlmIYphdyKCFQ",
@@ -399,7 +423,8 @@
       "url": "https://docs.google.com/document/d/1sWt-lnf9-kAtivf9qaWs1Irsd7NTYjXlmIYphdyKCFQ/edit",
       "status": "draft_awaiting_author_review_research_open",
       "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     },
     "manuscript/17-the-letters.md": {
       "id": "1a-q3peMO6RU5LTswONw4yUsQGRge8udNfMTfUHsGgfQ",
@@ -407,7 +432,8 @@
       "url": "https://docs.google.com/document/d/1a-q3peMO6RU5LTswONw4yUsQGRge8udNfMTfUHsGgfQ/edit",
       "status": "draft_awaiting_author_review_research_open",
       "verification": "post_upload_docx_paragraph_text_and_italics_whitespace_normalized_georgia_fonts",
-      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6"
+      "parent_id": "141SzXKjqGqBC2rz4sb2Aqc2C-pOfgBt6",
+      "drive_cleanup_status": "trashed"
     }
   },
   "historical_chapters_01_12_tts": {
@@ -415,7 +441,8 @@
     "name": "REVENUE — Chapters 1–12 Review TTS Script (Historical Pre-Approval).txt",
     "url": "https://drive.google.com/file/d/1RltXlMaNqvLFDdCwFBeRjnBDJP58Yo8O/view",
     "status": "historical_pre_approval_stale_spoken_status",
-    "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v"
+    "parent_id": "1XxNzAdYjvn16RYtddRHngtcv6hBXw61v",
+    "drive_cleanup_status": "inside_trashed_folder"
   },
   "landing_guide": {
     "id": "1hJipzxkbnWDz7w9uF1cNUiF16FrHRm8U43eGgrZk-KY",
@@ -434,17 +461,20 @@
       "source": "snapshots/pre-editorial-revisions/reading-copies/REVENUE-full-manuscript.html",
       "verification": "DOCX_export_exact_3918_body_and_heading_paragraphs_96_scene_breaks_61_italic_spans_and_Georgia_font_declarations; plain_text_export_exact; cover_contents_visual_pagination_comments_suggestions_and_later_edits_not_verified",
       "status": "pre_revision_working_snapshot_not_updated_in_later_local_pass_does_not_merge_drive_edits_or_comments",
-      "verification_tool": "tools/verify_google_doc_export.py"
+      "verification_tool": "tools/verify_google_doc_export.py",
+      "drive_cleanup_status": "trashed"
     },
     "complete_manuscript_html": {
       "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
       "name": "REVENUE — Complete Manuscript 1–28 (Downloadable Reading Copy).html",
       "url": "https://drive.google.com/file/d/1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS/view",
       "parent_id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
-      "source": "snapshots/pre-editorial-revisions/reading-copies/REVENUE-full-manuscript.html",
-      "md5_at_upload": "f9589b5085fd1f95e3c093d120387738",
-      "verification": "drive_md5_matched_local_source_verified_html_at_upload",
-      "status": "pre_revision_html_upload_not_updated_in_later_local_pass"
+      "source": "deliverables/REVENUE-full-manuscript.html",
+      "md5_at_upload": "4e1e96d16f9c1c0841b34d05300348bf",
+      "verification": "drive_md5_matched_local_source_after_2026_12_17_update",
+      "status": "updated_working_snapshot_not_automatic_sync",
+      "prior_snapshot_source": "snapshots/pre-editorial-revisions/reading-copies/REVENUE-full-manuscript.html",
+      "prior_md5": "f9589b5085fd1f95e3c093d120387738"
     },
     "act_three_checks_markdown": {
       "id": "1WAraQdPefDBE_n6RBRFEmpKWnL6yrEOT",
@@ -473,7 +503,8 @@
       "source": "deliverables/REVENUE-editorial-proposal-1-17.zip",
       "md5_at_upload": "24de0ea7992d1c4a0e9317038e1fe50c",
       "verification": "drive_md5_matched_local_at_upload",
-      "status": "frozen_proposal_not_approved_wholesale_44_selected_overlaps_in_later_local_revision"
+      "status": "frozen_proposal_not_approved_wholesale_44_selected_overlaps_in_later_local_revision",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "editorial_report_markdown": {
       "id": "1O1dwdKHVrdnadlSQfHV7weLjTbu_rOr5",
@@ -483,7 +514,8 @@
       "source": "editorial-review/SIX-PHASE-REPORT.md",
       "md5_at_upload": "78e4d1d9ad00096261a66205c347a88b",
       "verification": "drive_md5_matched_local_at_upload",
-      "status": "frozen_1_17_evaluation_precedes_act_three_draft"
+      "status": "frozen_1_17_evaluation_precedes_act_three_draft",
+      "drive_cleanup_status": "inside_trashed_folder"
     },
     "editorial_report_readable": {
       "id": "1yCYi4BYYUpCtTsUIEiuW8qgwOGwTPhCmksqzxH96KhA",
@@ -492,7 +524,8 @@
       "parent_id": "11riOP7VUs7knUb6xi3Rml9JVgK8aMzVY",
       "source": "editorial-review/SIX-PHASE-REPORT.md",
       "verification": "plain_text_export_all_262_nonblank_lines_match_staged_adaptation; extra_blank_paragraphs; markdown_formatting_simplified",
-      "status": "readable_adaptation_frozen_1_17_evaluation_precedes_act_three_draft"
+      "status": "readable_adaptation_frozen_1_17_evaluation_precedes_act_three_draft",
+      "drive_cleanup_status": "inside_trashed_folder"
     }
   },
   "original_source_material": {
@@ -532,5 +565,61 @@
     "drive_snapshots": "created_before_local_revision_not_updated_in_this_pass",
     "prior_1_17_proposal": "not_approved_wholesale_44_initial_overlaps_38_exact_five_adapted_E42_reversed_plus_independent_E01_related_toll_revision",
     "previous_approval": "prior_versions_of_9_13_qualified_primary_approval_revisions_under_review_except_individual_author_decisions"
-  }
+  },
+  "drive_update_2026_12_17": {
+    "folder_id": "1eALVTsC6qmkX4eo1O_fdHOlgtbEz4cKC",
+    "kind": "new_google_docs_from_local_snapshots_not_merges",
+    "files": {
+      "manuscript": "14XCySGItCRBm4OmcwNaKFmm16jkd8ZGei8qglbxQ0tk",
+      "copyedit_continuity_review": "1i9CB7y_aeCIw4KebbAPAPe8n5v82U_xkqu8vXyC4VYo",
+      "historical_authenticity_audit": "1TBl09V5zloEJnCSgzk-NJYZbD0rVE9kBtnn_47IcaL8",
+      "line_style_audit": "1w0uvJyyXmIYh9KMgu-IegFTsmLELhFn23wzPf0NmOe4",
+      "canon": "1ZbOiRLI84p3lJiP8j4Xo6DijlkEY4yrAoMoTzE3jEN4"
+    },
+    "verification": "Upload metadata returned for new Docs; manuscript title and revision retrieved. Docs content and formatting not export-verified. HTML Drive MD5 matched local file.",
+    "preserved_prior_manuscript": "1137eja4V9hT0xZzPArpA74Buexx8amAp8nlW3zke548",
+    "outstanding": "Individual chapter Docs and prior combined Doc are not merged; compare later Drive edits/suggestions before replacing.",
+    "downloadable_html": {
+      "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
+      "version": "4",
+      "md5": "7702e56a9b7c984f62cc7c57a45462a6",
+      "verified": "Drive MD5 matched local upload"
+    },
+    "guide": "Prepended current links and historical status correction to existing START HERE guide",
+    "later_local_change": "Act One beta, Act Two interiority and Act Two beta revisions postdate these uploads; Drive Docs and HTML do not include them. See docs/act-one-beta-revision-2026-12-17.md, docs/act-two-interiority-revision-2026-12-17.md, docs/act-two-beta-revision-2026-12-17.md. The Act Three interiority pass also postdates these uploads; see docs/act-three-interiority-revision-2026-12-17.md."
+  },
+  "latest_beta_revision_upload": {
+    "full_manuscript_google_doc": {
+      "id": "1osCWW2i31GMrxzwiejUCRL0P8ZuZ4DppX6AxuocPbD0",
+      "url": "https://docs.google.com/document/d/1osCWW2i31GMrxzwiejUCRL0P8ZuZ4DppX6AxuocPbD0/edit",
+      "drive_cleanup_status": "trashed"
+    },
+    "act_three_google_doc": {
+      "id": "1s_jXC_pYxImhrhY5hzEpxfdSeB_6KN_yZ2ZOXiI1jw8",
+      "url": "https://docs.google.com/document/d/1s_jXC_pYxImhrhY5hzEpxfdSeB_6KN_yZ2ZOXiI1jw8/edit"
+    },
+    "downloadable_html": {
+      "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
+      "version": "7",
+      "md5": "11e7e2fcf70ff224f8390d0628cf48dd"
+    },
+    "verification": "HTML checksum matches local. Both Docs contain the Chapter 24 confrontation by search; full export and formatting not verified. Other Docs remain unmerged. These uploads predate the separately drafted epilogue."
+  },
+  "epilogue_upload": {
+    "full_manuscript_google_doc": {
+      "id": "1W6Q8Q33JmtxCKBIr7y9yTB_Y5IQbpXmTHMzAdadlhn0",
+      "url": "https://docs.google.com/document/d/1W6Q8Q33JmtxCKBIr7y9yTB_Y5IQbpXmTHMzAdadlhn0/edit"
+    },
+    "standalone_epilogue_google_doc": {
+      "id": "1fYdmu-YsP7s9tXX8aJKu2j5git-7azkaPgkcbuO922k",
+      "url": "https://docs.google.com/document/d/1fYdmu-YsP7s9tXX8aJKu2j5git-7azkaPgkcbuO922k/edit"
+    },
+    "downloadable_html": {
+      "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
+      "version": "10",
+      "md5": "4e1e96d16f9c1c0841b34d05300348bf"
+    },
+    "verification": "HTML MD5 matches local. Final title found in full Google Doc; standalone epilogue text read back. Full-book export and visual formatting not checked; prior Docs not merged."
+  },
+  "cleanup_note": "Superseded drafts moved to Trash; independently edited old combined Doc was not merged. Historical entries are not current links. Drive is not automatically synced; canon and reference snapshots may be stale."
 }

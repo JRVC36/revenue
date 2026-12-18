@@ -70,7 +70,7 @@ Webb poured for him. Parrish took the cup in his left hand, drank, and set it ne
 
 “The Commissioner’s office. A letter came after I was hurt.” He took a folded sheet from Webb and laid it on the table. “They have questions about the work here, including that day.”
 
-Margaret leaned forward. The paper rested less than two feet away. At its head were the words *Treasury Department* and a date in July; below them a short paragraph asked for an explanation of the destruction at Harper’s barn and the seizure that preceded it. She did not move the sheet or try to read the smaller lines at the bottom.
+Margaret leaned forward. At the head of the paper were the words *Treasury Department* and a date in July; below them a short paragraph asked for an explanation of the destruction at Harper’s barn and the seizure that preceded it. She did not move the sheet or try to read the smaller lines at the bottom.
 
 “Are they asking you who set it?”
 
@@ -158,13 +158,17 @@ Webb picked up the pen. Margaret kept her finger on the paper.
 
 “I want Mr. Parrish to write it.”
 
-Parrish looked at the pen in Webb’s hand. “It is difficult for me to write for long at present.”
+Parrish looked at the pen in Webb’s hand. “I wrote what I knew that day. I did not have his name.”
+
+“You have it now.”
+
+“It is difficult for me to write for long at present.”
 
 “It won’t take long.”
 
 He shifted the pages nearer his chair. Webb found a folded cloth in the case and put it beneath Parrish’s right elbow. Parrish took the pen in his right hand and held it above the ink while he settled his arm. Margaret moved the inkwell within reach. He struck one line through *a boy*, leaving the words legible beneath it, and wrote Elisha Councill above them.
 
-He stopped at the last letter, leaving a small pool where the point of the pen had rested. Webb offered blotting paper, but Parrish shook his head and held the page by its dry edge until the ink had lost its shine.
+He stopped at the last letter, leaving a small pool where the point of the pen had rested. His hand shook when he lifted it; a drop of ink fell beside the boy’s name, and he stared at it before setting the pen down. Webb offered blotting paper, but Parrish shook his head and held the page by its dry edge until the ink had lost its shine.
 
 “Will that be in the answer you send?” Margaret asked.
 
@@ -242,7 +246,7 @@ He turned the page toward her. Margaret read it from beginning to end, keeping o
 
 “I’ll make it.”
 
-She opened her book to a blank page and copied the sentence in her own hand while Webb waited. At the name *Harper* her pen caught on the paper, and she lifted it before the point could tear the page. When she had finished, she read her copy against the signed sheet and closed the book.
+She opened her book to a blank page and copied the sentence in her own hand while Webb waited. At the name *Harper* her pen caught on the paper, and she lifted it before the point could tear the page. She had wanted Lish’s name on Parrish’s paper; now William’s name was on hers, beside the whiskey. She would have to tell him what she had given. When she had finished, she read her copy against the signed sheet and closed the book.
 
 Parrish drew his report together and fastened the sheets with the clip, and Webb put Margaret’s sworn page behind them, without folding it, before he laid both in the case.
 
@@ -346,6 +350,8 @@ Sarah took the towel and wiped the loose flour from the edge of the board. “He
 
 “I want them to write where he was going, too,” Sarah said. “He was on his way to the store.”
 
+Margaret had made Parrish write the name, but she had not asked him to put down where the boy was going. She could not take the page back from him now and make it hold what Sarah wanted.
+
 The girl stopped kneading. Sarah put her hand over the child’s for a moment, then turned the dough and showed her where to press. The kettle began to make a low sound over the coals.
 
 “I don’t know what they’ll do with what I said,” Margaret told her.
@@ -354,4 +360,4 @@ Sarah lifted the lid. A line of bubbles had gathered around the edge. She looked
 
 “You told me,” she said.
 
-Margaret took her empty pan from the shelf. At the door she waited while Sarah’s daughter carried the bread board to the table. Sarah held the door open, and Margaret went down the path with the pan against her side.
+At the door Margaret waited while Sarah’s daughter carried the bread board to the table. Sarah held the door open, and Margaret went down the path.

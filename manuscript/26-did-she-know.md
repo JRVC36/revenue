@@ -52,7 +52,7 @@ Bell kept his hands clear while Margaret unfolded the older sheet, pressing besi
 
 “The government says the still was on this ground,” he said. “They say the use of the barn makes the ground subject to forfeiture.”
 
-“They found the still there.”
+“They found the still there.” She drew the deed toward her. “I want the court to see whose ground it was before they ask me about the barn.”
 
 “Tomorrow they may ask what you knew about it.”
 
@@ -68,7 +68,7 @@ Joshua released the corner of the deed. Margaret held it down before it could fo
 
 He drew a folded letter from his coat and showed her the upper line. In his correspondent’s hand were the names *Scott and Battle*.
 
-“It concerns a woman in Nash County who signed a deed without her husband and without an examination. The court there said the deed had not conveyed her interest, but it required her to repay the buyer before she could recover the land. Both sides appealed. I’ve asked for word of the appeal, but I don’t have the answer.”
+“A woman in Nash County signed away her land without her husband and without an examination. The Supreme Court has said that deed was void. The buyer had no lien for his money or improvements.”
 
 “Is it like mine?”
 
@@ -190,7 +190,7 @@ Bell looked toward Margaret. He had put his pencil across the newer deed, and sh
 
 “My husband owned no part of my father’s ground, and I never went before a clerk to give any man leave upon it.”
 
-The lawyer waited. Margaret kept both hands on the table. Behind her a chair scraped against the floorboards.
+The lawyer waited. Margaret pressed her palms against the table. She had never gone before a clerk; that was true. So was the smell of the run on Jacob’s clothes when she took them to wash. The deed could not put the barn farther from her kitchen. Nor would she name the men to fill the silence for the lawyer. Behind her a chair scraped against the floorboards. She did not turn to see whether it was Joshua’s.
 
 “Were you aware—” he began.
 
@@ -200,7 +200,7 @@ Bell rose. “The United States has offered no instrument from Mrs. Brennan conv
 
 “I understand the distinction. I ask the court to consider the title she has shown and what use of it the law permits to be charged against her.”
 
-He took the folded letter from his notes. “The state decision in *Towles against Fisher* concerns a married woman’s claim to land. I ask the court to consider it, the provision for separate estates in article ten, section six, and the state law on leases by a husband. There is also a case called *Scott against Battle* from Nash County. I’ve asked for word of its appeal and would like to supply it when I can.”
+He took the folded letter from his notes. “I ask the court to consider her title under article ten, section six, and the state law, including *Towles against Fisher* and *Scott against Battle*. In *Scott*, a deed without the husband’s joinder and her examination conveyed nothing. I offer it on her title, not as a decision on the government’s claim.”
 
 The government lawyer asked to see the letter. Bell handed it across. The lawyer read it, returned it, and laid Margaret’s statement about Harper beside the map.
 
@@ -236,7 +236,7 @@ Margaret waited until the clerk had finished with her deeds, then folded each on
 
 “He asked me about more than the water.”
 
-Joshua reached for the parcel. She tied the tape and put it into her bag before he touched it.
+Joshua reached for the parcel. She put it into her bag before he touched it. He had spoken of what he had told Parrish, not of what she had been asked to risk. For a moment she waited for him to answer her. When he did not, she took up the bag and left him at the table.
 
 ---
 

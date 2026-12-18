@@ -54,7 +54,7 @@ Hoss looked at him over his spectacles. “For Statesville?”
 
 “Sloan wants more for Caleb. Margaret’s taking her papers too.”
 
-Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light, a little more than a foot from Joshua’s hand. The old interest balance and the four-hundred-dollar principal stood on separate lines.
+Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light. The old interest balance and the four-hundred-dollar principal stood on separate lines.
 
 “The November interest is coming due,” Hoss said. “There’s still twenty from last year.”
 
@@ -108,7 +108,7 @@ When the woman had gone, Joshua returned the money to the drawer. Margaret opene
 
 “I’ll take it.”
 
-She buckled the bag. The strap had begun to part near one hole, and Joshua drew a length of cord from his pocket and wound it above the split. Margaret held the buckle steady while he knotted the ends.
+She closed the bag. Joshua saw the worn strap but did not ask again to carry it.
 
 ---
 
@@ -260,6 +260,8 @@ Sloan brought them a folded sheet while they waited. “Bell will need to speak 
 
 The jurors returned before he could cross the room. Everyone stood. The verdict was guilty. The court imposed two years and a fine.
 
+Two years. Joshua had brought Jacob home in April, and there were still things at the house Jacob had to ask Margaret to find. Now Caleb would be gone that long. Joshua looked at Margaret, but she was watching her son.
+
 Caleb put on his hat and took it off again when the deputy reached his chair. Margaret stepped into the passage between the benches, but another man was coming through with a stack of papers. Joshua held the end of the bench so she could pass. By the time she reached the door, Caleb had gone through it with the deputy.
 
 Sloan caught up with them in the passage. He had the receipts in one hand and his notes in the other.
@@ -270,7 +272,7 @@ Sloan caught up with them in the passage. He had the receipts in one hand and hi
 
 “And the questions about Mr. Parrish?”
 
-“Today’s verdict was on the distilling and spirits counts. I haven’t heard what they mean to do about the road.”
+“They convicted him for Gouge’s whiskey, not for the shooting. That doesn’t settle the questions about the road. I haven’t heard what they mean to do with those.”
 
 Bell came down the stairs carrying his notes. Margaret checked that the oilskin parcel was still in her saddlebag, and he told her he would need to speak with her that evening.
 

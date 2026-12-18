@@ -54,7 +54,7 @@ Chapters 19–28 continue through the November 1881 ending. **Prior versions of 
 qualified primary approval.** Other local revisions remain under review except for specific author
 decisions in the revision log. Chapters 14–28 await broader author review; see `docs/editorial-revisions.md`, `docs/act-2-draft-review.md`
 and `docs/act-3-draft-review.md`.
-The three documentary epilogue pieces are separate and not yet drafted. Historical and legal checks
+The three documentary epilogue pieces are drafted in [epilogue.md](epilogue.md) and included in the full reading copy. They await author review; historical and legal checks
 remain open. The shared compiler includes every numbered chapter, currently 1–28; its TTS output has
 known conversion defects and is not production-ready.
 

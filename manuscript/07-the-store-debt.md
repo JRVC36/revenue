@@ -22,7 +22,7 @@ Matthew pulled an oiled wool rag from his coat pocket and rubbed both boot toes 
 
 “Seven weeks till April court,” Joshua said. He banked his small hearth coal under wood ash. “Your father and Caleb splitting rails up Beech Creek tomorrow?”
 
-Matthew stood up off the sill and brushed his trouser knees. Out at the hitch post stood his young bay mule under its worn leather saddle, mud dried red to the fetlocks.
+Matthew rose from the sill and brushed his trouser knees. Out at the hitch post stood his young bay mule under its worn leather saddle, mud dried red to the fetlocks.
 
 “Caleb’s riding up Beech Creek an hour before light,” Matthew said. He kept his eyes on the girth strap while drawing the buckle one hole tighter. “Two of Father’s yearling heifers broke fence above Dugger’s gap during the rain. Father’s staying round the house till noon to wedge axe helves.”
 
@@ -86,7 +86,7 @@ Tied short on a double hitch to a low cedar post behind Tyler’s corncrib, squa
 
 Cold night fog stood thick as tallow beads across the empty leather saddle seat. Both iron stirrups hung crossed over the wooden horn. When the claybank mare blew softly through her nostrils, the bay mule turned its ears once and shivered under frost-damped hair.
 
-Joshua let go his mare’s strap. He stepped through the wet burdock and ran one bare thumb down the bay mule’s off forehoof. Every iron nail clinch sat tight and cold. That mule had stood tied behind Tyler’s crib long before midnight.
+Joshua let go his mare’s strap. He stepped through the wet burdock and ran one bare thumb down the bay mule’s off forehoof. Every iron nail clinch sat tight and cold. Joshua guessed the mule had stood tied behind Tyler’s crib long before midnight.
 
 Joshua led his mare to the wide rear plank door of the scale room. Twice he rapped with his knuckles.
 
@@ -94,7 +94,7 @@ Heavy iron bolts slid back inside. Hoss Tyler pulled the rear door half open, ho
 
 “Early on the mud, Joshua,” Tyler said in his ordinary flat voice. He stepped back to clear the hanging iron scale beam. “Set them on the low skid. Forge team’s running late in this fog.”
 
-Joshua untied the rawhide pack rope. He eased the first bag of bolted flour off onto his shoulder and set it upright on the pine scale board. Bringing in the second bag, he pulled the rear crib door nearly shut against the wet draft. No lamp burned in the windowless scale room. Only one thin bar of yellow light fell across the bins through the narrow countinghouse doorway and the two-foot tally hatch behind Tyler’s walnut desk.
+Joshua untied the rawhide pack rope. He eased the first bag of bolted flour off onto his shoulder and set it upright on the pine scale board. Bringing in the second bag, he pulled the rear crib door nearly shut against the wet draft. No lamp burned in the windowless scale room. A partition separated it from the store; a narrow doorway and a two-foot tally hatch opened through the wall behind Tyler’s desk. Light from the countinghouse fell across the bins.
 
 “Matthew inside, Hoss?” Joshua asked, brushing white flour off his sleeve. “His bay mule’s tied cold behind your corncrib.”
 
@@ -106,7 +106,7 @@ Out on the front turnpike gravel, shod horses crunched muffled out of the fog an
 
 Hoss Tyler unhooked his tin lantern, stepped through the narrow partition doorway behind his slant-top walnut desk, and turned up his brass counter lamp. Behind his broad wool back the plank partition door stood six inches ajar beside the open tally hatch.
 
-Joshua halted dead in the unlit scale room, his palm on the cold pine rim of the flour chest six feet behind Tyler’s elbow. Through the shadowed tally hatch he had a narrow slant across the counter lamp toward both doors, while the unlit bins behind the desk hid him in black shadow.
+Joshua halted dead in the unlit scale room, his palm on the cold pine rim of the flour chest six feet behind Tyler’s elbow. Through the tally hatch he could see across the counter to the store’s front and side doors. The unlit scale room behind the desk hid him from them.
 
 ---
 
@@ -182,11 +182,11 @@ Matthew’s thumbs stopped dead on his cap brim. All color drained out of his yo
 
 “I heard what you asked, and two parts of it stand kept to the letter,” Parrish answered in that same unhurried, courteous tone. “After the Statesville sitting closes in April, I shall forward a voucher to Washington recommending such discretionary allowance as the commissioner and the secretary approve. Leave a post-office direction with the postmaster at Johnson City when you cross the state line, so the Treasury order reaches you.”
 
-Matthew stood rigid beside the salt barrels. The silver lay in Tyler’s till; Parrish had given him no paper.
+Matthew stood rigid beside the salt barrels. His debt was cleared, and Parrish had said he would forward a voucher recommending an allowance after court. But Matthew had asked for a place to show when he reached Johnson City, and Parrish had given him no paper.
 
 ---
 
-Parrish touched two gloved fingers to his hat brim toward the walnut desk. “Good day, Mister Tyler.”
+Parrish put on his hat. “Good day, Mister Tyler.”
 
 Pulling the front door wide into the rolling white fog, Parrish stepped out onto the top porch plank. Through the open doorway his clear voice carried once into the mist.
 
@@ -194,7 +194,7 @@ Pulling the front door wide into the rolling white fog, Parrish stepped out onto
 
 Saddle leather creaked at the rail. Iron shoes wheeled north off the store gravel toward the unseen horsemen already waiting up the road by Harper’s meadow.
 
-Inside the front storehouse Matthew had not stirred one inch from the salt barrels. Head bent low over his crushed wool cap, the boy stared straight down at the bare oak spot beside the inkwell where nineteen dollars and forty cents had lain three minutes ago.
+Inside the front storehouse Matthew had not stirred from the salt barrels. Head bent low over his crushed wool cap, the boy stared straight down at the bare oak spot beside the inkwell where nineteen dollars and forty cents had lain three minutes ago.
 
 Behind the walnut desk Hoss Tyler turned slowly toward the dim countinghouse doorway. Across six feet of shadow the old storekeeper’s steady eyes met Joshua’s.
 

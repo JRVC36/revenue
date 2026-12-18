@@ -78,9 +78,9 @@ Tom lowered the roll onto a stump. Joshua drew the coil from beneath the rope on
 
 “It’s mine. Pa gave it to me.” Tom worked the knot against the handle. “I had it with me when I went up to the men cutting.”
 
-“Are they still at work?”
+“Are Hendrick’s men still at work?”
 
-“Some of them. The ground froze on the shaded side, and two went down the mountain with the supply wagon. I said I’d go home till they needed me.” He lifted the roll to test it. “They say the grade will be at Elk Park come spring.”
+“Some of them. The ground froze on the shaded side, and two went down the mountain with the supply wagon. I said I’d go home till they needed me.” He lifted the roll to test it. “They say the grade will be at Elk Park come spring. It’s past the place where he had me hold the chain, anyhow.”
 
 “Who said?”
 
@@ -114,6 +114,8 @@ Tom rubbed his thumb along the seam of his pocket. “They asked me what I’d s
 
 “You told him that.”
 
+Joshua had once let Tom stand under another man’s suspicion when he knew whose name belonged there. Tom had told the court what he knew, no more. Joshua could not ask less of him because the name this time was Caleb’s.
+
 Tom lifted the roll again. The new knot held, and he settled the shovel handle along the top instead of letting it drag against his leg.
 
 “Will your father be in?” Joshua asked.
@@ -134,45 +136,19 @@ Tom’s hand came out of his pocket. He touched his hat brim, then went down the
 
 ---
 
-A wagon stood across the road at a low place where water had cut through the bank, one wheel sunk in the rut and the other resting against a flat stone. The bed had tipped, and two sacks had slid together. A man was digging in front of the buried wheel with a short spade. A girl held the mule at its head, keeping the reins clear of its feet.
+A wagon stood at a wash in the road, one wheel sunk in the rut. A man was digging beside it while a girl held the mule. Joshua helped them unload two sacks onto dry sacking, then set a split rail before the wheel. The first pull failed; with a stone bracing the rail, the wagon came free.
 
-Joshua tied his mare to a sapling above the ditch and went down to the wagon. The man put the spade aside and wiped a hand on his trousers.
+They carried the sacks to a house just above the wash. There Joshua watered the mare and ate a piece of Margaret’s bread with the coffee the woman of the house offered him.
 
-“I can get the wheel out if I can get the load off,” he said. “I don’t want it on the wet ground.”
+“There’s stone washed into the road farther up,” the man told him. “Stay to the uphill side.”
 
-The girl fetched a length of sacking from the wagon bed and spread it on the bank while Joshua climbed onto the lower side and worked one sack toward the end. The man took its weight from below and carried it to the cloth while Joshua brought the second sack within reach. Grain shifted inside as the man set it beside the first.
-
-The man put the spade under the wheel again, clearing the soft earth ahead of it until he reached firmer clay. Joshua brought a board from the bank, but it was too short to reach from the bottom of the rut to the road. They searched the ditch and found a longer split rail with one end rotted away.
-
-Joshua took his hatchet from behind the mare’s saddle and cut the bad end off against a stump. The man laid the sound part before the wheel and packed the loose clay beneath it with the spade. Joshua stood clear of the wagon while the girl led the mule forward. The wheel climbed onto the rail, slipped sideways, and stopped.
-
-“Hold him,” the man said.
-
-The girl steadied the mule. Joshua brought another stone and set it against the rail. The man drove it in with the back of the spade, then crossed to the mule’s shoulder. This time the wheel rolled along the wood and came up onto the road.
-
-They loaded the sacks again. The man climbed into the wagon bed and pulled while Joshua lifted each sack by its corners; the girl drew the sacking up after them and shook the dirt from it. The man tied a rope across the load.
-
-“Where are you bound?” he asked.
-
-“Up toward the gap.”
-
-“We’re going as far as the next house. You can water there.”
-
-Joshua fetched the mare. Her rein had drawn tight around the sapling, and he loosened the loop before leading her back to the road. The man took the mule’s reins and went ahead at a walk, the girl riding on the rear board with her feet above the mud. At the log house she jumped down and opened the gate.
-
-A woman came from the kitchen and showed Joshua the trough. He held the reins while the mare drank. The woman asked whether he wanted a cup of coffee, and he looped the reins over a post and followed her to the step while the man and the girl carried the sacks to the shed.
-
-He ate a piece of Margaret’s bread with the coffee. The woman set the pot down and cut another slice for the girl, who came back with dust on her skirt. The girl brushed at it with both hands, then took the bread out to the wagon.
-
-“The road’s clear above here,” the man said when he returned. “There’s one place where the branch has washed stone into it. Stay to the uphill side.”
-
-Joshua thanked him and gave the cup back. He put the hatchet under the rope behind the saddle, checked the knots, and took the reins from the post before he mounted. The man held the gate until the mare was through, and Joshua rode on.
+Joshua thanked them and rode on.
 
 ---
 
 The sun had left the road by the time he reached the place the man had described. Stones lay across the lower wheel rut, some no larger than a fist and others too broad for the mare to step over. Joshua dismounted and led her along the bank, where the ground held under his boots. Beyond the wash he let her drink from the branch.
 
-He untied the feed bag from the saddle, opened it, and hung it over her nose, settling its strap behind her ears. While she ate, he sat on a rock beside her. There was enough light to see the knots, and he checked the oilcloth parcel where it had rubbed against the saddle. The outer fold had come loose, though the book beneath was dry. He drew the coil of cord and his hatchet from under the rope and set them beside him, then untied the rope and opened the cloth across his knees.
+He hung the feed bag over her nose and sat beside her. The oilcloth parcel had rubbed loose against the saddle, though the book beneath was dry. He opened it across his knees.
 
 The spare shirt lay on top. He folded it away and opened the book. His thumb stopped at an August page, with Jacob’s name beside the amount of corn and the toll. Parrish had asked to see that entry, and a clerk in Bakersville had copied the figures. Parrish had turned to another page and asked who carried that sack; the clerk had lifted his pen and waited.
 
@@ -180,10 +156,10 @@ Joshua turned to the back. A scrap of paper remained between the last page and t
 
 *I got away Friday. The mare is well. I will write when I know where I am to work.*
 
-He signed his name below the lines, folded the paper, and slipped it back into the book. He closed the cover and wrapped the shirt and oilcloth around it again, tucking in the corners. He set the parcel behind the saddle and tied it down, slipping the hatchet and coil of cord beneath the rope before he drew the knot tight.
+He signed his name below the lines. Margaret would be expecting the promised letter, but he had no place yet to send it from and no answer to give her about work. He slipped the paper back into the book and wrapped it with the shirt.
 
-The mare had finished her corn. Joshua slipped the bag off her nose and shook the chaff from it. He rinsed his hands in the branch, then fastened the bag behind the saddle beside the book.
+The mare finished her corn. Joshua fastened the bag and the book behind the saddle.
 
-He walked the mare up the last stretch. The trees on either side of the road had lost their leaves, and the first stars showed through the branches above the dark line of the ridge. The road rose between the banks, but the stones underfoot had lost their color.
+He walked the mare up the last stretch. Behind him the road went back to Margaret’s gate and on to the mill; he had kept a way for Caleb along that last part, though he would not be there to meet him. Joshua had meant to leave before he saw Morrow’s boy set the stones turning. He wondered now whether the woman had brought her grain. The trees on either side of the road had lost their leaves, and the first stars showed through the branches above the dark line of the ridge. The road rose between the banks, but the stones underfoot had lost their color.
 
 From the far side of the ridge a blast sounded, low and short. The mare lifted her head. Joshua shortened the rein and led her on.

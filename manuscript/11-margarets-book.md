@@ -110,6 +110,8 @@ Gray had filled half a page. He set his pencil across it. “Would you sign that
 
 “I won’t sign it.”
 
+She had watched him copy, and she had made him change the word. Even so, once her name was on his page, she could not call it back.
+
 “I can read it to you.”
 
 “You can. I won’t sign it.”
@@ -134,7 +136,7 @@ Buchanan glanced through the window toward the barn. “Was that where your husb
 
 He looked down at Gray’s page, then handed him the drawing paper and put on his hat. “We’ll measure what we can see, then.”
 
-Outside, the chain had caught around a loose nail on the fence. Gray worked the link free. Buchanan led them back to the oak and stood with one boot beside the stake.
+Outside, Buchanan led them back to the oak and stood with one boot beside the stake.
 
 Margaret showed them the gap in the lower fence where the old path ran; the fence had been moved in her father’s time, after the creek took a piece of the bank. The stump was above the spring, where the ground lifted under a stand of small hickories. She walked there ahead of them, parting the dry stems with her skirt.
 
@@ -146,15 +148,13 @@ Gray knelt beside him and laid his hand across the shelf. “That’s a good whi
 
 “It was before the fence went up where it is now.”
 
-Buchanan set a second stake near the stump and sent Gray down to the oak with one end of the chain. He carried the other toward the stump until the links ran out, then sighted along them toward the stake. A twist of dead grass caught between two rings; Gray came forward to free it, then returned to the oak and pulled the chain taut again.
-
-Buchanan put a thin iron pin in the earth at his end. Gray walked up to it with the chain behind him and held his end ring against the pin. Buchanan carried the links toward the stump, laying down only as much chain as reached it, and counted the links while the rest lay coiled at his feet. Gray wrote the number in his book.
+Buchanan set a second stake near the stump. He and Gray measured from the oak in lengths of chain, setting an iron pin where the first length ended. Gray wrote the number in his book.
 
 They measured back toward the creek and went on along the fence. At one post Buchanan stopped to look at his description. Margaret waited while he compared it with Gray’s notes. When he asked her about the bend in the water, she pointed to the bank where the old roots showed.
 
 “That’s as far as I can tell you,” she said. “The bank has changed.”
 
-Gray marked the bend on his drawing and left a space beside it. Buchanan took a length of cord from his pocket and tied it to the stake at the stone. He held it against the near fence post while Gray marked the position, then untied it and wound it up again.
+Gray marked the bend on his drawing and left a space beside it. Buchanan used a length of cord to mark the near fence post against the stake at the stone.
 
 By the time they reached the yard, Buchanan’s cuffs were dark with damp, and gray mud had worked into the knees of Gray’s trousers where he had knelt at the spring. Margaret brought a dipper of water from the pail and set it on the porch rail. Each man drank, and Gray thanked her.
 
@@ -164,7 +164,15 @@ At the gate Buchanan lifted his hat. “I’ll make the drawing from what we’v
 
 “I can’t say where it will go after I give it to Mr. Parrish.”
 
-“Then I’ll ask him.”
+“You’ve put down what I showed you. If something is wrong, I want to see it before it goes.”
+
+“I’ll need my notes to make it. I can’t leave those.” Gray had already gone through the gate with the chain. Buchanan shifted the paper under his arm. “I can ask whether Mr. Parrish will let you see the drawing.”
+
+“And if he won’t?”
+
+“I can’t speak for him.”
+
+“Then I’ll ask him myself.”
 
 He nodded. Gray carried the coiled chain out to the road. Margaret watched them take the turn past the mill, the chain striking softly against Gray’s leg as he walked. Then she emptied the water remaining in the dipper under the porch steps and carried it back to the pail.
 
@@ -174,13 +182,13 @@ Three sacks of ears stood in the bin, and a smaller sack of shelled corn was alr
 
 The meal chest held enough for a few days. A cloth bag of beans hung from a peg, and two crocks of cabbage stood in the cool corner, their boards weighted with stones to keep the cabbage below the brine. She measured a little salt for dinner and shut the box again.
 
-Jacob’s tin cup stood bottom up on the shelf where she had set it on the day they took him. Dust showed along the rim. She wiped it with a dry cloth and set it beside the other cups.
+Jacob’s tin cup stood bottom up on the shelf where she had set it on the day they took him. Dust showed along the rim. She wiped it with a dry cloth and set it beside the other cups. She had left it apart without meaning to; there was room for it with the rest, though he was not there to use it.
 
 In the shed the mule nosed at her apron while she counted the hay, and she pushed his head aside. The two heifers had begun on the outer row. She drew the shed cloth over the loose end of the stack and weighted it with a piece of split oak.
 
 The seed ears hung by their husks from a pole above the shed door. She took down the lowest string and tested an ear with her thumbnail, turning it to look for dark or broken kernels. It was hard. She put it back and counted the others. The short, thin ears hung on a separate string for the mule.
 
-At the table she opened the stitched book and entered the corn, meal, beans, salt, hay, and seed in her own short marks. She left a space beside the sack she would take to Joshua and marked the toll that would come out of it.
+At the table she opened the stitched book and entered the corn, meal, beans, salt, hay, and seed in her own short marks. She left a space beside the sack she would take to Joshua and marked the toll that would come out of it. Farther back she wrote Buchanan’s name and the day he had come to measure. Beside it she put the oak, the stone, and the stump above the spring.
 
 On a page farther back she checked her account of the journey to Statesville. Of the two dollars she had set aside in April, she had left Caleb half a dollar, spent a dollar and fifteen cents, and brought home a quarter and a dime. She took the two coins from the tin and laid them beside the book. If word came from the land case, she would need them for another journey. She put both back.
 
@@ -226,7 +234,11 @@ Caleb ate another bite. He tipped the last of the molasses onto the bread and wi
 
 He looked through the window toward the road, then took his hat from the table. “I told him I’d be there.”
 
-“I can manage the cart.”
+“And I told you what I need here.”
+
+Caleb looked at the cart through the window. “He’s got men waiting for him.”
+
+“I haven’t.” She pushed the bowl toward him. “I can manage it. Go on.”
 
 He went out with the rest of the bread in his hand. Margaret washed the bowl and set it to drain. The cart stood under the shed with a wheel chocked on the slope. She led the mule between the shafts, fastened the traces, and took him up to the field.
 
@@ -274,7 +286,7 @@ The ink had spread into a rough place in the paper under the word *well*. Matthe
 
 She read it again, then turned the page over. The back was blank. She examined the cover for a return direction. There was none, only the town in the postal mark.
 
-For eight months she had asked at the store and sent Caleb to ask when he passed. She had kept Matthew’s spare shirt in the press and used his mule for the plowing. Now there were his words in her hand.
+For eight months she had asked at the store and sent Caleb to ask when he passed. She had kept Matthew’s spare shirt in the press and used his mule for the plowing. Now there were his words in her hand. He was alive and working. She read the first sentence once more before she let herself look at the empty space again.
 
 She drew a scrap from beneath her book and dipped her quill. *Your father was tried in April,* she wrote. She held the nib above the words, then set the quill down. She slid the scrap back beneath the book.
 

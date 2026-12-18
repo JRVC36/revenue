@@ -22,6 +22,8 @@ Margaret stood beside the mare. “Can he write?”
 
 Caleb undid the girth of the bay’s saddle and fastened it again, leaving the buckle one hole looser. “I broke his arm.”
 
+Joshua had seen the stick come down and had not stopped the first blow, or the next. He watched Margaret beside her son, waiting for her to ask what he had done.
+
 Margaret moved to the mule’s head and lifted the sacking from under the strap, folding it over so the worn part of the cloth lay inside. Caleb took it from her and held it while she drew the buckle tight enough to keep the saddle from turning.
 
 “Where is he staying?” she asked.
@@ -40,7 +42,11 @@ She touched the basket cover, then let her hand fall. “Will he come home?”
 
 “He can’t travel yet.” Joshua loosened his own rein from the saddle horn. “I’ll tell you the rest when we get clear of here.”
 
-Harper came out of the barn with Luke behind him. Nathan followed, carrying a bridle, and Thomas came around the corner with a wooden shovel. The two hired men stepped aside for them, but the man with the badge remained in the doorway.
+Margaret looked from him to Caleb. “You’ll tell me too.”
+
+Caleb kept his hand on the mule’s saddle. “I will.”
+
+“Both of you.” She drew the basket closer as Harper came out of the barn with Luke behind him. Nathan followed, carrying a bridle, and Thomas came around the corner with a wooden shovel. The two hired men stepped aside for them, but the man with the badge remained in the doorway.
 
 Parrish joined him. “Mister Harper has agreed to open the barn. I have word there are spirits stored here.”
 
@@ -66,7 +72,7 @@ Harper held out his hand for the other paper, and Parrish opened it and gave it 
 
 “We’ve come to the barn.”
 
-A calf bawled from the south crib, and Thomas shifted the wooden shovel to his other hand and watched Harper raise the latch the man with the badge had set down. The deputy let Harper pass, and he pushed both doors wide before stepping back into the yard.
+A calf bawled from the south crib, and Thomas shifted the wooden shovel to his other hand and watched Harper raise the latch the man with the badge had set down. The deputy let Harper pass, and Harper pushed both doors wide before stepping back into the yard.
 
 “My cattle are in the north crib,” he said. “Thomas, lead them out. Nathan, take the mare.”
 
@@ -118,7 +124,9 @@ The man straightened. Outside the fence the bay gelding had twisted its rein aro
 
 A second cow called from the crib. Thomas came back for her with the rope over his arm. The hired man nearest the keg turned it with his boot; liquid knocked against the staves. The other laid a hand on the bar.
 
-“Don’t break those,” Harper said.
+“Don’t break those,” Harper said. “He told you to take them out.”
+
+The man at the keg looked toward the road. Parrish was still working the rein loose. The other hired man put his foot against the second keg to stop it rolling toward the hole.
 
 The first man drove the point between the staves. The hoop jumped. Whiskey ran from the split and spread along a seam in the floorboards.
 
@@ -126,7 +134,7 @@ Parrish dropped the rein. “I told you to bring them out.”
 
 The second man took the bar. He struck the other keg twice, the iron ringing on the hoop before the wood gave. The deputy stepped toward him and caught his sleeve. The man pulled away, leaving the bar across the broken keg.
 
-The first hired man took a twist of dry straw from beside the crib. He struck a match against the sole of his boot, cupped it from the breeze, and held it to the straw. For a moment he stood with the burning bundle in his hand. Then he bent and thrust it against the split kegs.
+The first hired man took a twist of dry straw from beside the crib. Looking at the split kegs, he said, “Nobody’s taking that back in a jug.” He struck a match against the sole of his boot, cupped it from the breeze, and held it to the straw. For a moment he stood with the burning bundle in his hand. Then he bent and thrust it against the split kegs.
 
 “Come back!” Parrish called from the road. “Both of you, come out of there!”
 
@@ -152,7 +160,7 @@ The deputy stood at the door. “You can’t go in there.”
 
 Joshua caught the door with one hand and followed Harper inside. Smoke came down from the loft and gathered beneath the beam. Harper pulled one calf loose while Joshua worked at the knot on the second. It had drawn tight against the post. He took out his knife, cut the rope, and lifted the calf by its forelegs until it found the passage.
 
-They brought both out. The hair along Harper’s sleeve had begun to singe. Margaret beat it with her hand and sent Thomas for the dipper. She poured water over the smoking wool while Harper held his arm away from his coat.
+They brought both out. The nap along Harper’s sleeve had begun to singe. Margaret beat it with her hand and sent Thomas for the dipper. She poured water over the smoking wool while Harper held his arm away from his coat.
 
 Nathan came back with an axe. The fire had reached the wall beside the passage, and smoke pushed through the chinks above it. He set the axe against the doorpost and took Luke’s empty bucket to the well.
 
@@ -198,15 +206,11 @@ Margaret gathered the scattered seed into her apron, picking the kernels out of 
 
 He carried the bundle into the house. Margaret stood by the fence with the basket while the men passed between the well and the shed. Joshua took the bucket from Luke, who had raised a blister under his thumb, and carried water until the shed roof was wet to its edges. Across the yard the barn door sagged inward. No one went through it again.
 
-A neighbor came along the road with two pails on a yoke, and he and Nathan carried water to the fence posts where sparks had lodged in the dry grass. Harper directed them to wet the corner nearest the house, then took a shovel and turned the damp earth over the grass himself.
+A neighbor came with two pails on a yoke. He and Nathan wet the fence posts while Harper turned damp earth over the grass nearest the house. Caleb raked loose hay away from the wall, and Joshua helped him drag it clear.
 
-Caleb fetched a rake from the shed and pulled loose hay away from the burning wall. Joshua took the other end of a forkful, and together they dragged it into the yard, where Thomas spread it with the shovel. A coal dropped out and marked a black circle in the dirt. Caleb stamped on it and went back for the rake.
+A sled stood beside the barn with its runner caught under a stack of rails. Joshua hitched Harper’s mare to the crosspiece and pulled it free. Thomas dragged a scorching sack of feed from the sled and split it with Joshua’s knife; they saved what corn they could.
 
-A sled stood beside the barn with its front runner caught under a stack of rails. Harper and the neighbor cleared the rails, but the sled would not move, so Joshua found a chain in the shed and passed it under the crosspiece. He brought Harper’s mare around from behind the house and hitched her to the chain; she leaned into it and pulled the sled clear, leaving a deep track across the yard.
-
-They carried the rails away from the barn and set them beside the far fence. Thomas found a sack of feed on the sled, its bottom beginning to scorch, and dragged it off and split the seam with Joshua’s knife. Corn spilled onto a dry patch of ground. His father sent him for a clean sack, and they shoveled as much as they could save into it.
-
-The fire reached the loft. Flames came through the roof and a shower of sparks crossed the lane. The men left the corn and beat at the grass with wet sacks until the last bright point went dark. When Joshua turned back, a roof pole had fallen across the passage. The smoke rose through the opening where the boards had been.
+Then flames came through the roof, and sparks crossed the lane. They left the corn and beat at the grass with wet sacks. When Joshua turned back, a roof pole had fallen across the passage.
 
 Harper stood at the house doorway, with Luke on one side and Thomas and Nathan behind him. His wife brought out a pan of water, and he washed the soot from his hand, then pulled his cuff down over the red skin on his forearm where Margaret had wet the sleeve.
 
@@ -242,7 +246,7 @@ Joshua fetched the rope from his saddle, where he had used it to tie the feed ba
 
 “I brought this back.”
 
-Harper took the rope. He wound it once over his hand, then hung it on a fence post away from the heat.
+Harper took the rope. He wound it once over his hand, then hung it on a fence post away from the heat. Joshua had used it to tie his feed for the journey; he had brought it back too late for the kegs.
 
 “You could have sent word,” he said.
 
@@ -282,6 +286,6 @@ Joshua held his hand against the fence. “Margaret’s land is before the court
 
 “I am asking about the connection between them.” Parrish tore a leaf from his pad and laid it on the top rail. He wrote several lines, steadying the paper with his gloved hand. “This is my request. Bring what describes the mill tract when I send for you.”
 
-He turned the leaf toward Joshua. From a foot away Joshua read his own name and the words *mill, race, and road* in Parrish’s hand. Below them the agent had written the place where he could be found in Bakersville.
+He turned the leaf toward Joshua, who read his own name and the words *mill, race, and road* in Parrish’s hand. Below them the agent had written the place where he could be found in Bakersville.
 
 Joshua took the paper. Behind Parrish, the open roof settled and the fire rose through it.

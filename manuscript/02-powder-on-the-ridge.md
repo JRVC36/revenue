@@ -4,7 +4,7 @@ Three evenings after the first white frost on Roan, the iron latch on Joshua’s
 
 Joshua paused on the edge of the rope bed with one brogan unlaced. His bare heel met the cold puncheons. Overhead along the loft tie-beam, braided strings of seed corn rustled once in their dry shucks and went still. Through the open square of the south window the first stars above Grandfather stood hard and clean as nailheads driven into new tin, no cloud bank along the Tennessee line, no late heat lightning down the Toe. Half a minute passed. Then a second thump came up through the sill timbers before the sound reached his ears, flat and short, like a green oak butt dropped off a bolster onto hard sod four miles north.
 
-Down across the dark millrace a hound barked twice in Jacob’s yard. Nobody called the dog in. The dogtrot stayed dark.
+Down across the dark millrace a hound barked twice in Jacob’s yard. Nobody called it in. The dogtrot stayed dark.
 
 Joshua pulled the brogan back on unlaced. He took his jeans coat off the peg. Drawing back the oak bolt, he stepped out onto the cold porch stones.
 
@@ -78,13 +78,13 @@ Only when the forward poleman waved his hat and dropped behind the rise did the 
 
 “Morning,” Joshua said. His eyes went down to the steel ribbon stretched across the crushed wintergreen between the tripod and Tom’s boot.
 
-Instead of a country land surveyor’s linked iron chain—sixty-six feet, the breadth of a barn lot—the ribbon lying across this ridge ran a full hundred feet in straight foot-long rods of stiff spring steel. Notched brass tabs marked every ten feet in the sun.
+Unlike a country surveyor’s linked iron chain, the steel ribbon across the ridge ran a full hundred feet. Brass tabs caught the sun.
 
-Tom Burleson stood up, wiping red chalk dust onto his homespun thigh. His ears reddened under his cap. “Morning, Joshua. Pa get his rye ground?”
+Tom Burleson stood, wiping red chalk dust onto his homespun thigh. His ears reddened under his cap. “Morning, Joshua. Pa get his rye ground?”
 
 “Took it home before noon yesterday,” Joshua said. He looked at the red marks lettered down the flat chestnut stake at Tom’s toe: a cross, a station number, and *cut four feet* underlined twice above the bark. “Running a wagon turnpike?”
 
-“Narrow-gauge line,” the northern man said pleasantly. He slid a brass dust shutter closed over his eyepiece. “Rails laid three feet apart—one man’s stride, tight enough to curve round a gorge spur. Hendrick, out of Mauch Chunk, for Mister Pardee’s company down at the ore bank. We’re tying our preliminary levels from the Doe River narrows across the state divide into Cranberry Creek before snow shuts the gap.”
+“Narrow-gauge line,” the northern man said, closing the shutter over his eyepiece. “Hendrick, out of Mauch Chunk, for Mister Pardee’s company. We’re running levels from the Doe River across the divide before snow shuts the gap.”
 
 Joshua looked once down the east pitch toward the cove ridges, then back at the chiseled cross cut into the dark rock beneath the brass plumb-bob. “Your line crosses two private grants south of that poplar.”
 
@@ -94,15 +94,15 @@ Joshua studied the round silvered compass box sunk into the brass plate. Its blu
 
 Hendrick followed his look and let out a short dry breath. Reaching into his corduroy coat pocket, he drew out a round flat brass case the size of a turnip watch, flipped back the hinged lid, and knelt to set it edgewise on the gray outcrop three inches from the mare’s forehoof. Inside the glass ring hung a balanced steel needle on a horizontal pin. The instant the brass foot touched the ledge, the blued point dipped forty degrees straight down toward the sole of Joshua’s boot and stayed there trembling like a peeled switch over water.
 
-“Try running your Carolina land compass over that,” Hendrick said. He snapped the lid shut and pocketed the case. “Magnetic iron all through this ridge rock, pockets and float boulders half a mile off the main Cranberry vein, half of them strong enough to pull a needle five degrees crooked between two chestnut trees. Compass work up here is guesswork. We turn every angle by sighting straight back along staked line posts set down in the limestone valley.”
+“Try running your Carolina land compass over that,” Hendrick said. He snapped the lid shut and pocketed the case. “Magnetic iron all through this ridge rock. Compass work up here is guesswork. We turn every angle by sighting straight back along staked line posts set down in the limestone valley.”
 
 From three hundred yards down the western pitch came the sharp metallic *clink* of a striking hammer on drill steel. A pause followed. Steel scraped gritty stone on the quarter-turn, then *clink* again.
 
 “Road crew?” Joshua asked.
 
-“Two rock-men opening a sixty-foot trench along the side of the company’s west spur,” Hendrick said. He opened his red-ruled book again. A lead pencil touched his lip. “Folks round the bloomery have scratched loose surface gravel for fifty years and called it a mountain of iron. Philadelphia won’t lay twenty miles of rail into these hills on forge talk. We drill down to solid bedrock and blow clean benches with coarse powder before dark so the winter tests show true width.”
+“Two men opening the company’s west spur,” Hendrick said. “Philadelphia wants to know how much iron is under that rock before it pays for a railroad.”
 
-Down through the thinned birch tops two men in leather aprons worked a five-foot steel rock drill into a black ledge. One knelt with a tin water cup and a long iron spoon to scrape gray stone mud from the hole; the other swung a heavy two-handed hammer in steady slow time. Ten paces uphill in the shade sat a sheet-iron powder keg. Beside it on a dry tow sack lay a coil of white tarred safety fuse and a dull red copper funnel where no iron nail could strike fire.
+Down through the thinned birch tops two men in leather aprons worked a steel drill into a black ledge. One scraped stone mud from the hole while the other swung a heavy hammer. A powder keg and a coil of fuse lay uphill in the shade.
 
 Tom Burleson stooped and took the rear brass handle of the hundred-foot chain. “Ready up ahead, Mister Hendrick?”
 
@@ -162,7 +162,7 @@ Matthew’s head came up sharp. His mouth shut on the next number. Without looki
 
 Tom shifted his brush hook onto his other shoulder and looked up at Joshua with an awkward grin. “Hendrick says they’ll buy sound white-oak bridge stringers for cash come spring, Joshua, if a man has timber near the grade.”
 
-“Tell your father his rye’s dry in the bin whenever he sends for it,” Joshua said.
+“Tell your father I’ll grind for him whenever he needs it,” Joshua said.
 
 ---
 

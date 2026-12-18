@@ -36,7 +36,7 @@ At the house she took two stockings from the press and laid them on the table. O
 
 “He wouldn’t tell me.”
 
-She finished the heel and cut the yarn with the knife. Jacob took the stockings, folded them together, and put them on the shelf by the door. Margaret moved them to the press, where a passing caller would not see them through the open doorway. She folded Caleb’s note and tucked it between the pages of her book, then returned the book to the cedar box and locked it.
+She finished the heel and put the stockings in the press, out of sight of a passing caller. Caleb’s note went between the pages of her book, which she locked in the cedar box.
 
 ---
 
@@ -54,7 +54,7 @@ The older man dismounted first, a badge on his coat and a folded paper in his ha
 
 “We have a paper for the house and buildings.” He held it toward her. “We’re to look for him and for firearms.”
 
-Margaret took the sheet to the bench beneath the porch window. The daylight fell across it; she stood less than a foot from the print and held the lower corners against the wind. The writing named Caleb and described the house, barn, and shed on Elk Cove Creek. A signature ran across the bottom. She read the lines again before giving it back.
+Margaret took the sheet to the bench beneath the porch window. She held its lower corners against the wind and read in the daylight. The writing named Caleb and described the house, barn, and shed on Elk Cove Creek. A signature ran across the bottom. She read the lines again before giving it back.
 
 “Who sent you?” she asked.
 
@@ -66,7 +66,11 @@ Margaret took the sheet to the bench beneath the porch window. The daylight fell
 
 “Is Mr. Parrish with you?”
 
-“He’s not riding yet.”
+“He’s not riding yet. We’ve been to Winters’s place, and we’ll go where else we have to.”
+
+“His wife has children there.”
+
+Henson looked toward the road. “She told us.”
 
 Jacob came up from the field with dirt on his trouser legs. He put the hoe against the fence and stood beside the step.
 
@@ -86,7 +90,7 @@ Henson looked at Cole. “Start at the house.”
 
 Margaret lifted the latch. She went in first and stood beside the table while the men came through the door. Cole took off his hat. Henson kept his on until Jacob entered behind him; then he removed it and laid it on the end of the bench.
 
-The peas lay in two piles, pods on one side of the pan and shelled peas on the other, and Margaret pulled it toward her so Henson could spread his paper on the table without crushing them. He set a leather case beside it and drew out another folded sheet.
+The peas lay in two piles, pods on one side of the pan and shelled peas on the other, and Margaret pulled the pan toward her so Henson could spread his paper on the table without crushing them. He set a leather case beside it and drew out another folded sheet.
 
 “We’ll look in this room first,” he said.
 
@@ -132,7 +136,7 @@ Jacob pulled a chair from the table. Its leg caught on a seam in the boards, and
 
 “We’re looking for him.”
 
-Henson opened his leather case. An envelope lay on top of the papers, cream-colored against the dark lining. Margaret was standing at the table, no more than a foot away. She could read *Treasury Department, Washington* in one corner and *William Parrish* across the front; the round mark beside the stamp carried the first of July, eighteen eighty-one. The envelope was sealed. Henson slid it back under the other papers when he took out a pencil.
+Henson opened his leather case. An envelope lay on top of the papers, cream-colored against the dark lining. Margaret could read *Treasury Department, Washington* in one corner and *William Parrish* across the front; the round mark beside the stamp carried the first of July, eighteen eighty-one. The envelope was sealed. Henson slid it back under the other papers when he took out a pencil.
 
 He made a list on the second sheet while Cole went into the other room. Margaret followed as far as the door. Jacob rose to go with them, but Henson stopped him with an open hand.
 
@@ -178,7 +182,7 @@ Henson looked at the envelope under her hand. “Is it from Caleb?”
 
 “From Matthew.”
 
-Cole had come to the table. Jacob stood near the door with the chair behind him. Henson looked once toward the open yard, then closed his pencil.
+Cole had come to the table. Jacob stood near the door with the chair behind him. Henson looked once toward the open yard, then put his pencil away.
 
 “Put it back,” he said.
 
@@ -297,6 +301,8 @@ Sarah poured the peas into a crock. One rolled onto the table, and she caught it
 “Did your boy fire at him?”
 
 “I don’t know.”
+
+Margaret had found Caleb’s note and read it until she knew the words. It said nothing about the road. She could not give Sarah an answer from it, however much she wanted one herself.
 
 Sarah emptied the last peas into the crock, put the cloth back over Margaret’s pan, and handed it to her across the corner of the table.
 

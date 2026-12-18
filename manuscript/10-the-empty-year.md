@@ -30,6 +30,8 @@ Caleb took the rope. Rafe walked on one side of the mule and Boone on the other,
 
 Joshua went back to the mill and opened the first of his own sacks. He had set it beside the hopper before leaving for Statesville. He shook it once to loosen the corn at the bottom, then rolled the mouth down and waited for the pond.
 
+The same stones had ground Jacob’s corn. Joshua left the gate open and the wheel turning.
+
 ---
 
 In May, Margaret sent Caleb up for him while the morning ground still held the cold. A plow stood at the edge of her lower field, its handles resting against the fence. Matthew’s bay mule waited in harness with the traces loose.
@@ -110,7 +112,7 @@ The woman tied the white sack and braced her shoulder under it while Joshua lift
 
 Caleb wound the rope over his arm. “Boone’s wife has her nephew watching the turnpike. If he sees the revenue, she’ll send word up.” He followed the cousin down the path.
 
-Before supper the woman came past the mill again with a covered pan in the crook of her arm, walking toward the ridge. In the morning Caleb led a mule up and lashed the brown sack across its back.
+Before supper the woman came past with a covered pan, walking toward the ridge. Caleb collected the brown sack the next morning.
 
 ---
 
@@ -132,9 +134,27 @@ On the next trip Caleb stopped to look at the mule’s shoulder. The harness had
 
 Margaret looked at the rows still standing, then at the sled. “We’ll do these. He can have him in the morning.”
 
-Caleb moved the sacking once more so it lay flat. He did not answer until he had the buckle fastened. “I’ll tell him.”
+“I promised him today.”
 
-They worked until the light went off the field. Joshua had a gatepost to set at his own place and a batch of meal waiting on the mill floor. He left the post lying beside the hole and took the meal out the following day. The post was still there when the first frost came.
+“You promised before you asked me.” Margaret set her basket on the sled. “The corn comes in first.”
+
+Caleb looked at the remaining rows. “He’ll come for the mule.”
+
+“Then I’ll tell him.”
+
+Rafe appeared before the last basket was full. He stood at the fence while Margaret emptied it into the sled.
+
+“Caleb said I could take the bay.”
+
+“He said it without asking me. We need him here.”
+
+Rafe glanced at Joshua. “You could lend me the mare.”
+
+Joshua looked at the corn still standing and put his hand on the sled rope. “Help us finish. Then you can take her.”
+
+Rafe came through the fence. He worked without speaking until the light began to fail; by then there was no time left to cross the ridge. He went home on foot, and the bay stayed at Margaret’s.
+
+They worked until the light went off the field. Joshua left his own gatepost beside its hole and took the waiting meal out the next day. The post was still there when the first frost came.
 
 In October he shelled six bushels from his own crib, ground them fine, and sold the meal to the boardinghouse at the Forge for two dollars and forty cents. He had meant to keep that corn against spring. After the wagon took the meal, he stood in the crib and drew the remaining ears together with a rake so the rats could not nest in the scattered husks. The bare boards showed along one side.
 
@@ -188,7 +208,13 @@ Caleb went to the ruts and looked uphill. Brown water still ran across the track
 
 “There’s room under my shed,” Joshua said. “I can take them there.”
 
-“Your yard’s open to the road.” Harper dropped the wet cloth onto the barn floor. “They shot that boy behind my barn. You know where he fell.”
+Caleb turned from the road. “You’ve got meal coming and going. A man could put a keg on a pack saddle and nobody would know.”
+
+“I’d know,” Joshua said.
+
+Harper dropped the wet cloth onto the barn floor. “Your yard’s open to the road. They shot that boy behind my barn. You know where he fell.”
+
+Joshua remembered the weight of Lish under the sheet on the sled. He had held the boy’s shoulder steady all the way up North Fork, and now he had helped bring whiskey back to Harper’s barn.
 
 Rafe lowered the stick he had been holding. The cattle came around the bend, their hooves slipping in the new mud, and Harper waited for the man leading them to pass the yard before he spoke again.
 
@@ -218,13 +244,23 @@ After she left, Joshua set the pouch on the counter. He took out the two notes, 
 
 “That’s what I have.”
 
+Joshua had counted on paying the whole of it. Six dollars left unpaid would still be there when the next interest came due.
+
 Hoss drew a sheet of ruled paper from beneath the counter and laid it beside the money. At the top was Joshua’s name. He wrote the date and the sum received, then turned the sheet toward him. The principal stood at four hundred dollars; the year’s interest was twenty-four. Hoss put the six dollars still owing on the next line.
 
 “I’ll bring the rest,” Joshua said.
 
+“When?”
+
+Joshua looked at the six dollars on the page. “I can sell corn, if there’s a buyer.”
+
+“And if there isn’t?”
+
+“I can’t give you a day.”
+
 Hoss folded the notes and put them with the coins in his cash drawer. “I’ll give you a receipt for this.”
 
-He wrote it on a narrow slip and sanded the ink. Joshua waited while he shook the sand back into its box, then brushed away a little that had caught in the crease and handed him the slip.
+He wrote it on a narrow slip and sanded the ink. Joshua waited while Hoss shook the sand back into its box, then brushed away a little that had caught in the crease and handed him the slip.
 
 Joshua folded it and put it in the empty pouch.
 
