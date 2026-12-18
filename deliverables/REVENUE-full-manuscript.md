@@ -1,6 +1,6 @@
 # REVENUE — Working Manuscript
 
-**Revised local working copy for author review: Chapters 1–28. Prior versions of Chapters 9–13 had qualified primary approval; the new revisions remain under review except for specific author decisions recorded in the revision log. The separate 1–17 editorial proposal was not adopted wholesale, although some changes overlap. The documentary epilogue is a new draft for review. Drive snapshots predate the epilogue and may also have later edits or comments; there is no two-way synchronization.**
+**Revised local working copy for author review: Chapters 1–28. Prior versions of Chapters 9–13 had qualified primary approval; the new revisions remain under review except for specific author decisions recorded in the revision log. The separate 1–17 editorial proposal was not adopted wholesale, although some changes overlap. The documentary epilogue is a new draft for review. Drive copies are snapshots and may have later edits or comments; there is no two-way synchronization.**
 
 ## Contents
 

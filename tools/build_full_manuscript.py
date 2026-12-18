@@ -31,7 +31,7 @@ STATUS = (
     "remain under review except for specific author decisions recorded in the revision log. "
     "The separate 1–17 editorial proposal was "
     "not adopted wholesale, although some changes overlap. The documentary epilogue is a "
-    "new draft for review. Drive snapshots predate the epilogue and may also have "
+    "new draft for review. Drive copies are snapshots and may have "
     "later edits or comments; there is no two-way synchronization."
 )
 

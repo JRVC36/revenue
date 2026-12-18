@@ -596,7 +596,8 @@
     },
     "act_three_google_doc": {
       "id": "1s_jXC_pYxImhrhY5hzEpxfdSeB_6KN_yZ2ZOXiI1jw8",
-      "url": "https://docs.google.com/document/d/1s_jXC_pYxImhrhY5hzEpxfdSeB_6KN_yZ2ZOXiI1jw8/edit"
+      "url": "https://docs.google.com/document/d/1s_jXC_pYxImhrhY5hzEpxfdSeB_6KN_yZ2ZOXiI1jw8/edit",
+      "drive_cleanup_status": "trashed_superseded"
     },
     "downloadable_html": {
       "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
@@ -608,7 +609,8 @@
   "epilogue_upload": {
     "full_manuscript_google_doc": {
       "id": "1W6Q8Q33JmtxCKBIr7y9yTB_Y5IQbpXmTHMzAdadlhn0",
-      "url": "https://docs.google.com/document/d/1W6Q8Q33JmtxCKBIr7y9yTB_Y5IQbpXmTHMzAdadlhn0/edit"
+      "url": "https://docs.google.com/document/d/1W6Q8Q33JmtxCKBIr7y9yTB_Y5IQbpXmTHMzAdadlhn0/edit",
+      "drive_cleanup_status": "trashed_superseded"
     },
     "standalone_epilogue_google_doc": {
       "id": "1fYdmu-YsP7s9tXX8aJKu2j5git-7azkaPgkcbuO922k",
@@ -621,5 +623,25 @@
     },
     "verification": "HTML MD5 matches local. Final title found in full Google Doc; standalone epilogue text read back. Full-book export and visual formatting not checked; prior Docs not merged."
   },
-  "cleanup_note": "Superseded drafts moved to Trash; independently edited old combined Doc was not merged. Historical entries are not current links. Drive is not automatically synced; canon and reference snapshots may be stale."
+  "cleanup_note": "Superseded drafts moved to Trash; independently edited old combined Doc was not merged. Historical entries are not current links. Drive is not automatically synced; canon and reference snapshots may be stale.",
+  "current_sync": {
+    "full_manuscript_google_doc": {
+      "id": "1WDkb3TVuGRpxTYVfJ054vjaesbZzL1HTw4UMY5L3kYM",
+      "url": "https://docs.google.com/document/d/1WDkb3TVuGRpxTYVfJ054vjaesbZzL1HTw4UMY5L3kYM/edit"
+    },
+    "act_three_google_doc": {
+      "id": "1_5NZ4gpRHFaT9yqNEEDzTj7Ml2v8Wm63aeyWc-kcJBU",
+      "url": "https://docs.google.com/document/d/1_5NZ4gpRHFaT9yqNEEDzTj7Ml2v8Wm63aeyWc-kcJBU/edit"
+    },
+    "full_html": {
+      "id": "1MNScMWV_Iq5gZYZ1WcgJ_0I29XjvR9XS",
+      "md5": "e41a732731a65c1008309a875259a25c"
+    },
+    "selected_source_zip": {
+      "id": "1riP-PPW2vWnxX1THqx2Xa-BN6KrpltLn",
+      "md5": "1350b3cef19b3e57756210657435dd4f"
+    },
+    "verification": "HTML and ZIP Drive MD5 matched local. Google Docs spot checked for revised text; full export and visual formatting not verified. Old independently edited review Doc was not merged.",
+    "scope": "Selected source archive, not entire repository. No two-way sync."
+  }
 }
