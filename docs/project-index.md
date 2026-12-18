@@ -1,6 +1,6 @@
 # REVENUE — Project Index
 
-A guide to the repository and its corresponding Drive workspace. The main story is drafted through Chapter 28 and locally revised; the documentary epilogue is not drafted. Prior versions of Chapters 9–13 received qualified primary approval; other revisions remain under review except for specific decisions in the revision log. Chapters 14–28 await broader author review. Historical and legal questions remain open.
+A guide to the repository and its corresponding Drive workspace. The main story is drafted through Chapter 28 and locally revised; the documentary epilogue is drafted locally and awaits review. Prior versions of Chapters 9–13 received qualified primary approval; other revisions remain under review except for specific decisions in the revision log. Chapters 14–28 await broader author review. Historical and legal questions remain open.
 
 ## Start reading
 

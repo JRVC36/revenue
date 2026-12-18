@@ -54,7 +54,7 @@ Hoss looked at him over his spectacles. “For Statesville?”
 
 “Sloan wants more for Caleb. Margaret’s taking her papers too.”
 
-Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light, a little more than a foot from Joshua’s hand. The old interest balance and the four-hundred-dollar principal stood on separate lines.
+Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light. The old interest balance and the four-hundred-dollar principal stood on separate lines.
 
 “The November interest is coming due,” Hoss said. “There’s still twenty from last year.”
 
@@ -259,6 +259,8 @@ Sloan brought them a folded sheet while they waited. “Bell will need to speak 
 “I’ll ask.”
 
 The jurors returned before he could cross the room. Everyone stood. The verdict was guilty. The court imposed two years and a fine.
+
+Two years. Joshua had brought Jacob home in April, and there were still things at the house Jacob had to ask Margaret to find. Now Caleb would be gone that long. Joshua looked at Margaret, but she was watching her son.
 
 Caleb put on his hat and took it off again when the deputy reached his chair. Margaret stepped into the passage between the benches, but another man was coming through with a stack of papers. Joshua held the end of the bench so she could pass. By the time she reached the door, Caleb had gone through it with the deputy.
 

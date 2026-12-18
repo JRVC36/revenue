@@ -56,7 +56,27 @@ Harper stood by the fence, his rope still hanging over the post. Joshua went to 
 
 “Let me look tomorrow.” Harper took the rope from the fence post and handed it back. “You’ll need this for the load.”
 
-Joshua untied the mare. Caleb came from the well and took the bay’s rein. Margaret walked between them as far as the road, carrying the basket against her hip. At the junction Joshua stopped and looked back. Harper had taken Parrish’s leaf from under the stone and was standing with it open while Luke held the door for him.
+Joshua untied the mare. Caleb came from the well and took the bay’s rein. Margaret walked between them as far as the road, carrying the basket against her hip.
+
+“At the yard,” she said to Caleb, “did you mean to hurt him so badly?”
+
+Caleb stopped with the rein in his hand. “I went to ask him what he’d done.”
+
+“You broke his arm.”
+
+“I told you.”
+
+She set the basket on the ground. “He’s my son too. You could have left him where he was.”
+
+Caleb looked toward the lane. “I can’t put his arm right.”
+
+“No.” She picked up the basket. “And I can’t go to him while he won’t tell me where to write.”
+
+Joshua had left Matthew in a room behind the yard office, without an address to give her. He could offer her the name of the town and the road past the wheelwright, but not a letter that would find the boy.
+
+“I’ll ask at Hoss’s,” he said. “If word comes, I’ll bring it.”
+
+Margaret nodded, but she did not ask Caleb to walk beside her. At the junction Joshua stopped and looked back. Harper had taken Parrish’s leaf from under the stone and was standing with it open while Luke held the door for him.
 
 ---
 
@@ -120,6 +140,8 @@ Boone folded the empty sack. “Caleb said I could take them. I told him I had r
 
 “I gave Harper my word.”
 
+Boone had lent him the doctor’s money too. Joshua could pay neither debt by naming the others who had stood in Harper’s yard.
+
 Boone put the sack beneath the spout. “He asked all of us to move them.”
 
 Joshua set the measure in the toll box. When the meal began to flow, Boone slid the sack forward to catch it. Neither moved it until the bottom had filled enough to stand.
@@ -130,7 +152,7 @@ Rain held through the first part of December, softening the road at Harper’s f
 
 “A man left this at the house,” Thomas said. He took a folded letter from inside his coat. “He said you’d know the hand.”
 
-Joshua opened it under the lantern. Parrish had written that he expected to be in Bakersville in January and would send the day when the papers were ready. The writing filled only half the sheet. Joshua folded it and tucked it behind the first leaf.
+Joshua opened it under the lantern. Parrish had written that he expected to be in Bakersville in January and would send the day when the papers were ready. The writing filled only half the sheet. Joshua folded it and tucked it behind Parrish’s first request.
 
 “Did the man say anything else?” he asked.
 
@@ -290,7 +312,9 @@ At the farm where he had left the mare overnight, Joshua took the saddle into th
 
 Parrish had asked for Matthew’s account in the store that March morning. Folio one hundred and fourteen. Hoss had read out the charge for Doctor Garland’s ride, the plow point, and the unpaid balance on the mule’s half-share, then tested Parrish’s silver and written the settlement in his own hand: *by order of the agent*.
 
-The copy on Parrish’s table had carried a clerk’s words saying it was a selection. Its numbers had passed on either side of that account. Joshua took the small folded request from his coat and laid it beside the mare’s feed bag. The paper was creased where he had held it at the burning barn.
+The copy on Parrish’s table had carried a clerk’s words saying it was a selection. Its numbers had passed on either side of that account. Joshua could not tell why it had been left out or what other papers Parrish had. He knew what he had seen at Tyler’s counter, and he knew the line in Hoss’s hand.
+
+He took the small folded request from his coat and laid it beside the mare’s feed bag. The paper was creased where he had held it at the burning barn.
 
 He put it away and went in to supper.
 
@@ -355,5 +379,7 @@ The deputy looked toward the bend. “A wagon passed me below the fork. Are they
 “They went on ahead.” Joshua caught the mare’s halter. “Wait till I can go with you.”
 
 The deputy put the paper back in his coat. “I can find the house.” He touched the horse with his heels and went up the road.
+
+Caleb had asked for the road and ridden out with his rifle. Joshua did not know what he meant to do, but the deputy was going toward him alone.
 
 Joshua brought the saddle from the shed. The near strap had twisted, and he pulled it through the buckle before he could tighten the girth. By the time he mounted, the deputy had passed the bend. Joshua turned the mare after him.

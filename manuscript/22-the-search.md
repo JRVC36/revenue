@@ -86,7 +86,7 @@ Henson looked at Cole. “Start at the house.”
 
 Margaret lifted the latch. She went in first and stood beside the table while the men came through the door. Cole took off his hat. Henson kept his on until Jacob entered behind him; then he removed it and laid it on the end of the bench.
 
-The peas lay in two piles, pods on one side of the pan and shelled peas on the other, and Margaret pulled it toward her so Henson could spread his paper on the table without crushing them. He set a leather case beside it and drew out another folded sheet.
+The peas lay in two piles, pods on one side of the pan and shelled peas on the other, and Margaret pulled the pan toward her so Henson could spread his paper on the table without crushing them. He set a leather case beside it and drew out another folded sheet.
 
 “We’ll look in this room first,” he said.
 
@@ -178,7 +178,7 @@ Henson looked at the envelope under her hand. “Is it from Caleb?”
 
 “From Matthew.”
 
-Cole had come to the table. Jacob stood near the door with the chair behind him. Henson looked once toward the open yard, then closed his pencil.
+Cole had come to the table. Jacob stood near the door with the chair behind him. Henson looked once toward the open yard, then put his pencil away.
 
 “Put it back,” he said.
 
@@ -297,6 +297,8 @@ Sarah poured the peas into a crock. One rolled onto the table, and she caught it
 “Did your boy fire at him?”
 
 “I don’t know.”
+
+Margaret had found Caleb’s note and read it until she knew the words. It said nothing about the road. She could not give Sarah an answer from it, however much she wanted one herself.
 
 Sarah emptied the last peas into the crock, put the cloth back over Margaret’s pan, and handed it to her across the corner of the table.
 

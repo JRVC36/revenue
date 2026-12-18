@@ -1,6 +1,6 @@
 # REVENUE — Working Manuscript
 
-**Revised local working copy for author review: Chapters 1–28. Prior versions of Chapters 9–13 had qualified primary approval; the new revisions remain under review except for specific author decisions recorded in the revision log. The separate 1–17 editorial proposal was not adopted wholesale, although some changes overlap. The documentary epilogue is not yet drafted. Drive snapshots predate this local revision and may also have later edits or comments; there is no two-way synchronization.**
+**Revised local working copy for author review: Chapters 1–28. Prior versions of Chapters 9–13 had qualified primary approval; the new revisions remain under review except for specific author decisions recorded in the revision log. The separate 1–17 editorial proposal was not adopted wholesale, although some changes overlap. The documentary epilogue is a new draft for review. Drive snapshots predate the epilogue and may also have later edits or comments; there is no two-way synchronization.**
 
 ## Contents
 
@@ -38,6 +38,7 @@
 - [Chapter 26: Did She Know?](#chapter-26)
 - [Chapter 27: The Mill Sold](#chapter-27)
 - [Chapter 28: The Far Side of the Ridge](#chapter-28)
+- [Epilogue](#epilogue)
 
 <a id="chapter-1"></a>
 
@@ -53,7 +54,7 @@ Thirty yards below the stopped waterwheel, the narrow log bridge crossed his rac
 
 The mule had shied at the white spill of creek water. Both hind hooves hung over the downstream edge, six feet above jagged slate. The weight of four bushels—more than two hundred pounds of shelled corn—dragged its hindquarters sideways. Its front shoes gouged white splinters from the wet oak. Its belly sank hard onto the logs.
 
-“Hold his head up!” Matthew shouted from the bank. “Don’t let him roll in that ditch, Uncle Joshua—I still owe twelve dollars on my half of that mule at Hoss Tyler’s!”
+“Hold his head up!” Matthew shouted. “Uncle Joshua, don’t let him roll!”
 
 Caleb dropped the brown mare’s rein and jumped into the knee-deep icy water below the bridge.
 
@@ -67,9 +68,9 @@ Matthew wiped wet hair from his eyes and pinched the bottom corners of both fall
 
 Caleb climbed out of the race ditch. Dark creek water streamed from his trouser cuffs. Before touching the corn, he walked to the mule’s hip and lifted the leather strap where a skipped buckle hole had rubbed the skin raw above the hock during the scramble. He drew the tongue one notch tighter and tucked the strap end.
 
-“Should’ve let the old mare lead him close,” Matthew muttered, heaving one sack onto the mill porch. “Water’s loud after midnight.”
+“Should’ve let the old mare lead him close,” Matthew muttered, heaving one sack onto the mill porch. “I still owe Hoss for my half of him.”
 
-“Little water left to be loud,” Joshua said. He leaned the ash pole back against the logs. “Bring your father’s corn inside before the fog damps the cloth.”
+“Little water left in it,” Joshua said. He leaned the ash pole back against the logs. “Bring your father’s corn inside before the fog damps the cloth.”
 
 ---
 
@@ -77,21 +78,21 @@ Inside the dim millhouse Caleb swung two sacks from the mare’s back onto his s
 
 Matthew dragged Jacob’s fourth sack over the threshold. He blew dry chaff off his lip.
 
-“Father shelled eight bushels out of the back crib last night,” Matthew said. “And Mother wants half a peck out of the clean bag ground fine for bread if your sieve cloth ain’t torn, Uncle Joshua—seven pounds’ll carry our skillet past Sunday. We’re scraped down to the bottom of the meal chest.”
+“Mother wants half a peck ground fine for bread,” Matthew said. “We’re at the bottom of the meal chest.”
 
 “Set the bread sack by itself, then,” Joshua said.
 
 He hooked his hanging iron scale into the ears of the first two-bushel bag. The brass weight slid out until the beam hung level. “One hundred and fourteen pounds less two for the sack,” Joshua said. “Full fifty-six to the bushel. Dry corn.”
 
-Matthew kept his eyes on the brass weight. His thumb worked against his frayed breeches seam. “Wagons that went over Jonas Ridge to Morganton last month barely got twenty-five cents a bushel when town buyers paid silver at all,” the boy said. “Eight bushels brings two dollars for hauling two days down and two days back, feeding two mules out of the load.”
+Matthew kept his eyes on the brass weight. “A man could haul that to Morganton and come back with less than he started, after feeding the mules.”
 
 Joshua unhooked the sack. “Your father hasn’t wagoned shelled corn to Morganton since spring.”
 
 Matthew shut his mouth and took the lower corner. Together they hoisted the bag breast-high and poured the hard yellow kernels into the wide pine hopper above the millstones.
 
-Joshua took his toll according to how close he set his stones. When he lowered the upper French buhrstone almost touching the granite bedstone to grind soft white meal for a woman’s bread pan, he took seven pounds out of every fifty-six-pound bushel. When he turned the iron adjusting screw half a round to lift the upper stone the thickness of shoe leather and crack coarse chop for livestock, his toll dropped to four pounds a bushel. Here at the end of three dry August weeks, with old corn scarce and new field ears still milky in the shuck, every farmer up Elk Cove who rode to Joshua’s door before breakfast asked for coarse chop. Nobody fattened hogs in August.
+Joshua took seven pounds a bushel for fine bread meal, four for coarse chop. At the end of three dry August weeks, with old corn scarce and new ears still milky in the shuck, every farmer who rode to his door before breakfast asked for chop. Nobody fattened hogs in August.
 
-Joshua gave the iron screw its half-turn upward. He pulled the long wooden gate lever.
+Joshua gave the iron screw its half-turn upward and pulled the long wooden gate lever.
 
 Outside the wall pond water rushed down onto the twelve-foot wheel. Heavy oak timbers creaked once as the iron axle took the strain, then settled into a deep, even beat through the soles of their boots. Shelled corn rattled down into the center of the turning stone.
 
@@ -119,7 +120,7 @@ Caleb tied the last chop sack with twine. He did not lift it. Standing square be
 
 Joshua wiped chalk off his thumb onto his apron. “Say it.”
 
-“Spring behind Mother’s lower barn dropped to the width of a straw last night,” Caleb said. “Water coming out of the bank’s warm enough to wash hands in. Father stripped half of Tuesday’s sixteen bushels yesterday, and he’s got the doubling charge on the fire right now with the rest of the mash standing ripe in the tubs. If he keeps that fire going without water, the singlings will go off as vapor. If he draws it, the mash in the tubs may sour before he can run it.”
+“The spring behind Mother’s barn was down to a straw last night,” Caleb said. “Father has the doubling charge on the fire and the rest of the mash ripe in the tubs. He needs cold water. If he draws the fire, the mash may sour before he can run it.”
 
 Matthew stopped tying the bread poke at the door. He looked back at his uncle.
 
@@ -127,15 +128,15 @@ Matthew stopped tying the bread poke at the door. He looked back at his uncle.
 
 Silence held in the dim room. Outside, the stopped wheel dripped slow.
 
-“Cranberry Forge boarding wagon’s coming to Hoss Tyler’s store at four o’clock,” Joshua said. “Cook promised me fifty cents a bushel in hard silver for those twelve bushels of fine white meal against the wall. Six dollars toward my November interest. If I open that ditch plug at eleven, my pond won’t turn this wheel once before dark.”
+“The Forge wagon comes to Hoss’s at four,” Joshua said. “Those twelve bushels are promised to the cook. If I open the ditch now, my pond won’t turn the wheel before dark.”
 
-“Father knows the pond’s low,” Caleb said, without heat. “Said tell you he’s counting on twenty gallons out of that corn for Mother’s winter salt and cloth.”
+“Father knows the pond’s low,” Caleb said. “He’s counting on that run for Mother’s winter salt and cloth.”
 
 “My father and I kept the mill water on this side of that granite stone thirty years, Caleb,” Joshua said. “Tell Jacob to pack wet moss round his barrel and haul branch water up in buckets. My water stays in my ditch.”
 
 Caleb neither argued nor frowned. He nodded once, lifted two full chop sacks onto his dry shoulder, and walked out across the sill behind Matthew.
 
-Joshua stood in the doorway until the two boys and their mules passed out of sight down the rutted cart road through the laurel toward Jacob and Margaret’s clearing. Behind the shut gate the slack pond crept up the post a hair’s breadth a minute. Up Cranberry Creek a grown man swung an axe ten hours from sunup to dark for seventy-five cents. Six silver dollars waited on that water at one o’clock: eight full days of a man’s sweat.
+Joshua stood in the doorway until the two boys, the mare, and the mule passed out of sight down the rutted cart road through the laurel toward Jacob and Margaret’s clearing. Behind the shut gate the slack pond crept up the post a hair’s breadth a minute. Up Cranberry Creek a grown man swung an axe ten hours from sunup to dark for seventy-five cents. The cook had promised six silver dollars for the meal: eight full days of a man’s sweat, and money toward November interest.
 
 ---
 
@@ -159,9 +160,9 @@ In her early forties, lean-shouldered and dark-haired, she wore a faded blue apr
 
 “Seven pounds won’t carry four people past Sunday,” Joshua said. He set the sack on her scoured pine bench and loosed the string.
 
-Margaret did not test the meal today. Her eyes went once through the open breezeway toward the foot of the clearing forty paces below her kitchen step, where her lower log barn stood tucked under overhanging hemlocks and creek willows. Down the steep bank between the barn and the shallow creek, Caleb moved at a steady, heavy trot carrying two brimming oak water buckets on a shoulder yoke.
+Margaret folded the loosened sack mouth back over the meal and set the salt gourd beside it. Through the breezeway she watched Caleb on the steep bank below her barn, carrying two brimming water buckets on a shoulder yoke. He had to stop and shift it before he reached the door.
 
-“We’re down to two quarts of coarse salt in the gourd,” Margaret said, neither looking at Joshua nor asking him for anything, “and not enough bread soda left to raise a pan of buttermilk pone. Jacob’s had the fire under the doubling charge since ten. That laurel spring behind the logs barely wets the moss.”
+“We’re down to two quarts of coarse salt in the gourd,” Margaret said, without looking at Joshua, “and not enough bread soda left to raise a pan of buttermilk pone. Jacob’s had the fire under the doubling charge since ten. That laurel spring behind the logs barely wets the moss.”
 
 “I’m riding down to Hoss Tyler’s before sundown for flat iron to mend my wheel rim,” Joshua said. “I can fetch salt on my credit.”
 
@@ -205,7 +206,7 @@ Three minutes later the hot steam above the barrel had died. Cold sweat beaded b
 
 Jacob lifted a narrow clear glass vial from a wall peg, caught an inch of the fresh run, thumbed the mouth, and rapped the bottom hard once against his palm. Small round bubbles rose clean along the surface. The bead held before breaking, a sign of whiskey near a hundred proof: roughly half spirit and half water.
 
-Jacob held the vial an inch toward the sunny doorway. Then he poured the sample back into the stone jug. He rested two fingers in the overflow trough where Joshua’s cold pond water poured across Margaret’s spring.
+Jacob held the vial an inch toward the sunny doorway, then poured the sample back into the stone jug. He rested two fingers in the overflow trough where Joshua’s cold pond water poured across Margaret’s spring.
 
 “The water is right,” Jacob said.
 
@@ -249,7 +250,7 @@ Jacob did not smile. “Fifty pounds of coarse Kanawha salt,” he said. “Four
 
 “Heavy bolt came off the Tennessee wagon Thursday,” Tyler said. Taking his brass-tipped yardstick from its cleat on the counter edge, he measured off four full yards thumb to nail, nicked the edge with his pocketknife, and ripped the stout cream cloth straight across. Over by the cold stove Matthew looked up from a pair of new calfskin boots hanging by their pull straps from a rafter peg with the cash price penciled white on the sole.
 
-Tyler scooped green coffee onto the scale pan, then glanced across the counter at Joshua. “Forge boarding boss left word he’d pay fifty cents cash silver for twelve bushels of your bolted meal today, Joshua. Didn’t bring the mare?”
+Tyler scooped green coffee onto the scale pan, then glanced across the counter at Joshua. “Forge boarding boss left word he’d pay fifty cents a bushel in cash silver for your twelve bushels of bolted meal today, Joshua. Didn’t bring the mare?”
 
 “Rim-band parted on the third grinding,” Joshua said. He walked back to the iron rack behind the stove, lifted a six-foot bar of three-quarter-inch flat iron hammered out at the Cranberry Forge bloomery, and sighted down its dark edge toward the door light. “Set this eighteen-pound bar down to my mill toll instead.”
 
@@ -303,7 +304,7 @@ Three evenings after the first white frost on Roan, the iron latch on Joshua’s
 
 Joshua paused on the edge of the rope bed with one brogan unlaced. His bare heel met the cold puncheons. Overhead along the loft tie-beam, braided strings of seed corn rustled once in their dry shucks and went still. Through the open square of the south window the first stars above Grandfather stood hard and clean as nailheads driven into new tin, no cloud bank along the Tennessee line, no late heat lightning down the Toe. Half a minute passed. Then a second thump came up through the sill timbers before the sound reached his ears, flat and short, like a green oak butt dropped off a bolster onto hard sod four miles north.
 
-Down across the dark millrace a hound barked twice in Jacob’s yard. Nobody called the dog in. The dogtrot stayed dark.
+Down across the dark millrace a hound barked twice in Jacob’s yard. Nobody called it in. The dogtrot stayed dark.
 
 Joshua pulled the brogan back on unlaced. He took his jeans coat off the peg. Drawing back the oak bolt, he stepped out onto the cold porch stones.
 
@@ -377,9 +378,9 @@ Only when the forward poleman waved his hat and dropped behind the rise did the 
 
 “Morning,” Joshua said. His eyes went down to the steel ribbon stretched across the crushed wintergreen between the tripod and Tom’s boot.
 
-Instead of a country land surveyor’s linked iron chain—sixty-six feet, the breadth of a barn lot—the ribbon lying across this ridge ran a full hundred feet in straight foot-long rods of stiff spring steel. Notched brass tabs marked every ten feet in the sun.
+Unlike a country surveyor’s linked iron chain, the steel ribbon across the ridge ran a full hundred feet. Brass tabs caught the sun.
 
-Tom Burleson stood up, wiping red chalk dust onto his homespun thigh. His ears reddened under his cap. “Morning, Joshua. Pa get his rye ground?”
+Tom Burleson stood, wiping red chalk dust onto his homespun thigh. His ears reddened under his cap. “Morning, Joshua. Pa get his rye ground?”
 
 “Took it home before noon yesterday,” Joshua said. He looked at the red marks lettered down the flat chestnut stake at Tom’s toe: a cross, a station number, and *cut four feet* underlined twice above the bark. “Running a wagon turnpike?”
 
@@ -393,7 +394,7 @@ Joshua studied the round silvered compass box sunk into the brass plate. Its blu
 
 Hendrick followed his look and let out a short dry breath. Reaching into his corduroy coat pocket, he drew out a round flat brass case the size of a turnip watch, flipped back the hinged lid, and knelt to set it edgewise on the gray outcrop three inches from the mare’s forehoof. Inside the glass ring hung a balanced steel needle on a horizontal pin. The instant the brass foot touched the ledge, the blued point dipped forty degrees straight down toward the sole of Joshua’s boot and stayed there trembling like a peeled switch over water.
 
-“Try running your Carolina land compass over that,” Hendrick said. He snapped the lid shut and pocketed the case. “Magnetic iron all through this ridge rock, pockets and float boulders half a mile off the main Cranberry vein, half of them strong enough to pull a needle five degrees crooked between two chestnut trees. Compass work up here is guesswork. We turn every angle by sighting straight back along staked line posts set down in the limestone valley.”
+“Try running your Carolina land compass over that,” Hendrick said. He snapped the lid shut and pocketed the case. “Magnetic iron all through this ridge rock. Compass work up here is guesswork. We turn every angle by sighting straight back along staked line posts set down in the limestone valley.”
 
 From three hundred yards down the western pitch came the sharp metallic *clink* of a striking hammer on drill steel. A pause followed. Steel scraped gritty stone on the quarter-turn, then *clink* again.
 
@@ -401,7 +402,7 @@ From three hundred yards down the western pitch came the sharp metallic *clink* 
 
 “Two rock-men opening a sixty-foot trench along the side of the company’s west spur,” Hendrick said. He opened his red-ruled book again. A lead pencil touched his lip. “Folks round the bloomery have scratched loose surface gravel for fifty years and called it a mountain of iron. Philadelphia won’t lay twenty miles of rail into these hills on forge talk. We drill down to solid bedrock and blow clean benches with coarse powder before dark so the winter tests show true width.”
 
-Down through the thinned birch tops two men in leather aprons worked a five-foot steel rock drill into a black ledge. One knelt with a tin water cup and a long iron spoon to scrape gray stone mud from the hole; the other swung a heavy two-handed hammer in steady slow time. Ten paces uphill in the shade sat a sheet-iron powder keg. Beside it on a dry tow sack lay a coil of white tarred safety fuse and a dull red copper funnel where no iron nail could strike fire.
+Down through the thinned birch tops two men in leather aprons worked a steel drill into a black ledge. One scraped stone mud from the hole while the other swung a heavy hammer. A powder keg and a coil of fuse lay uphill in the shade.
 
 Tom Burleson stooped and took the rear brass handle of the hundred-foot chain. “Ready up ahead, Mister Hendrick?”
 
@@ -461,7 +462,7 @@ Matthew’s head came up sharp. His mouth shut on the next number. Without looki
 
 Tom shifted his brush hook onto his other shoulder and looked up at Joshua with an awkward grin. “Hendrick says they’ll buy sound white-oak bridge stringers for cash come spring, Joshua, if a man has timber near the grade.”
 
-“Tell your father his rye’s dry in the bin whenever he sends for it,” Joshua said.
+“Tell your father I’ll grind for him whenever he needs it,” Joshua said.
 
 ---
 
@@ -517,7 +518,7 @@ Down at the tailrace bridge William Harper’s brown mare already stood blowing 
 
 They turned south together along the cove trace without another word.
 
-At the turnpike fork Hoss Tyler’s frame storehouse sat shuttered under the hemlocks, though a yellow tallow dip moved behind the oiled paper of the counting-room window. Iron scale weights clinked once inside as Tyler weighed out blasting powder or coarse salt for an early teamster. Neither horseman drew rein. Below the store their horses’ shoes rang sharp on frozen red ruts, then snapped thin ice skinning the mule puddles where ore wagons had churned past Cranberry Forge.
+At the turnpike fork Hoss Tyler’s frame storehouse sat shuttered under the hemlocks, though a yellow tallow dip moved behind the oiled paper of the counting-room window. Iron scale weights clinked once inside; Tyler might be weighing out blasting powder or coarse salt for an early teamster. Neither horseman drew rein. Below the store their horses’ shoes rang sharp on frozen red ruts, then snapped thin ice skinning the mule puddles where ore wagons had churned past Cranberry Forge.
 
 River fog hung thick over the bloomery dam, though the big undershot wheel was already turning inside its ice-slicked frame. Every four breaths the trip-hammer fell with a dull iron thud that shook wet hemlock needles off the boughs along the road. Under the open shed roof two soot-blackened striker boys dragged a white-hot loop of charcoal iron from the hearth to the anvil block with long tongs. Across the yard, stacked dry under the porch eaves of the company office out of the frost, leaned six red-and-white level rods and three iron-shod surveyor’s tripods left overnight by the Pennsylvania party. Beyond Cranberry Creek the road climbed out of the laurel gorge and crossed the wide, treeless frost-flat called the Old Fields of Toe. Dead sedge stood knee-high in silver rime. Crows walked stiff-legged among the dry cattle droppings without rising as the two mares trotted past.
 
@@ -553,7 +554,7 @@ Harper drank half a dipper from the cedar bucket by the door and leaned an elbow
 
 “Went across five minutes back, Mister Harper,” the boy said. He shut *Deed Book D* with both hands and slid it toward the rack. “Had me pulling Cranberry and Harrell’s township books since Tuesday morning for that revenue gentleman across the street.”
 
-Harper set the tin dipper back on its nail without haste. His gaze met Joshua’s once across the oak rail without expression. Then he turned toward the street glare.
+Harper set the tin dipper back on its nail without haste. His gaze met Joshua’s once across the oak rail. Then he turned toward the street glare.
 
 “Door’s latched open upstairs,” was all Harper said.
 
@@ -575,7 +576,7 @@ Down in the valley a church bell struck twelve slow iron strokes. When the twelf
 
 Old Squire Wiseman cleared his throat once. “We had a deputy collector up from Statesville two summers back, Mister Parrish. Took chicken dinner at the boardinghouse, rode three miles out Cane Creek, and went back down the mountain before frost.”
 
-“Congress altered the service two Augusts ago, Squire,” Parrish said. “The old district supervisors were abolished in seventy-six. Agents in my corps answer to no county party committee, and I do not touch one cent of public money across this table. All tax receipts pass by draft or stamp through Collector Mott’s office at Statesville. Every moiety and informer’s share was repealed six summers back. Ten seizures in Mitchell County or none between today and grass adds not a dime to my salary.”
+“Congress altered the service two Augusts ago, Squire,” Parrish said. “Agents in my corps answer to no county party committee. Tax receipts pass through Collector Mott’s office at Statesville. Every moiety and informer’s share was repealed six summers back. Ten seizures in Mitchell County or none between today and grass adds not a dime to my salary.”
 
 He drew the upper white paper slip half an inch further from the sheep-bound volume without opening the board.
 
@@ -647,7 +648,7 @@ Parrish looked six inches left to Harper. “And down at the turnpike forks abov
 
 Nobody in the half-circle answered him. Squire Wiseman studied the brick courthouse cornice across the street. The Grassy Creek magistrate pared a thumbnail with a shut pocketknife.
 
-Parrish pressed a strip of white blotter once over his two lines, closed the canvas book, and stood erect.
+Parrish pressed a strip of white blotter over his two lines, closed the canvas book, and stood erect.
 
 “I am obliged to you for riding twenty-two miles in October frost, gentlemen,” he said. “This room stands open every Tuesday and Thursday until spring whenever a landowner cares to read how the statute touches an adjoining line or an unpaid mortgage before trouble begins. Any man who climbs that stair on his own boots speaks with me alone, and no clerk sits behind the door.”
 
@@ -719,7 +720,7 @@ Down in the drained wheel pit Joshua braced one boot against the wet stone wall.
 
 He stepped back on the slick plank. With his boot heel he knocked the oak scotch out.
 
-Slowly the twelve-foot wheel crept half a bucket downward toward the iron patch, pulled heavy by the bolted iron strap, then stopped still. Joshua reached into his apron pocket, drew out a strip of hammered lead saved from old tea-chest lining, and tacked it beneath the opposite bucket rim with three short clout nails. He tested the rim with two fingers. The big wheel held still on its center. He took the cow horn of warm mutton tallow from the wall chink and greased the iron axle neck.
+Slowly the twelve-foot wheel crept half a bucket downward toward the iron patch, pulled heavy by the bolted iron strap, then stopped. Joshua reached into his apron pocket, drew out a strip of hammered lead saved from old tea-chest lining, and tacked it beneath the opposite bucket rim with three short clout nails. He tested the rim with two fingers. The big wheel held still on its center. He took the cow horn of warm mutton tallow from the wall chink and greased the iron axle neck.
 
 Alone beneath the dripping buckets, he counted days against meal.
 
@@ -735,7 +736,7 @@ He crossed the dim mill floor without waking a board. Sunlight struck him on the
 
 Halfway down the bench grade, abreast of the scarred boundary oak and the granite cornerstone, sat William Parrish on his bay gelding.
 
-Nobody rode behind him. No deputy waited in the laurel toward the turnpike. Parrish wore a heavy dark riding coat buttoned to his chin against the ridge wind, gray wool trousers strapped snug under his boot arches, and brown leather gloves creased at the knuckles. All four of the gelding’s iron shoes stood planted two inches uphill of the granite post on Joshua’s side of the line.
+Nobody rode behind him. Joshua saw no deputy in the laurel toward the turnpike. Parrish wore a heavy dark riding coat buttoned to his chin against the ridge wind, gray wool trousers strapped snug under his boot arches, and brown leather gloves creased at the knuckles. All four of the gelding’s iron shoes stood planted two inches uphill of the granite post on Joshua’s side of the line.
 
 Parrish did not look up toward the millpond. Both gloved hands rested quiet on the pommel while he sighted straight down the unfenced cart ruts and the split-chestnut water trough carrying Joshua’s tailrace across the unmarked grass to Margaret’s lower log barn forty paces below her kitchen porch.
 
@@ -858,7 +859,7 @@ Half showing beneath the receipt lay a stitched double leaf of coarse blue-lined
 
 Under the stitched foolscap leaf, rubbed soft as dressed buckskin along its three folds, lay a stiff oblong of heavy government rag paper headed by a spread-winged eagle dimmed brown with age. It had been signed at Knoxville, Tennessee, in August eighteen sixty-five: a United States Army discharge. Folded inward so neither troop letter nor regiment showed upward in the light, the paper rested with its lower edge even against last November’s mortgage receipt.
 
-For half a minute no sound moved in the shut room save a dry oak leaf sliding across the roof shakes overhead and the small brass pendulum swinging behind the glass door on the mantel.
+An oak leaf slid across the roof shakes. Joshua put his hand on the edge of the drawer, then took it away. The small brass pendulum swung behind the glass door on the mantel.
 
 Lifting none of them from its place, Joshua laid the gray flannel smooth over all three papers. He swept the thirty-six half-dollars, the four quarters, and the five-dollar greenback back into the oilskin pouch, knotted the leather string tight, and set the pouch on the flannel before locking the walnut drawer.
 
@@ -874,7 +875,7 @@ Joshua halted two paces uphill of the granite post on his own turf.
 
 Saturday work went brisk in the raw wind round Margaret’s lower barn. Caleb had thrown off his wool roundabout and stood in rolled shirtsleeves at the chopping block, swinging a five-pound poll axe into seasoned chestnut bolts from the shoulder. His broad wrists dropped on the helve without hurry, splitting every bolt through the heart at a single blow.
 
-Twenty feet lower, right beside the split-chestnut trough where Joshua’s cold tailrace splashed into the spring branch, Jacob knelt over an eighty-gallon mash barrel laid on its side. He poured a steaming bucket of scalding kettle water through the bunghole, drove a wooden plug snug with his palm, and rolled the heavy oak staves hard back and forth over two peeled skids to sweeten the sour meal crust inside. Beside the skids stood a covered half-bushel of kiln-dried sprouted corn malt and a gourd of winter rye meal to cap the next set of mash. Over by the corncrib corner Matthew sat hunched on an upturned half-bushel tub beside the bay mule, scraping dried red turnpike clay off the welts of his brogans with an old case knife.
+Twenty feet lower, right beside the split-chestnut trough where Joshua’s cold tailrace splashed into the spring branch, Jacob knelt over an eighty-gallon mash barrel laid on its side. He poured a bucket of scalding kettle water through the bunghole, drove a wooden plug snug with his palm, and rolled the heavy oak staves hard back and forth over two peeled skids to sweeten the sour meal crust inside. Beside the skids stood a covered half-bushel of kiln-dried sprouted corn malt and a gourd of winter rye meal to cap the next set of mash. Over by the corncrib corner Matthew sat hunched on an upturned half-bushel tub beside the bay mule, scraping dried red turnpike clay off the welts of his brogans with an old case knife.
 
 Jacob straightened from the barrel and wiped wet ash off his wrist. “Fetch me that long white-oak scraper off the sill, Son, before this water chills.”
 
@@ -930,7 +931,7 @@ Jacob’s mallet stopped on the hoop edge. He looked up.
 
 “He looked at my cart ruts crossing the stone,” Joshua said. “He looked at those four locust stakes Caleb and I drove in August, and my ditch water running down your trough. And he counted the steps between Margaret’s kitchen porch and this sill.”
 
-Jacob stood up slowly from the barrel, brushing white-oak curls off his knees. “Margaret’s forty acres don’t owe Hoss Tyler a copper cent. Father’s old Watauga grant came down clear through her people, and her Mitchell deed sits in the cedar box in her own name.”
+Jacob stood slowly from the barrel, brushing white-oak curls off his knees. “Margaret’s forty acres don’t owe Hoss Tyler a copper cent. Father’s old Watauga grant came down clear through her people, and her Mitchell deed sits in the cedar box in her own name.”
 
 “Parrish says they can claim the ground the still stands on,” Joshua said, “and any ground connected with it.”
 
@@ -940,7 +941,7 @@ Jacob let out a short, rough breath through his nose. Turning to the wall bench,
 
 Jacob frowned. “Why not?”
 
-“A collector wants clear title to the ground where the still stands, or a writing from the owner and any man with a lien putting the United States first,” Joshua said. “They could call my ditch part of it. Go ask Hoss Tyler to put the United States ahead of his four hundred dollars so you can boil corn. And even if Hoss signed it, section twelve forbids a still in a shed or yard connected with a dwelling house. They could put you in jail for it.”
+“The collector wants the land clear, or a writing from the owner and every man with a lien putting the United States first,” Joshua said. “Go ask Hoss to put the government ahead of his four hundred dollars. And this barn stands too close to the house for their rules.”
 
 Silence held under the low oak rafters. Outside, sleet ticked faster on the stacked firewood.
 
@@ -1032,7 +1033,7 @@ Jacob turned to the circle of wet coats. “Winter’s locking down. Move copper
 
 Old Amos Councill tapped his sourwood stick once on the plank. “Sarah’s boy Lish splits locust fence pins up on Beech Knob four days the week anyhow. Boy’s fifteen and sharp-eyed as a hawk. Half a bushel of white meal a week keeps his mother’s skillet greased through February.”
 
-“Half a bushel out of Sugar Hollow and Little Elk turn about,” Rafe Winters said. “And from tonight till April court sits, no man asks whose mule carried coarse chop home, and no man knows whose sled went down the junction road after dark. What a man doesn’t know, a man can’t swear to at Statesville.”
+“Half a bushel out of Sugar Hollow and Little Elk turn about,” Rafe Winters said. “And from tonight till April court sits, no man asks whose mule carried coarse chop home or whose sled went down the junction road after dark. What a man doesn’t know, a man can’t swear to at Statesville.”
 
 Low nods went round the lantern ring. Men shifted weight, ready to reach for the door latch.
 
@@ -1108,7 +1109,7 @@ High on that south granite shelf a man stood level with the crow-tops of the che
 
 Old Amos Councill’s grandson from North Fork had grown three inches since corn-shucking without putting an ounce of tallow on his ribs. He wore his dead father’s cut-down homespun jeans coat buttoned to the throat with horn disks. Two inches of chapped red wrist stuck bare out the short sleeves above split yarn mittens. Between his knees stood an iron splitting froe and an oak club. Forty fresh-riven locust fence pins lay stacked beside his boot. Around his thin neck on waxed hemp twine hung a hollowed six-inch bone from a wild gobbler’s wing, scraped smooth at the lip.
 
-Lish did not lift the bone to his mouth when the claybank mare rounded the laurel bend. He stood up off the log. Setting his froe quiet against the bark, he pointed one mittened finger straight down through the bare winter oaks toward the crossroads store.
+Lish did not lift the bone to his mouth when the claybank mare rounded the laurel bend. He rose from the log. Setting his froe quiet against the bark, he pointed one mittened finger straight down through the bare winter oaks toward the crossroads store.
 
 Joshua halted the mare at the foot of the shelf. Down at Hoss Tyler’s hitch rail stood four strange beasts in the thin ten o’clock sun: a tall clean-limbed bay gelding at the post end, two rough-coated livery mares, and a short-coupled government pack mule carrying a battered green bundle across its saddletree.
 
@@ -1156,7 +1157,7 @@ At the counter Kerr drew eight inches of clear whiskey out of the brown jug with
 
 The weighted bulb sank. Twice it bobbed, then settled dead still in the clear liquor.
 
-Bending at the waist, Kerr sighted level with the surface ring. He opened a thumb-worn red leather table book at his elbow.
+Kerr sighted level with the surface ring, then opened a thumb-worn red leather table book.
 
 “Fifty-six degrees, Mister Parrish,” Kerr said in the dry, even voice of a man who measured fifty casks a week down at the Statesville warehouses. “The table gives one hundred and four proof. Vessel holds three wine gallons even. Three and twelve-hundredths proof gallons, unstamped.”
 
@@ -1184,7 +1185,7 @@ Parrish showed neither heat nor surprise. Reaching inside the breast of his dark
 
 “Mister Kerr will take the jug to Bakersville,” Parrish said calmly. “As to how spirits move across this counter without coin, I applied to the collector. He has sent a summons for you to produce the books.”
 
-Over by the meal bin Joshua’s hands stopped still on the hemp sack tie.
+Over by the meal bin Joshua’s hands stopped on the hemp sack tie.
 
 Tyler’s gray brows drew together behind his steel rims. One thick veined hand moved six inches sideways, his palm coming down heavy upon the rubbed leather spine of his current day book.
 
@@ -1256,7 +1257,7 @@ Matthew had not gone inside the store. All three cased muskrat pelts hung tied b
 
 Joshua untied the claybank mare’s halter from the rail and swung up into the cold leather. Looking down at the boy’s bent wool cap beside the bay mule’s shoulder, he asked, “You riding up to your mother’s supper?”
 
-Matthew did not look up from the frayed girth buckle under his thumb. Slowly he set his split brogan into the iron stirrup, pulled himself onto the bay mule, and turned its head behind Joshua’s mare without speaking a single word the whole two miles up the dark hollow.
+Matthew did not look up from the frayed girth buckle under his thumb. Slowly he set his split brogan into the iron stirrup, pulled himself onto the bay mule, and turned its head behind Joshua’s mare without speaking the whole two miles up the dark hollow.
 
 <a id="chapter-7"></a>
 
@@ -1284,7 +1285,7 @@ Matthew pulled an oiled wool rag from his coat pocket and rubbed both boot toes 
 
 “Seven weeks till April court,” Joshua said. He banked his small hearth coal under wood ash. “Your father and Caleb splitting rails up Beech Creek tomorrow?”
 
-Matthew stood up off the sill and brushed his trouser knees. Out at the hitch post stood his young bay mule under its worn leather saddle, mud dried red to the fetlocks.
+Matthew rose from the sill and brushed his trouser knees. Out at the hitch post stood his young bay mule under its worn leather saddle, mud dried red to the fetlocks.
 
 “Caleb’s riding up Beech Creek an hour before light,” Matthew said. He kept his eyes on the girth strap while drawing the buckle one hole tighter. “Two of Father’s yearling heifers broke fence above Dugger’s gap during the rain. Father’s staying round the house till noon to wedge axe helves.”
 
@@ -1348,7 +1349,7 @@ Tied short on a double hitch to a low cedar post behind Tyler’s corncrib, squa
 
 Cold night fog stood thick as tallow beads across the empty leather saddle seat. Both iron stirrups hung crossed over the wooden horn. When the claybank mare blew softly through her nostrils, the bay mule turned its ears once and shivered under frost-damped hair.
 
-Joshua let go his mare’s strap. He stepped through the wet burdock and ran one bare thumb down the bay mule’s off forehoof. Every iron nail clinch sat tight and cold. That mule had stood tied behind Tyler’s crib long before midnight.
+Joshua let go his mare’s strap. He stepped through the wet burdock and ran one bare thumb down the bay mule’s off forehoof. Every iron nail clinch sat tight and cold. Joshua guessed the mule had stood tied behind Tyler’s crib long before midnight.
 
 Joshua led his mare to the wide rear plank door of the scale room. Twice he rapped with his knuckles.
 
@@ -1356,7 +1357,7 @@ Heavy iron bolts slid back inside. Hoss Tyler pulled the rear door half open, ho
 
 “Early on the mud, Joshua,” Tyler said in his ordinary flat voice. He stepped back to clear the hanging iron scale beam. “Set them on the low skid. Forge team’s running late in this fog.”
 
-Joshua untied the rawhide pack rope. He eased the first bag of bolted flour off onto his shoulder and set it upright on the pine scale board. Bringing in the second bag, he pulled the rear crib door nearly shut against the wet draft. No lamp burned in the windowless scale room. Only one thin bar of yellow light fell across the bins through the narrow countinghouse doorway and the two-foot tally hatch behind Tyler’s walnut desk.
+Joshua untied the rawhide pack rope. He eased the first bag of bolted flour off onto his shoulder and set it upright on the pine scale board. Bringing in the second bag, he pulled the rear crib door nearly shut against the wet draft. No lamp burned in the windowless scale room. A partition separated it from the store; a narrow doorway and a two-foot tally hatch opened through the wall behind Tyler’s desk. Light from the countinghouse fell across the bins.
 
 “Matthew inside, Hoss?” Joshua asked, brushing white flour off his sleeve. “His bay mule’s tied cold behind your corncrib.”
 
@@ -1368,7 +1369,7 @@ Out on the front turnpike gravel, shod horses crunched muffled out of the fog an
 
 Hoss Tyler unhooked his tin lantern, stepped through the narrow partition doorway behind his slant-top walnut desk, and turned up his brass counter lamp. Behind his broad wool back the plank partition door stood six inches ajar beside the open tally hatch.
 
-Joshua halted dead in the unlit scale room, his palm on the cold pine rim of the flour chest six feet behind Tyler’s elbow. Through the shadowed tally hatch he had a narrow slant across the counter lamp toward both doors, while the unlit bins behind the desk hid him in black shadow.
+Joshua halted dead in the unlit scale room, his palm on the cold pine rim of the flour chest six feet behind Tyler’s elbow. Through the tally hatch he could see across the counter to the store’s front and side doors. The unlit scale room behind the desk hid him from them.
 
 ---
 
@@ -1444,7 +1445,7 @@ Matthew’s thumbs stopped dead on his cap brim. All color drained out of his yo
 
 “I heard what you asked, and two parts of it stand kept to the letter,” Parrish answered in that same unhurried, courteous tone. “After the Statesville sitting closes in April, I shall forward a voucher to Washington recommending such discretionary allowance as the commissioner and the secretary approve. Leave a post-office direction with the postmaster at Johnson City when you cross the state line, so the Treasury order reaches you.”
 
-Matthew stood rigid beside the salt barrels. The silver lay in Tyler’s till; Parrish had given him no paper.
+Matthew stood rigid beside the salt barrels. His debt was cleared, and Parrish had said he would forward a voucher recommending an allowance after court. But Matthew had asked for a place to show when he reached Johnson City, and Parrish had given him no paper.
 
 ---
 
@@ -1456,7 +1457,7 @@ Pulling the front door wide into the rolling white fog, Parrish stepped out onto
 
 Saddle leather creaked at the rail. Iron shoes wheeled north off the store gravel toward the unseen horsemen already waiting up the road by Harper’s meadow.
 
-Inside the front storehouse Matthew had not stirred one inch from the salt barrels. Head bent low over his crushed wool cap, the boy stared straight down at the bare oak spot beside the inkwell where nineteen dollars and forty cents had lain three minutes ago.
+Inside the front storehouse Matthew had not stirred from the salt barrels. Head bent low over his crushed wool cap, the boy stared straight down at the bare oak spot beside the inkwell where nineteen dollars and forty cents had lain three minutes ago.
 
 Behind the walnut desk Hoss Tyler turned slowly toward the dim countinghouse doorway. Across six feet of shadow the old storekeeper’s steady eyes met Joshua’s.
 
@@ -1524,7 +1525,7 @@ Down at the shallow creek ford, iron horseshoes splashed loud through unseen wat
 
 ---
 
-Margaret stepped to the half-open kitchen doorway as six horses and a pack animal rode out of the fog into her yard.
+Margaret stepped to the half-open kitchen doorway as six horses and a pack animal came out of the fog into her yard.
 
 In front on a tall bay gelding rode a neat-bearded man in a dark cape. Close at his stirrup came a broad-shouldered deputy United States marshal in a belted frieze overcoat with a black oilcloth parcel strapped tight behind his saddle. Behind them rode a gray-whiskered gentleman carrying a brass-cornered case. Last came two older Bakersville freeholders holding a ruled pine tally board and one younger hired deputy cradling a blued lever carbine across his thigh.
 
@@ -1534,7 +1535,7 @@ Up the slate path from the springhouse walked Jacob.
 
 In his left hand Jacob carried the brimming cedar pail of spring water. In his right he held Margaret’s clean ash butter paddle. Six strange horses blocked his yard between chopping block and gate. Jacob did not check his stride. Not a drop spilled over his boot. Walking straight to the lower porch bench, he set the full pail level on the oak plank, laid the butter paddle dry across the rim, and wiped both damp palms down his jeans trousers.
 
-Forty paces below the bank his barn stood cold and empty. Under his boots lay forty acres carrying no Brennan man’s name on the tax roll. Jacob turned square toward the bay gelding. Both hands hung open at his sides.
+Forty paces below the bank the barn stood cold, with no one at the door. Under his boots lay forty acres carrying no Brennan man’s name on the tax roll. Jacob turned square toward the bay gelding. Both hands hung open at his sides.
 
 Margaret stepped onto the edge of her kitchen porch. Both flour-dry hands folded over the brass key at her waist.
 
@@ -1620,7 +1621,7 @@ Before Jacob spoke again, heavy oak sled runners grated slow in the bend. An iro
 
 Through the open yard gate walked William Harper, bareheaded in the cold mist, leading his yoke of big red steers by the horn rope. Close beside the low oak tailboard walked Harper’s eldest son, Luke, steadying a rough hemp sacking sheet against the pitch of the ruts. Ten paces behind the sled rode another young hired deputy in mud-splashed boots. White as lard around the mouth, the man sat stiff in his saddle with his blued carbine across his pommel and the broken neck ring of a two-gallon gray stoneware jug dangling on rawhide from his horn.
 
-Harper halted his steers in the middle of Margaret’s yard. He did not glance at Parrish or the deputy marshal. Walking back to the sled, Harper took the upper corner of the hemp sacking. Both weathered hands folded the coarse cloth back from the boy’s face.
+Harper halted his steers in the middle of Margaret’s yard. He did not glance at Parrish or the deputy marshal. Walking back to the sled, Harper took the upper corner of the hemp sacking. His weathered hands folded the coarse cloth back from the boy’s face.
 
 Lying on his side in dry oat straw was fifteen-year-old Lish Councill.
 
@@ -1634,7 +1635,7 @@ She turned back into her kitchen and crossed to the walnut press. Pulling open t
 
 Carefully she drew the rough hemp sacking away from Lish Councill’s cold frame. Once she shook out the white sheet from crown to boot heel. She tucked the hem smooth beneath the boy’s bound chin and folded both sides firm under his thin shoulders so neither fog-damp nor coarse sacking would touch widow Sarah Councill’s child before his mother washed him up North Fork Hollow.
 
-William Parrish walked slowly across the yard to the sled tailboard. Removing his slouch hat completely, he held it down against his wet cape.
+William Parrish walked slowly across the yard to the sled tailboard. Removing his slouch hat, he held it down against his wet cape.
 
 “Behind your lower barn, Mister Harper?” Parrish asked.
 
@@ -1642,7 +1643,7 @@ William Harper kept both hands on the oak standard of his sled, looking straight
 
 Back on his horse by the gate, the young deputy wet his lips. “Fog hung thick as sheep’s wool, Mister Parrish,” the man muttered huskily. “Looked like a grown man running for cover.”
 
-Parrish did not look round at the horseman. He drew a narrow black-leather memorandum book from his coat breast and rested it open on the oak tailboard, four feet from where Margaret rose upright with wet red clay soaking both knees of her apron. Uncapping a brass lead pencil, Parrish stood bareheaded at the sled tail and wrote in his small, upright hand where every word lay plain under her eyes before he shut the cover:
+Parrish’s pencil caught against the lining of his coat pocket. He freed it without looking round at the horseman, then drew out a narrow black-leather memorandum book. He rested it open on the oak tailboard, four feet from where Margaret rose with wet red clay soaking both knees of her apron. Uncapping a brass lead pencil, Parrish stood bareheaded at the sled tail and wrote in his small, upright hand where every word lay plain under her eyes before he shut the cover:
 
 “Fourth of March—one eighty-gallon copper still and six mash tubs seized at Brennan barn; one prisoner bound over; one boy, killed running at junction barn.”
 
@@ -1742,6 +1743,8 @@ Margaret looked at the money. “If they don’t call Jacob on Monday?”
 
 “Then we’ll need more than this.”
 
+Joshua had counted the money twice before he left the mill. It had seemed more in his hand there, when he was not looking at the road it had to cover.
+
 She drew her two dollars back, less the half she had set aside, and wrapped the coins in a corner of her handkerchief while Joshua gathered his own into the sacking. The half-dollar stayed on the table.
 
 Caleb came in from the shed with a currycomb and an empty water pail. He set the pail beside the hearth, and Margaret gave him the half-dollar.
@@ -1834,9 +1837,9 @@ The clerk set the government’s paper to one side. “You can leave a statement
 
 He slid a blank sheet toward her and placed his pen beside it. Joshua put his hand to the sacking of coins inside his coat, then let his hand fall. Margaret folded the old deed along its creases before she touched the pen. She set both deeds on the oilskin within reach of her left hand.
 
-The clerk moved the inkwell nearer the window. Margaret dipped the pen and wrote in short, upright strokes. Joshua stood at her shoulder, his hand near the corner of the sheet. She wrote that she claimed the forty acres on Elk Cove Creek named by the United States and asked to answer what had been brought against them. Below that she signed her name.
+The clerk moved the inkwell nearer the window. Margaret dipped the pen and wrote in short, upright strokes. Joshua stood at her shoulder, his hand near the corner of the sheet. She wrote that she claimed the forty acres on Elk Cove Creek named by the United States and asked to answer the claim against her land. Below that she signed her name.
 
-On the last letter the nib caught in the paper. She lifted it, and a small bead of ink remained at the foot of her name. The clerk handed her a piece of blotting paper, and she laid it over the wet line, pressed it with the side of her finger, and lifted it by one corner.
+On the last letter the nib caught in the paper. She lifted the pen, and a small bead of ink remained at the foot of her name. The clerk handed her a piece of blotting paper, and she laid it over the wet line, pressed it with the side of her finger, and lifted it by one corner.
 
 “Will you put it with the land papers?” she asked.
 
@@ -1910,6 +1913,8 @@ Jacob’s thumb moved over the cuff again. “Is Caleb using him?”
 
 Jacob turned to Joshua. “If you find Matthew, tell him to come home. There’s work for him there.”
 
+Joshua had heard Matthew give Parrish the day. Jacob was offering the boy work at home, and Joshua could not tell him where to find him.
+
 “I’ll tell him,” Joshua said.
 
 A man at the table called Jacob’s name. The deputy stepped away from the bench. Jacob took Margaret’s hand for a moment, the shirt held between his arm and his coat, then followed the deputy toward the front of the room.
@@ -1972,11 +1977,15 @@ Jacob’s lawyer asked whether Tyler had seen either of them make the whiskey.
 
 “There was no fire,” Jacob’s lawyer said to the jurors. “Nobody has told you he saw my client make that whiskey.”
 
+Joshua had held on to Kerr’s answer about the cold fire. Now Tyler’s book lay open beside it, and the jurors had heard what Jacob brought to the store. He watched them instead of looking at his brother.
+
 The lawyer for the United States laid his hand on the open book. “He brought it to Tyler. You have that and the still in the barn.”
 
 Afterward the jurors left the room, and Margaret kept her hands around the strap of her bag while people moved past them and the seats emptied and filled again. At the front, Jacob had set the shirt on the table. He picked at a loose end of thread on his coat, wound it twice around his finger, and broke it off.
 
 When the jurors came back, their verdict was guilty. The sentence was two years and a fine.
+
+Joshua had known the court could send Jacob away. He had reckoned on the cost of the road and the days away from the mill; he had not found a way to reckon those two years.
 
 Joshua put his hand inside his coat. The coins lay in their sacking where he had tied them that morning. Margaret had risen. Jacob stood at the front with the shirt under his arm. He looked toward her, and she lifted her hand. The deputy led him through the door by which he had entered.
 
@@ -2058,7 +2067,7 @@ At the mill he untied the sacking of money and poured what remained onto the des
 
 ---
 
-On Saturday morning Caleb came up the mill path with Rafe Winters and Boone Pritchard. A mule followed on a rope, two sacks of corn balanced across its back. Caleb led it through the door yard and stopped beside the scale.
+On Saturday morning Caleb came up the mill path with Rafe Winters and Boone Pritchard. A mule followed on a rope, two sacks of corn balanced across its back. Caleb led the mule through the door yard and stopped beside the scale.
 
 “Yours?” Joshua asked him.
 
@@ -2111,6 +2120,8 @@ Caleb and Boone lifted the sacks across the pack saddle. Rafe drew the lashings 
 Caleb took the rope. Rafe walked on one side of the mule and Boone on the other, holding the sacks clear of the rails. At the bend the three men stopped and changed places to let a woman with a basket come through; she held it above the mule’s load until they had passed, then went on toward the mill. The branches closed over the road behind them.
 
 Joshua went back to the mill and opened the first of his own sacks. He had set it beside the hopper before leaving for Statesville. He shook it once to loosen the corn at the bottom, then rolled the mouth down and waited for the pond.
+
+The same stones had ground Jacob’s corn. Joshua had opened the gate for these men knowing where the chop would go. He could not bring Jacob home by keeping the water shut.
 
 ---
 
@@ -2192,7 +2203,7 @@ The woman tied the white sack and braced her shoulder under it while Joshua lift
 
 Caleb wound the rope over his arm. “Boone’s wife has her nephew watching the turnpike. If he sees the revenue, she’ll send word up.” He followed the cousin down the path.
 
-Before supper the woman came past the mill again with a covered pan in the crook of her arm, walking toward the ridge. In the morning Caleb led a mule up and lashed the brown sack across its back.
+Before supper the woman came past with a covered pan, walking toward the ridge. Caleb collected the brown sack the next morning.
 
 ---
 
@@ -2272,6 +2283,8 @@ Caleb went to the ruts and looked uphill. Brown water still ran across the track
 
 “Your yard’s open to the road.” Harper dropped the wet cloth onto the barn floor. “They shot that boy behind my barn. You know where he fell.”
 
+Joshua remembered the weight of Lish under the sheet on the sled. He had held the boy’s shoulder steady all the way up North Fork, and now he had helped bring whiskey back to Harper’s barn.
+
 Rafe lowered the stick he had been holding. The cattle came around the bend, their hooves slipping in the new mud, and Harper waited for the man leading them to pass the yard before he spoke again.
 
 Joshua went inside and knelt beside the loose board. The space below the floor was dry. He slid the straw to one side with his hand; there was room for the kegs between the stone piers.
@@ -2300,13 +2313,15 @@ After she left, Joshua set the pouch on the counter. He took out the two notes, 
 
 “That’s what I have.”
 
+Joshua had counted on paying the whole of it. Six dollars left unpaid would still be there when the next interest came due.
+
 Hoss drew a sheet of ruled paper from beneath the counter and laid it beside the money. At the top was Joshua’s name. He wrote the date and the sum received, then turned the sheet toward him. The principal stood at four hundred dollars; the year’s interest was twenty-four. Hoss put the six dollars still owing on the next line.
 
 “I’ll bring the rest,” Joshua said.
 
 Hoss folded the notes and put them with the coins in his cash drawer. “I’ll give you a receipt for this.”
 
-He wrote it on a narrow slip and sanded the ink. Joshua waited while he shook the sand back into its box, then brushed away a little that had caught in the crease and handed him the slip.
+He wrote it on a narrow slip and sanded the ink. Joshua waited while Hoss shook the sand back into its box, then brushed away a little that had caught in the crease and handed him the slip.
 
 Joshua folded it and put it in the empty pouch.
 
@@ -2460,6 +2475,8 @@ Gray had filled half a page. He set his pencil across it. “Would you sign that
 
 “I won’t sign it.”
 
+She had watched him copy, and she had made him change the word. Even so, once her name was on his page, she could not call it back.
+
 “I can read it to you.”
 
 “You can. I won’t sign it.”
@@ -2484,7 +2501,7 @@ Buchanan glanced through the window toward the barn. “Was that where your husb
 
 He looked down at Gray’s page, then handed him the drawing paper and put on his hat. “We’ll measure what we can see, then.”
 
-Outside, the chain had caught around a loose nail on the fence. Gray worked the link free. Buchanan led them back to the oak and stood with one boot beside the stake.
+Outside, Buchanan led them back to the oak and stood with one boot beside the stake.
 
 Margaret showed them the gap in the lower fence where the old path ran; the fence had been moved in her father’s time, after the creek took a piece of the bank. The stump was above the spring, where the ground lifted under a stand of small hickories. She walked there ahead of them, parting the dry stems with her skirt.
 
@@ -2496,15 +2513,13 @@ Gray knelt beside him and laid his hand across the shelf. “That’s a good whi
 
 “It was before the fence went up where it is now.”
 
-Buchanan set a second stake near the stump and sent Gray down to the oak with one end of the chain. He carried the other toward the stump until the links ran out, then sighted along them toward the stake. A twist of dead grass caught between two rings; Gray came forward to free it, then returned to the oak and pulled the chain taut again.
-
-Buchanan put a thin iron pin in the earth at his end. Gray walked up to it with the chain behind him and held his end ring against the pin. Buchanan carried the links toward the stump, laying down only as much chain as reached it, and counted the links while the rest lay coiled at his feet. Gray wrote the number in his book.
+Buchanan set a second stake near the stump. He and Gray measured from the oak in lengths of chain, setting an iron pin where the first length ended. Gray wrote the number in his book.
 
 They measured back toward the creek and went on along the fence. At one post Buchanan stopped to look at his description. Margaret waited while he compared it with Gray’s notes. When he asked her about the bend in the water, she pointed to the bank where the old roots showed.
 
 “That’s as far as I can tell you,” she said. “The bank has changed.”
 
-Gray marked the bend on his drawing and left a space beside it. Buchanan took a length of cord from his pocket and tied it to the stake at the stone. He held it against the near fence post while Gray marked the position, then untied it and wound it up again.
+Gray marked the bend on his drawing and left a space beside it. Buchanan used a length of cord to mark the near fence post against the stake at the stone.
 
 By the time they reached the yard, Buchanan’s cuffs were dark with damp, and gray mud had worked into the knees of Gray’s trousers where he had knelt at the spring. Margaret brought a dipper of water from the pail and set it on the porch rail. Each man drank, and Gray thanked her.
 
@@ -2524,13 +2539,13 @@ Three sacks of ears stood in the bin, and a smaller sack of shelled corn was alr
 
 The meal chest held enough for a few days. A cloth bag of beans hung from a peg, and two crocks of cabbage stood in the cool corner, their boards weighted with stones to keep the cabbage below the brine. She measured a little salt for dinner and shut the box again.
 
-Jacob’s tin cup stood bottom up on the shelf where she had set it on the day they took him. Dust showed along the rim. She wiped it with a dry cloth and set it beside the other cups.
+Jacob’s tin cup stood bottom up on the shelf where she had set it on the day they took him. Dust showed along the rim. She wiped it with a dry cloth and set it beside the other cups. She had left it apart without meaning to; there was room for it with the rest, though he was not there to use it.
 
 In the shed the mule nosed at her apron while she counted the hay, and she pushed his head aside. The two heifers had begun on the outer row. She drew the shed cloth over the loose end of the stack and weighted it with a piece of split oak.
 
 The seed ears hung by their husks from a pole above the shed door. She took down the lowest string and tested an ear with her thumbnail, turning it to look for dark or broken kernels. It was hard. She put it back and counted the others. The short, thin ears hung on a separate string for the mule.
 
-At the table she opened the stitched book and entered the corn, meal, beans, salt, hay, and seed in her own short marks. She left a space beside the sack she would take to Joshua and marked the toll that would come out of it.
+At the table she opened the stitched book and entered the corn, meal, beans, salt, hay, and seed in her own short marks. She left a space beside the sack she would take to Joshua and marked the toll that would come out of it. Farther back she wrote Buchanan’s name and the day he had come to measure. Beside it she put the oak, the stone, and the stump above the spring.
 
 On a page farther back she checked her account of the journey to Statesville. Of the two dollars she had set aside in April, she had left Caleb half a dollar, spent a dollar and fifteen cents, and brought home a quarter and a dime. She took the two coins from the tin and laid them beside the book. If word came from the land case, she would need them for another journey. She put both back.
 
@@ -2624,7 +2639,7 @@ The ink had spread into a rough place in the paper under the word *well*. Matthe
 
 She read it again, then turned the page over. The back was blank. She examined the cover for a return direction. There was none, only the town in the postal mark.
 
-For eight months she had asked at the store and sent Caleb to ask when he passed. She had kept Matthew’s spare shirt in the press and used his mule for the plowing. Now there were his words in her hand.
+For eight months she had asked at the store and sent Caleb to ask when he passed. She had kept Matthew’s spare shirt in the press and used his mule for the plowing. Now there were his words in her hand. He was alive and working. She read the first sentence once more before she let herself look at the empty space again.
 
 She drew a scrap from beneath her book and dipped her quill. *Your father was tried in April,* she wrote. She held the nib above the words, then set the quill down. She slid the scrap back beneath the book.
 
@@ -2764,7 +2779,7 @@ He had stood in Tyler’s dark scale room that March morning with one hand on th
 
 Joshua had left by the back and taken the steep trace, riding above Harper’s place through the laurel. A man had called out below him and a gun had fired. By the time he reached Margaret’s yard, Jacob was in irons. He had not seen the boy who was shot until Harper brought him on the sled.
 
-The wheel turned steadily. Joshua went to the hopper and poured in the corn he had left there, lifting the sack a little at a time so the kernels did not spill over the rim.
+The wheel turned steadily. Joshua went to the hopper and poured in corn from the sack, lifting it a little at a time so the kernels did not spill over the rim.
 
 ---
 
@@ -2844,6 +2859,8 @@ Joshua went back inside and lifted the tally board from its nail behind the door
 
 He set the board against the window frame, facing the last light. Caleb stood close beside him as Joshua wrote *Matthew* in the clear space below the weights.
 
+He had kept the name from Jacob in the yard and from Margaret on the road to Statesville. Tom Burleson had done nothing, and men were on their way to his door. Joshua could not keep the name to himself and leave them there.
+
 Caleb steadied the board with one hand while he read the name. Joshua laid the chalk on the window frame and took the rag from the sill. He rubbed the letters out, pressing the rag into the grain until no writing remained; then he hung the board back on its nail.
 
 “Where were you?” Caleb asked.
@@ -2884,7 +2901,7 @@ Caleb held the door frame. “You’ve known since then.”
 
 “Nothing.”
 
-Caleb took his hand off the frame. “You went all the way to Statesville with her. You sat there with us.”
+Caleb took his hand off the frame. “You went all the way to Statesville with her. You sat there beside her.”
 
 Joshua picked up the chalk from the window frame and set it on the shelf. Caleb moved aside to let him pass.
 
@@ -3036,6 +3053,8 @@ Tom kept his hand on the door. “You knew it before yesterday?”
 
 “You knew I hadn’t done it.” Tom drew the door nearly shut behind him. “He’ll come for his sack.”
 
+Joshua had thought keeping Matthew’s name quiet might keep the boy safe. Tom’s father had brought a gun to his own door because the name was still hidden.
+
 Joshua let the gate close. On the path below the field, Caleb was asking Boone whether he could get away for a few days. Boone said he could if his brother tended the stock. Rafe walked beside them, tapping the stick against the hard places in the road.
 
 ---
@@ -3102,6 +3121,8 @@ Caleb looked at the three men in the yard. Boone was mounting again. Larkin’s 
 
 Joshua took his bridle from the peg and went to the mare.
 
+Harper was expecting him at the barn. Joshua could go down there now and keep his word, or ride with Caleb and the men who meant to find Matthew.
+
 <a id="chapter-13"></a>
 
 ## Chapter 13: Johnson City
@@ -3110,7 +3131,7 @@ Joshua put the bit into the mare’s mouth and drew the crownpiece over her ears
 
 Joshua took a small sack of corn from the mill and divided it between two bags. The rope Harper had left for the kegs hung on its peg; he took it down and used it to tie the bags behind the saddle with his blanket. He shut the headgate and waited for the wheel to stop, then lifted the shutter so Elihu Burleson would have light to carry his meal out from beside the door.
 
-The three men had waited in the road. Boone held his horse broadside to the bank while Larkin shortened a stirrup on his dark mule. Rafe sat with his stick under the saddle strap.
+The three men waited in the road. Boone held his horse broadside to the bank while Larkin shortened a stirrup on his dark mule. Rafe sat with his stick under the saddle strap.
 
 “Is that for the road?” Joshua asked him.
 
@@ -3306,6 +3327,8 @@ The yard man shouted. He and the worker stood by the wagon, the board between th
 
 Caleb struck Matthew while he was down. Matthew turned onto his side and covered his head. Rafe kept hold of his coat. Caleb swung again, and the stick landed across Matthew’s right side.
 
+Joshua had ridden all this way because he feared what they might do. Matthew was on the ground before he got hold of the stick.
+
 Joshua seized it before Caleb could lift it. They pulled against each other, the bark turning under Joshua’s hand. Caleb let go, and Joshua threw the stick over the fence into the weeds.
 
 Caleb had Matthew’s coat twisted in his fist. Joshua caught Caleb’s arm and pulled it back. Caleb tried to wrench free. Larkin took hold of him from the other side, and together they got him away from Matthew.
@@ -3414,6 +3437,8 @@ Matthew drank and set the cup down. A little water remained on his lip; he wiped
 
 “She’s been using him.”
 
+Joshua had seen the boy reach for the mule at the gate. He had brought Matthew’s brother to him on its back, and now the boy was offering it again for Margaret’s work.
+
 Matthew looked toward the window. “I owe for this room.”
 
 “The man who keeps the yard is seeing to it for now.”
@@ -3454,7 +3479,7 @@ The trees opened above the meadow. Forty paces short of Harper’s gate, Joshua 
 
 Margaret was at Harper’s doorway. A bundle of cloth lay on the bench beside her.
 
-At the barn a man lifted his foot from the stirrup and dropped to the ground. Another tied his horse to the fence. Joshua turned the mare down the lane.
+At the barn a man lifted his foot from the stirrup and dropped to the ground. Another tied his horse to the fence. Joshua had meant to be there that morning with the mare and the rope. He turned her down the lane.
 
 <a id="chapter-14"></a>
 
@@ -3481,6 +3506,8 @@ Margaret stood beside the mare. “Can he write?”
 “What happened to the other?”
 
 Caleb undid the girth of the bay’s saddle and fastened it again, leaving the buckle one hole looser. “I broke his arm.”
+
+Joshua had seen the stick come down and had not stopped the first blow, or the next. He watched Margaret beside her son, waiting for her to ask what he had done.
 
 Margaret moved to the mule’s head and lifted the sacking from under the strap, folding it over so the worn part of the cloth lay inside. Caleb took it from her and held it while she drew the buckle tight enough to keep the saddle from turning.
 
@@ -3526,7 +3553,7 @@ Harper held out his hand for the other paper, and Parrish opened it and gave it 
 
 “We’ve come to the barn.”
 
-A calf bawled from the south crib, and Thomas shifted the wooden shovel to his other hand and watched Harper raise the latch the man with the badge had set down. The deputy let Harper pass, and he pushed both doors wide before stepping back into the yard.
+A calf bawled from the south crib, and Thomas shifted the wooden shovel to his other hand and watched Harper raise the latch the man with the badge had set down. The deputy let Harper pass, and Harper pushed both doors wide before stepping back into the yard.
 
 “My cattle are in the north crib,” he said. “Thomas, lead them out. Nathan, take the mare.”
 
@@ -3586,7 +3613,7 @@ Parrish dropped the rein. “I told you to bring them out.”
 
 The second man took the bar. He struck the other keg twice, the iron ringing on the hoop before the wood gave. The deputy stepped toward him and caught his sleeve. The man pulled away, leaving the bar across the broken keg.
 
-The first hired man took a twist of dry straw from beside the crib. He struck a match against the sole of his boot, cupped it from the breeze, and held it to the straw. For a moment he stood with the burning bundle in his hand. Then he bent and thrust it against the split kegs.
+The first hired man took a twist of dry straw from beside the crib. Looking at the split kegs, he said, “Nobody’s taking that back in a jug.” He struck a match against the sole of his boot, cupped it from the breeze, and held it to the straw. For a moment he stood with the burning bundle in his hand. Then he bent and thrust it against the split kegs.
 
 “Come back!” Parrish called from the road. “Both of you, come out of there!”
 
@@ -3612,7 +3639,7 @@ The deputy stood at the door. “You can’t go in there.”
 
 Joshua caught the door with one hand and followed Harper inside. Smoke came down from the loft and gathered beneath the beam. Harper pulled one calf loose while Joshua worked at the knot on the second. It had drawn tight against the post. He took out his knife, cut the rope, and lifted the calf by its forelegs until it found the passage.
 
-They brought both out. The hair along Harper’s sleeve had begun to singe. Margaret beat it with her hand and sent Thomas for the dipper. She poured water over the smoking wool while Harper held his arm away from his coat.
+They brought both out. The nap along Harper’s sleeve had begun to singe. Margaret beat it with her hand and sent Thomas for the dipper. She poured water over the smoking wool while Harper held his arm away from his coat.
 
 Nathan came back with an axe. The fire had reached the wall beside the passage, and smoke pushed through the chinks above it. He set the axe against the doorpost and took Luke’s empty bucket to the well.
 
@@ -3658,15 +3685,11 @@ Margaret gathered the scattered seed into her apron, picking the kernels out of 
 
 He carried the bundle into the house. Margaret stood by the fence with the basket while the men passed between the well and the shed. Joshua took the bucket from Luke, who had raised a blister under his thumb, and carried water until the shed roof was wet to its edges. Across the yard the barn door sagged inward. No one went through it again.
 
-A neighbor came along the road with two pails on a yoke, and he and Nathan carried water to the fence posts where sparks had lodged in the dry grass. Harper directed them to wet the corner nearest the house, then took a shovel and turned the damp earth over the grass himself.
+A neighbor came with two pails on a yoke. He and Nathan wet the fence posts while Harper turned damp earth over the grass nearest the house. Caleb raked loose hay away from the wall, and Joshua helped him drag it clear.
 
-Caleb fetched a rake from the shed and pulled loose hay away from the burning wall. Joshua took the other end of a forkful, and together they dragged it into the yard, where Thomas spread it with the shovel. A coal dropped out and marked a black circle in the dirt. Caleb stamped on it and went back for the rake.
+A sled stood beside the barn with its runner caught under a stack of rails. Joshua hitched Harper’s mare to the crosspiece and pulled it free. Thomas dragged a scorching sack of feed from the sled and split it with Joshua’s knife; they saved what corn they could.
 
-A sled stood beside the barn with its front runner caught under a stack of rails. Harper and the neighbor cleared the rails, but the sled would not move, so Joshua found a chain in the shed and passed it under the crosspiece. He brought Harper’s mare around from behind the house and hitched her to the chain; she leaned into it and pulled the sled clear, leaving a deep track across the yard.
-
-They carried the rails away from the barn and set them beside the far fence. Thomas found a sack of feed on the sled, its bottom beginning to scorch, and dragged it off and split the seam with Joshua’s knife. Corn spilled onto a dry patch of ground. His father sent him for a clean sack, and they shoveled as much as they could save into it.
-
-The fire reached the loft. Flames came through the roof and a shower of sparks crossed the lane. The men left the corn and beat at the grass with wet sacks until the last bright point went dark. When Joshua turned back, a roof pole had fallen across the passage. The smoke rose through the opening where the boards had been.
+Then flames came through the roof, and sparks crossed the lane. They left the corn and beat at the grass with wet sacks. When Joshua turned back, a roof pole had fallen across the passage.
 
 Harper stood at the house doorway, with Luke on one side and Thomas and Nathan behind him. His wife brought out a pan of water, and he washed the soot from his hand, then pulled his cuff down over the red skin on his forearm where Margaret had wet the sleeve.
 
@@ -3702,7 +3725,7 @@ Joshua fetched the rope from his saddle, where he had used it to tie the feed ba
 
 “I brought this back.”
 
-Harper took the rope. He wound it once over his hand, then hung it on a fence post away from the heat.
+Harper took the rope. He wound it once over his hand, then hung it on a fence post away from the heat. Joshua had used it to tie his feed for the journey; he had brought it back too late for the kegs.
 
 “You could have sent word,” he said.
 
@@ -3806,7 +3829,27 @@ Harper stood by the fence, his rope still hanging over the post. Joshua went to 
 
 “Let me look tomorrow.” Harper took the rope from the fence post and handed it back. “You’ll need this for the load.”
 
-Joshua untied the mare. Caleb came from the well and took the bay’s rein. Margaret walked between them as far as the road, carrying the basket against her hip. At the junction Joshua stopped and looked back. Harper had taken Parrish’s leaf from under the stone and was standing with it open while Luke held the door for him.
+Joshua untied the mare. Caleb came from the well and took the bay’s rein. Margaret walked between them as far as the road, carrying the basket against her hip.
+
+“At the yard,” she said to Caleb, “did you mean to hurt him so badly?”
+
+Caleb stopped with the rein in his hand. “I went to ask him what he’d done.”
+
+“You broke his arm.”
+
+“I told you.”
+
+She set the basket on the ground. “He’s my son too. You could have left him where he was.”
+
+Caleb looked toward the lane. “I can’t put his arm right.”
+
+“No.” She picked up the basket. “And I can’t go to him while he won’t tell me where to write.”
+
+Joshua had left Matthew in a room behind the yard office, without an address to give her. He could offer her the name of the town and the road past the wheelwright, but not a letter that would find the boy.
+
+“I’ll ask at Hoss’s,” he said. “If word comes, I’ll bring it.”
+
+Margaret nodded, but she did not ask Caleb to walk beside her. At the junction Joshua stopped and looked back. Harper had taken Parrish’s leaf from under the stone and was standing with it open while Luke held the door for him.
 
 ---
 
@@ -3870,6 +3913,8 @@ Boone folded the empty sack. “Caleb said I could take them. I told him I had r
 
 “I gave Harper my word.”
 
+Boone had lent him the doctor’s money too. Joshua could pay neither debt by naming the others who had stood in Harper’s yard.
+
 Boone put the sack beneath the spout. “He asked all of us to move them.”
 
 Joshua set the measure in the toll box. When the meal began to flow, Boone slid the sack forward to catch it. Neither moved it until the bottom had filled enough to stand.
@@ -3880,7 +3925,7 @@ Rain held through the first part of December, softening the road at Harper’s f
 
 “A man left this at the house,” Thomas said. He took a folded letter from inside his coat. “He said you’d know the hand.”
 
-Joshua opened it under the lantern. Parrish had written that he expected to be in Bakersville in January and would send the day when the papers were ready. The writing filled only half the sheet. Joshua folded it and tucked it behind the first leaf.
+Joshua opened it under the lantern. Parrish had written that he expected to be in Bakersville in January and would send the day when the papers were ready. The writing filled only half the sheet. Joshua folded it and tucked it behind Parrish’s first request.
 
 “Did the man say anything else?” he asked.
 
@@ -4040,7 +4085,9 @@ At the farm where he had left the mare overnight, Joshua took the saddle into th
 
 Parrish had asked for Matthew’s account in the store that March morning. Folio one hundred and fourteen. Hoss had read out the charge for Doctor Garland’s ride, the plow point, and the unpaid balance on the mule’s half-share, then tested Parrish’s silver and written the settlement in his own hand: *by order of the agent*.
 
-The copy on Parrish’s table had carried a clerk’s words saying it was a selection. Its numbers had passed on either side of that account. Joshua took the small folded request from his coat and laid it beside the mare’s feed bag. The paper was creased where he had held it at the burning barn.
+The copy on Parrish’s table had carried a clerk’s words saying it was a selection. Its numbers had passed on either side of that account. Joshua could not tell why it had been left out or what other papers Parrish had. He knew what he had seen at Tyler’s counter, and he knew the line in Hoss’s hand.
+
+He took the small folded request from his coat and laid it beside the mare’s feed bag. The paper was creased where he had held it at the burning barn.
 
 He put it away and went in to supper.
 
@@ -4106,6 +4153,8 @@ The deputy looked toward the bend. “A wagon passed me below the fork. Are they
 
 The deputy put the paper back in his coat. “I can find the house.” He touched the horse with his heels and went up the road.
 
+Caleb had asked for the road and ridden out with his rifle. Joshua did not know what he meant to do, but the deputy was going toward him alone.
+
 Joshua brought the saddle from the shed. The near strap had twisted, and he pulled it through the buckle before he could tighten the girth. By the time he mounted, the deputy had passed the bend. Joshua turned the mare after him.
 
 <a id="chapter-16"></a>
@@ -4118,7 +4167,7 @@ Below the mill, the wagon driver had got his trace fastened and was leading the 
 
 “I asked you to wait,” Joshua said.
 
-The deputy reined in. He had a narrow face and a place on his glove where the stitching had come loose; he drew the fingers off his hand one by one and looked back down the road.
+The deputy reined in. He had a narrow face and a place on his glove where the stitching had come loose; he drew the glove off finger by finger and looked back down the road.
 
 “You came after me.”
 
@@ -4160,7 +4209,7 @@ The deputy pressed the loose stitching against his wrist with his thumb. “Is t
 
 “When I left, she was looking for another stick.” The deputy lowered the coat. “Go on, if you want to speak to them. I’ll be along behind you.”
 
-Joshua started the mare, then stopped her at the patch of ice. The deputy waited without passing. Joshua got down and led her across the frozen rut, keeping the rein short until she found bare ground with both forefeet. He mounted again. When he turned, the deputy had taken the paper from his coat to check the fold.
+Joshua led the mare across a patch of ice and mounted again. The deputy waited, checking the fold of the paper he had taken from his coat.
 
 The deputy studied the road above them. The track narrowed where a wagon had cut the bank, and water from the hill had frozen in the wheel grooves. A man stood at a gate beyond the cut, trying to hang it with a piece of wire, with a maul at his feet and a coil over one arm.
 
@@ -4174,31 +4223,15 @@ The deputy held the folded paper between two fingers. “I’ve been sent to lea
 
 “I was told to put it in her hand.”
 
-The man at the gate waved. Joshua raised his arm in answer. The deputy touched his heels to the horse. Joshua started to pass him, but the mare balked at the frozen rut and the deputy went ahead. At the cut, both horses picked their way between the ice and the edge of the road.
+The man at the gate waved. Joshua raised his arm in answer. The deputy touched his heels to the horse and went ahead through the narrow cut while Joshua brought the mare over the ice.
 
-The man at the gate had driven a staple into the post, but the wire kept slipping off the hinge, and he held the gate up with his knee while he threaded it again. The deputy drew his horse to the far side to give him room.
+The man held the sagging gate up with his knee while he threaded a piece of wire through its hinge. He stepped into the road as the deputy passed.
 
-“Can I help you lift it?” he asked.
+“Three riders came through?” Joshua called.
 
-“I’ve got it.” The man pulled the wire tight and took his knee away. The gate sagged an inch but stayed above the ground. “That’ll hold till I get another hinge.”
+The man pointed to a narrow track above the field. “I opened for them there. They went toward the bend.”
 
-He swung it toward the post, but the bottom rail scraped the dirt and the wire ran back through the staple. The loose gate swung across the narrow track, and the deputy pulled his horse up. Joshua got down and lifted the far end so the horse could pass. The deputy thanked him and rode on.
-
-Joshua reached for the mare’s rein, but she lifted her near forefoot and held it off the ground. The man brought a stone from beside the fence and wedged it under the gate. Joshua let the weight down and took the mare’s hoof between his knees. A pebble had lodged beside the shoe; he worked it free with the end of his knife while the man passed another turn of wire through the staple.
-
-The mare set her foot down. The man tapped the staple deeper with his maul and pulled the stone away. The rail hung clear of the ground.
-
-“That’ll do for now,” he said. “I’m obliged to you.”
-
-“They came through here?” Joshua asked.
-
-“Three riders. I opened for them at the path.” He pointed to a narrow track above the field. “They went on by.”
-
-Joshua closed the knife. “You saw where?”
-
-“Toward the bend. After that I was at the post.”
-
-The man lifted the maul, set it against the fence, and unwound the last of the wire from his arm. Joshua mounted. The deputy had reached the near edge of the bend, still in the open, though laurel screened the road beyond him. The creek ran on the downhill side, and the mare took two quick steps before slowing on the ice.
+Joshua started after the deputy, who had reached the near edge of the bend. Laurel screened the road beyond him; the creek ran on the downhill side.
 
 A shot cracked over the water. The deputy’s horse sprang sideways. The man slipped from the saddle, struck the road on his shoulder, and rolled against the bank. His horse came back across the track with the loose reins swinging.
 
@@ -4262,6 +4295,8 @@ The deputy’s eyes moved to him. “What’s your name?”
 
 “Joshua Brennan.”
 
+He had wanted the man to wait at the mill. Now the name could do no more for him than the folded cloth beneath Joshua’s hand.
+
 The deputy moved his lips once more. Joshua bent close, but the words broke apart under the sound of the water. The man raised a finger toward the road. Joshua waited while he drew another breath.
 
 “The mill,” the deputy said.
@@ -4286,7 +4321,7 @@ The deputy tried to shift his weight. The pad moved under Joshua’s palm, and f
 
 The deputy turned his head until the horse was in view. It had lowered its nose toward a clump of dry grass at the roadside, and the rein hung in a loop without pulling against the bit.
 
-Joshua took the end of the neckcloth and tried to wind it around the man’s body. It was too short. He held the pad with one hand and drew his belt out with the other, but the buckle would not lie where it could be fastened without moving him. Joshua laid the belt on the road and put his hand back over the wound.
+Joshua tried to secure the pad with his neckcloth, then with his belt, but neither would fasten without moving the deputy. He laid the belt on the road and pressed his hand back over the wound.
 
 The deputy’s breathing came in short pulls. His coat had opened across his chest, and Joshua drew the free side over him while water ran beneath the ice at the edge of the ditch. No one appeared on the road above the bend.
 
@@ -4314,17 +4349,11 @@ The deputy drew a breath. It stopped halfway. Joshua waited for the next and kep
 
 He lifted the hand from the coat once more. The fingers fell back when he let them go. Joshua pressed the pad a little longer. Then he eased his hand away and folded the coat across the man’s chest.
 
-The deputy’s pistol had worked loose against his hip when he fell. Joshua lifted the coat and settled the weapon back in its holster, drawing the flap over it. The folded paper remained inside the coat. He moved the hat from the wet road and laid it beside the man’s shoulder.
+The deputy’s pistol had worked loose when he fell. Joshua settled it back in its holster and drew the flap over it. The folded paper remained inside the coat.
 
-His own hands were red to the wrists. He dipped them in the water at the ditch and rubbed at the skin. The cold took the color from his fingers, but the blood stayed in the creases. He crouched with his hands in the stream until the deputy’s horse pulled against the branch. Then he got up and went to it.
+Joshua washed his hands in the ditch, but blood stayed in the creases. The deputy’s horse pulled against the branch; Joshua freed its rein and led it to a stout sapling on level ground. He loosened the girth a hole and took the blanket from behind the saddle.
 
-The rein had twisted around a twig, and Joshua freed it and led the horse a few steps farther from the ditch, where the ground was level. He checked the girth, which had slipped toward the animal’s belly, and loosened it a hole. The horse stood while he knotted the rein around a stout sapling.
-
-A blanket was tied behind the saddle, and Joshua loosened its straps and lifted it down, keeping the buckles from striking the horse’s side. He carried it to the deputy and shook out the folded end, and a little dry grass fell from it onto the road. He brushed the grass away, laid the blanket over the man, and tucked the edge beneath his boots to keep the wind from lifting it.
-
-Mud had dried along the deputy’s cheek where he had struck the road. Joshua dipped a corner of the blanket in the ditch and wiped the dirt away, turning the cloth to a clean fold when grit came off on it. He left the man’s face uncovered. The collar of the coat had turned inward; Joshua drew it out from beneath the man’s neck and fastened the upper button.
-
-The neckcloth had fallen to one side. Joshua put it back beneath the coat and drew the coat over the man’s exposed wrist. He took his own belt from the road and buckled it around his waist. The deputy’s hat remained beside him; Joshua set it on the blanket, with the brim turned up from the wet ground.
+He laid the blanket over the deputy, tucking it beneath his boots. Mud had dried on the man’s cheek. Joshua wet a corner of the blanket and wiped it away, leaving his face uncovered. He put the neckcloth beneath the coat and set the deputy’s hat on the blanket. Then he buckled his own belt around his waist.
 
 Below the road a branch snapped. Joshua turned. Caleb stood in the creek bed with his rifle in one hand. He climbed onto a stone at the foot of the bank and stood between two laurel stems.
 
@@ -4334,7 +4363,7 @@ Below the road a branch snapped. Joshua turned. Caleb stood in the creek bed wit
 
 Caleb looked at the man on the road. “Can he get up?”
 
-“He’s dead.” Caleb set the rifle butt on the stone and reached for a root. He climbed partway, then stopped below the lip of the bank.
+“He’s dead,” Joshua said. Caleb set the rifle butt on the stone and reached for a root. He climbed partway, then stopped below the lip of the bank.
 
 “Where are Rafe and Larkin?” Joshua asked.
 
@@ -4361,6 +4390,8 @@ Joshua kept one hand on the deputy’s coat. “There was a man at the gate. I s
 Caleb shifted the rifle into his other hand. Water dripped from the hem of his trousers onto the stone.
 
 “Did he see me?”
+
+Joshua had not seen who fired. Caleb stood below the bank with a rifle, and the deputy could no longer answer for himself.
 
 “He went before you came up.”
 
@@ -4426,19 +4457,19 @@ The man held the hat against his coat. “Three. They went toward the bend. I wa
 
 The man with the badge looked up from his notebook. Joshua stood with his hands at his sides. Water knocked against the stones below the road. The man closed the notebook and returned it to his coat.
 
-Joshua stepped to the edge of the ditch. From there a strip of Caleb’s sleeve showed below the lip of the bank, between two laurel stems. Caleb drew his hand back when Joshua moved nearer. Behind Joshua, the man from the gate had set the deputy’s hat on the blanket and was untying a coil of rope from the mare’s saddle. Joshua stayed at the edge until the man with the badge called him.
+Joshua stepped to the edge of the ditch. From there a strip of Caleb’s sleeve showed below the lip of the bank, between two laurel stems. Caleb drew his hand back when Joshua moved nearer.
+
+Joshua had told the man about the rifle on the road. He had not told him Caleb was below the bank. He could still call out before the man left; he stood where he was. Behind Joshua, the man from the gate had set the deputy’s hat on the blanket and was untying a coil of rope from the mare’s saddle. Joshua stayed at the edge until the man with the badge called him.
 
 “We’ll need to get him off the ground,” he said.
 
 “I have a sled by the gate,” the other man said. “It’s small, but it will carry him as far as the shed.”
 
-He picked up the hat and gave it to Joshua, then went down the road with the coil over his arm. The man with the badge followed as far as the sapling where the deputy’s horse stood, then loosened the knot and led it away from the creek. He rubbed its neck while Joshua lifted his own coat from under the deputy’s head. He folded it over his arm.
+He picked up the hat and gave it to Joshua, then went down the road with the coil over his arm. The man with the badge followed as far as the sapling where the deputy’s horse stood, then loosened the knot and led it away from the creek. He rubbed its neck while Joshua lifted his own coat from under the deputy’s head. Joshua folded it over his arm.
 
-A few minutes later the man from the gate returned, pulling the sled by its drawrope; one runner scraped on a patch of bare earth, and the coil hung over his shoulder. Joshua put the hat on the ground and took the blanket at the deputy’s shoulders; the man with the badge lifted at his feet, and they lowered him onto the boards. Joshua set the hat beside the deputy’s boots. The man from the gate tied the spare rope across the blanket, passing it beneath a crosspiece so it would hold on the slope.
+The man returned with the sled. Joshua and the officer lifted the deputy onto it, and the gate owner tied the blanket down for the slope. Together they pulled him to the shed.
 
-They pulled the sled toward the gate, with Joshua at the front and the other two holding it back when the runners slid too fast. The man’s shed stood a short distance inside the fence, and they carried the sled through and set it under the roof. The man brought a clean feed sack to put beneath the deputy’s head.
-
-The man with the badge asked where he could find another horse and a wagon, and the gate owner offered his own team and went to fetch it. Joshua took the deputy’s horse to the water trough. When it had drunk, he led it beneath the shed and tied it where it could reach the hay.
+The gate owner went to fetch his wagon and team. Joshua watered the deputy’s horse and tied it beneath the shed where it could reach the hay.
 
 “I’ll stay till someone comes,” the man with the badge said.
 
@@ -4474,6 +4505,8 @@ The man wrote, then asked whether the deputy had spoken after he fell. Joshua to
 
 The man closed his book. He thanked Joshua for the chair and carried it back to the door. Joshua stayed there until the rider had gone, then lifted the cover and set it over the stone.
 
+The man had asked about the road, not the creek below it. Joshua had let the answer stand. Caleb had been there with his rifle after the shot; Joshua still did not know who had fired, and the officer had ridden away without Joshua telling him Caleb was there.
+
 ---
 
 In March the creek rose against the lower fence, and Joshua found one post leaning with the wire that held its rails together caught under a mat of leaves. He went to Margaret’s for a spade and met Caleb at the shed. The bay mule stood inside with a fresh rub on his shoulder.
@@ -4506,6 +4539,8 @@ At dinner Margaret cut bread at the table. Joshua sat near the window, and Caleb
 
 “No one has brought it.” She set the knife down. “If they want me to answer something, they can send it again.”
 
+Joshua had put the paper back in the deputy’s coat. He could still see the man holding its fold between two fingers on the road. Margaret did not know what had been written inside it, and neither did he.
+
 Caleb turned his boots toward the hearth. A little steam rose from the toes.
 
 “I’m taking the mule up to Winters’s this afternoon,” he said.
@@ -4519,6 +4554,8 @@ Caleb turned his boots toward the hearth. A little steam rose from the toes.
 Caleb looked at Joshua. “Will you go by the fork when you leave? Rafe wants to know who’s on the road.”
 
 “I won’t watch it for him.”
+
+The last time he had seen Caleb with a rifle on that road, a man had died. Joshua had not seen the shot. He would not help them watch for another rider.
 
 “The turn is only a little way past your mill.”
 
@@ -4542,7 +4579,7 @@ One morning a man asked him to leave his name out. Joshua held the book open at 
 
 The man gave his name. He waited outside while Joshua ground, then tied the sack shut and carried it away himself.
 
-Another afternoon the wheel slowed with grain still in the hopper. Joshua shut the feed and went out to the headrace, where a limb had lodged across the gate and caught a bank of leaves behind it. He pulled off his shoes and stockings and waded in above his ankles to work the limb loose. The leaves broke apart and went down through the opening, and the wheel found its speed again. He hung his stockings on the rail while he finished the sack.
+Another afternoon a limb caught a bank of leaves across the headgate. Joshua waded in to free it; afterward he hung his wet stockings on the rail while the wheel finished the sack.
 
 Joshua sold meal from the toll box when he could spare it. A little money went into the drawer beneath his description of the land. By harvest a folded five-dollar note lay there with a roll of half-dollars. He counted the coins at the table, wrapped them again, and put them with the note.
 
@@ -4647,6 +4684,8 @@ She looked up. Caleb had his hand on the edge of the table. The leather he had h
 “It’s better,” Caleb said.
 
 “I’ve told him that.” She touched the unfinished sheet. “I haven’t finished the letter.”
+
+Joshua had carried Jacob’s request for Matthew to come home out of the courtroom. Caleb had told the boy not to come back. Jacob’s letter lay between them, asking them all to stay alive until he returned.
 
 Caleb held out his hand. Margaret gave him Jacob’s page. He read it by the window, keeping it above the damp ring left by a cup. He read the last lines again, then laid the page under the edge of the salt dish.
 
@@ -4854,6 +4893,8 @@ The mare moved a foot, and Joshua shortened the rein so it would not catch on th
 
 “No.”
 
+He had wanted Caleb to hear Jacob without the others listening. Now the men at the road would go on without knowing what Jacob had asked of his son, and Margaret would have to choose what to tell him.
+
 She lifted the latch and held the gate for the mare. Joshua led the animal through. The latch did not catch when Margaret let the gate go, so she set it down by hand and waited until the hook had taken the staple.
 
 “I’ll write that he read it,” she said.
@@ -4872,7 +4913,7 @@ Rafe stood outside with a sack over one shoulder. His rifle was not with him. He
 
 “He’s gone to her house with the boards. He asked me to see it ground.”
 
-Joshua hooked the sack to the scale. The grain shifted to one end, and he pulled the mouth around until it hung clear. Rafe held the lamp while Joshua slid the weight along the beam. It balanced at a hundred and fourteen pounds, two of them for the sack.
+Rafe held the lamp while Joshua weighed the sack: a hundred and fourteen pounds, two of them for the sack.
 
 “Two bushels,” Joshua said.
 
@@ -5008,7 +5049,7 @@ Six eggs lay in the bottom under a cloth. Joshua lifted the cloth clear and coun
 
 “She has more. He’ll get them Monday.”
 
-Joshua took two and found a cup to stand them in. Larkin stayed by the gate until the water filled the flume and the wheel picked up its weight; then they went inside together.
+Joshua took two and found a cup to stand them in. He had not meant the warning to cost her a trip to the store, and she had sent him part of what she would have sold there. He could not give the eggs back without refusing her thanks as well. Larkin stayed by the gate until the water filled the flume and the wheel picked up its weight; then they went inside together.
 
 “Rafe brought Boone’s meal over,” Larkin said. “Boone’s sister had the boards up before dark.”
 
@@ -5344,7 +5385,7 @@ Jacob set his bundle down. He had a small paper packet in one hand. His beard wa
 
 Jacob picked up the bundle and stepped into the yard. “I came up the branch road with the wagon.”
 
-Joshua closed the gate. For a moment neither of them moved. Water ran through the flume behind him, slipping over the edge where the board had come away.
+Joshua closed the gate. For a moment neither of them moved. He had expected Jacob on horseback with Caleb, not standing alone with wet boots and bread from a stranger. Joshua wanted to take the bundle from him, but Jacob had picked it up again. Water ran through the flume behind them, slipping over the edge where the board had come away.
 
 “What’s in the packet?” Joshua asked.
 
@@ -5400,7 +5441,7 @@ The bay mule was gone from the shed. Margaret had set a pail at the well and lef
 
 Margaret came out carrying a bowl and stopped on the threshold. Jacob lifted his hat, and she set the bowl down on the step and crossed the yard to him. He put the bundle on the ground before she reached him.
 
-They stood close together. Margaret held his face between her hands and turned it toward the light. A strand of her hair had come loose at her temple. Jacob caught it between two fingers and tucked it back.
+They stood close together. Margaret held his face between her hands and turned it toward the light. A strand of her hair had come loose at her temple. Jacob caught it between two fingers and tucked it back. Joshua kept the pail in his hand. For two years he had come into this yard expecting to find Margaret alone; he was glad to see Jacob there and did not yet know where to put himself.
 
 “You’re cold,” she said.
 
@@ -5538,7 +5579,7 @@ He lifted the blade. “I thought you had them over by the fence.”
 
 He set the hoe where she pointed and drew it toward him. The first stroke pulled up a clod with a root through it. Margaret stooped, shook the earth off the root, and laid it outside the bed. She spaced the onion sets in the shallow furrow while Jacob followed with the hoe, drawing a little soil over each one.
 
-The handle rubbed a red place across the base of his thumb, and he shifted his grip; at the end of the row Joshua took the hoe and turned it so the worn face of the handle lay against his palm.
+The handle rubbed a red place across the base of his thumb, and he shifted his grip. Joshua had seen Jacob work a longer day with that hoe without stopping. At the end of the row he took it and turned it so the worn face of the handle lay against his palm.
 
 “The wood’s raised,” Joshua said. “I’ll shave it down.”
 
@@ -5804,7 +5845,7 @@ The woman came down from the gate, leaving the cow tied to the post. “Is there
 
 “Send him on. Ask there.”
 
-She turned and ran back up the road. The cow pulled against the rope when she passed, and she stopped long enough to draw the knot higher on the post. Joshua took off his coat and put it beneath Parrish’s head while the deputy kept pressure on the cloth.
+She turned and ran back up the road. The cow pulled against the rope when she passed, and she stopped long enough to draw the knot higher on the post. Parrish lay back on the road. Joshua took off his coat and put it beneath Parrish’s head while the deputy kept pressure on the cloth.
 
 “I can sit,” Parrish said.
 
@@ -5875,6 +5916,8 @@ Joshua kept his hands on the edge of the table. “I called to Caleb.”
 Joshua turned toward the window. Harper’s son was at the trough below, giving the gelding water from a bucket. A strip of cloth had been tied around the animal’s near foreleg, and the boy waited while it drank.
 
 “Rafe Winters,” Joshua said.
+
+Once he had written Matthew’s name where Rafe could see it and rubbed it away again. These names would stay on the page, and Caleb would know who had put his there. Joshua could not give the clerk a shot he had not seen in place of the men he had.
 
 The clerk wrote both names and turned the sheet so the justice could read it. Joshua stood close enough to read the top line, where the clerk had written *The Whistlers* above the account. Below it were the words he had given about the men in the road.
 
@@ -5994,7 +6037,7 @@ Henson looked at Cole. “Start at the house.”
 
 Margaret lifted the latch. She went in first and stood beside the table while the men came through the door. Cole took off his hat. Henson kept his on until Jacob entered behind him; then he removed it and laid it on the end of the bench.
 
-The peas lay in two piles, pods on one side of the pan and shelled peas on the other, and Margaret pulled it toward her so Henson could spread his paper on the table without crushing them. He set a leather case beside it and drew out another folded sheet.
+The peas lay in two piles, pods on one side of the pan and shelled peas on the other, and Margaret pulled the pan toward her so Henson could spread his paper on the table without crushing them. He set a leather case beside it and drew out another folded sheet.
 
 “We’ll look in this room first,” he said.
 
@@ -6086,7 +6129,7 @@ Henson looked at the envelope under her hand. “Is it from Caleb?”
 
 “From Matthew.”
 
-Cole had come to the table. Jacob stood near the door with the chair behind him. Henson looked once toward the open yard, then closed his pencil.
+Cole had come to the table. Jacob stood near the door with the chair behind him. Henson looked once toward the open yard, then put his pencil away.
 
 “Put it back,” he said.
 
@@ -6205,6 +6248,8 @@ Sarah poured the peas into a crock. One rolled onto the table, and she caught it
 “Did your boy fire at him?”
 
 “I don’t know.”
+
+Margaret had found Caleb’s note and read it until she knew the words. It said nothing about the road. She could not give Sarah an answer from it, however much she wanted one herself.
 
 Sarah emptied the last peas into the crock, put the cloth back over Margaret’s pan, and handed it to her across the corner of the table.
 
@@ -6470,7 +6515,7 @@ He turned the page toward her. Margaret read it from beginning to end, keeping o
 
 “I’ll make it.”
 
-She opened her book to a blank page and copied the sentence in her own hand while Webb waited. At the name *Harper* her pen caught on the paper, and she lifted it before the point could tear the page. When she had finished, she read her copy against the signed sheet and closed the book.
+She opened her book to a blank page and copied the sentence in her own hand while Webb waited. At the name *Harper* her pen caught on the paper, and she lifted it before the point could tear the page. She had wanted Lish’s name on Parrish’s paper; now William’s name was on hers, beside the whiskey. She would have to tell him what she had given. When she had finished, she read her copy against the signed sheet and closed the book.
 
 Parrish drew his report together and fastened the sheets with the clip, and Webb put Margaret’s sworn page behind them, without folding it, before he laid both in the case.
 
@@ -6574,6 +6619,8 @@ Sarah took the towel and wiped the loose flour from the edge of the board. “He
 
 “I want them to write where he was going, too,” Sarah said. “He was on his way to the store.”
 
+Margaret had made Parrish write the name, but she had not asked him to put down where the boy was going. She could not take the page back from him now and make it hold what Sarah wanted.
+
 The girl stopped kneading. Sarah put her hand over the child’s for a moment, then turned the dough and showed her where to press. The kettle began to make a low sound over the coals.
 
 “I don’t know what they’ll do with what I said,” Margaret told her.
@@ -6582,7 +6629,7 @@ Sarah lifted the lid. A line of bubbles had gathered around the edge. She looked
 
 “You told me,” she said.
 
-Margaret took her empty pan from the shelf. At the door she waited while Sarah’s daughter carried the bread board to the table. Sarah held the door open, and Margaret went down the path with the pan against her side.
+At the door Margaret waited while Sarah’s daughter carried the bread board to the table. Sarah held the door open, and Margaret went down the path.
 
 <a id="chapter-24"></a>
 
@@ -6776,6 +6823,16 @@ Margaret held the edge of the pan. “You knew when you went after him?”
 
 She drew the pan toward her but did not pick up the knife. Joshua kept his hands on his knees.
 
+“You let me ask Caleb how it happened,” she said. “You let me think that was all you knew.”
+
+“I should have told you.”
+
+“When you came back and told me his arm was broken, I was trying to find a way to write to him. You knew what had sent you after him.”
+
+“I knew.” He had kept the day Matthew gave Parrish to himself, even when she asked about the arm. He had told himself the account belonged to the boys; now she was asking what his silence had cost her, and he had no answer that would return those years.
+
+Margaret turned the pan so the cut apples were away from the edge. “I don’t know what I would have said to him. You didn’t leave me the choice.”
+
 “Why?” Jacob asked.
 
 “Parrish paid the money he owed at the store. Matthew asked for a paper giving him work. Parrish wouldn’t give it.”
@@ -6806,7 +6863,7 @@ Jacob rose, carried the cloth to the bench and laid it over the harness, then we
 
 Jacob took the pan from Margaret. He carried it outside and set it on the board beneath the eaves, then returned for the next. Joshua went with him. They laid the slices out separately so air could reach the cut sides.
 
-Joshua carried an empty pan back inside and set it on the table. Margaret had Matthew’s letter beside her book. She drew a scrap from beneath the book; the words *Your father was tried in April* stood at the top. She added a line beneath them, then turned over the envelope. After a moment she folded the scrap around his letter and put both back in the box.
+Joshua carried an empty pan back inside and set it on the table. Margaret had Matthew’s letter beside her book. She drew a scrap from beneath the book; the words *Your father was tried in April* stood at the top. She added a line beneath them, then turned over the envelope. Joshua could not see what she had written. After a moment she folded the scrap around his letter and put both back in the box. He wanted to ask whether she meant to tell Matthew what Joshua had kept from her. She had the letter in her hands; he left the question to her.
 
 At the table she opened her book. Caleb had shifted the rifle to his lap. He moved it farther from her as she wrote the date at the head of a clean page.
 
@@ -6848,7 +6905,7 @@ They left on Monday morning. Margaret packed bread and dried apples in one sack 
 
 Caleb tied it behind the saddle. Margaret put the food sack beside it and checked that the rope passed beneath the girth rather than across the mule’s rubbed shoulder. Joshua mounted. Caleb held the gate while he rode through, then swung up and followed.
 
-They took three days on the road. The first night a farmer let them shelter the animals and charged a half-dollar for the hay and the loft. The second night they paid a dollar at a house where both animals could be put under cover. Joshua counted the remaining coins in the morning: four dollars and fifty cents.
+They took three days on the road. The first night a farmer let them shelter the animals and charged a half-dollar for the hay and the loft. The second night they paid a dollar at a house where both animals could be put under cover. Joshua exchanged a half-dollar for two quarters there. He counted the remaining coins in the morning: four dollars and fifty cents.
 
 At a creek crossing Caleb got down to let the bay drink. Joshua kept the mare in the shallow water while Caleb loosened the mule’s girth. The sacking Margaret had folded beneath it had worked back. Caleb drew it forward and tightened the buckle again.
 
@@ -6984,7 +7041,7 @@ Hoss looked at him over his spectacles. “For Statesville?”
 
 “Sloan wants more for Caleb. Margaret’s taking her papers too.”
 
-Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light, a little more than a foot from Joshua’s hand. The old interest balance and the four-hundred-dollar principal stood on separate lines.
+Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light. The old interest balance and the four-hundred-dollar principal stood on separate lines.
 
 “The November interest is coming due,” Hoss said. “There’s still twenty from last year.”
 
@@ -7190,6 +7247,8 @@ Sloan brought them a folded sheet while they waited. “Bell will need to speak 
 
 The jurors returned before he could cross the room. Everyone stood. The verdict was guilty. The court imposed two years and a fine.
 
+Two years. Joshua had brought Jacob home in April, and there were still things at the house Jacob had to ask Margaret to find. Now Caleb would be gone that long. Joshua looked at Margaret, but she was watching her son.
+
 Caleb put on his hat and took it off again when the deputy reached his chair. Margaret stepped into the passage between the benches, but another man was coming through with a stack of papers. Joshua held the end of the bench so she could pass. By the time she reached the door, Caleb had gone through it with the deputy.
 
 Sloan caught up with them in the passage. He had the receipts in one hand and his notes in the other.
@@ -7262,7 +7321,7 @@ Bell kept his hands clear while Margaret unfolded the older sheet, pressing besi
 
 “The government says the still was on this ground,” he said. “They say the use of the barn makes the ground subject to forfeiture.”
 
-“They found the still there.”
+“They found the still there.” She drew the deed toward her. “I want the court to see whose ground it was before they ask me about the barn.”
 
 “Tomorrow they may ask what you knew about it.”
 
@@ -7278,7 +7337,7 @@ Joshua released the corner of the deed. Margaret held it down before it could fo
 
 He drew a folded letter from his coat and showed her the upper line. In his correspondent’s hand were the names *Scott and Battle*.
 
-“It concerns a woman in Nash County who signed a deed without her husband and without an examination. The court there said the deed had not conveyed her interest, but it required her to repay the buyer before she could recover the land. Both sides appealed. I’ve asked for word of the appeal, but I don’t have the answer.”
+“It concerns a woman in Nash County who signed a deed without her husband and without an examination. The court there required her to repay the buyer before she could recover the land. The Supreme Court has now said the deed was a nullity, and the buyer had no lien on her land for the money or improvements.”
 
 “Is it like mine?”
 
@@ -7400,7 +7459,7 @@ Bell looked toward Margaret. He had put his pencil across the newer deed, and sh
 
 “My husband owned no part of my father’s ground, and I never went before a clerk to give any man leave upon it.”
 
-The lawyer waited. Margaret kept both hands on the table. Behind her a chair scraped against the floorboards.
+The lawyer waited. Margaret kept both hands on the table. The barn had been close enough for her to smell the run on Jacob’s clothes; she could not make that distance greater by speaking of the deed. Nor would she name the men to fill the silence for the lawyer. Behind her a chair scraped against the floorboards.
 
 “Were you aware—” he began.
 
@@ -7410,7 +7469,7 @@ Bell rose. “The United States has offered no instrument from Mrs. Brennan conv
 
 “I understand the distinction. I ask the court to consider the title she has shown and what use of it the law permits to be charged against her.”
 
-He took the folded letter from his notes. “The state decision in *Towles against Fisher* concerns a married woman’s claim to land. I ask the court to consider it, the provision for separate estates in article ten, section six, and the state law on leases by a husband. There is also a case called *Scott against Battle* from Nash County. I’ve asked for word of its appeal and would like to supply it when I can.”
+He took the folded letter from his notes. “The state decision in *Towles against Fisher* concerns a married woman’s claim to land. I ask the court to consider it, the provision for separate estates in article ten, section six, and the state law on leases by a husband. In *Scott against Battle*, the Supreme Court held that a married woman’s deed without her husband’s joinder and her examination conveyed nothing, and gave the buyer no lien for his money or improvements. I offer it on the question of her title, not as a decision on the government’s claim.”
 
 The government lawyer asked to see the letter. Bell handed it across. The lawyer read it, returned it, and laid Margaret’s statement about Harper beside the map.
 
@@ -7446,7 +7505,7 @@ Margaret waited until the clerk had finished with her deeds, then folded each on
 
 “He asked me about more than the water.”
 
-Joshua reached for the parcel. She tied the tape and put it into her bag before he touched it.
+Joshua reached for the parcel. She tied the tape and put it into her bag before he touched it. He had not answered her. She could carry the papers herself, as she had carried them there, but she had wanted to know what he thought she should have risked saying.
 
 ---
 
@@ -7662,7 +7721,7 @@ She drew herself into the saddle. Joshua lifted the sack so it would not catch u
 
 “Keep it till you don’t need it.”
 
-Sarah thanked him and went down the lane. Joshua closed the gate behind her and returned to brush the last meal from the bench into the toll box.
+Sarah thanked him and went down the lane. Joshua had thought of the sale in sums he owed and could no longer pay. She had asked where her corn would be ground. He closed the gate behind her and returned to brush the last meal from the bench into the toll box.
 
 ---
 
@@ -7708,7 +7767,7 @@ Morrow came back in the first week of November. His son was with him, a broad yo
 
 “I’ve had a man look at what I copied,” he said. “He can’t promise what the government will do. I understand the risk.”
 
-Joshua opened the sheet beside the window and held it a foot from his eyes. The amount was five hundred dollars.
+Joshua opened the sheet beside the window and read it. The amount was five hundred dollars.
 
 “That includes the mill and the ground described there,” Morrow said. “Not your mare, and not anything on Mrs. Brennan’s side.”
 
@@ -7717,6 +7776,8 @@ Joshua opened the sheet beside the window and held it a foot from his eyes. The 
 “I won’t need your book.”
 
 “And I want Caleb to have a way along the road to the mill.”
+
+Caleb could not use the road now. Joshua did not know what would be here for him when he came back, but he could ask for this much before the ground passed to another man.
 
 “Does he come here often?”
 
@@ -7754,7 +7815,7 @@ Morrow read the two sheets, then passed them to Joshua, who held them less than 
 
 “I know.” Morrow laid his hand beside the second sheet. “I’ve had it written down.”
 
-Joshua signed. Boone added his name as a witness, and Morrow took the deed and folded it into his coat. Then he counted the money on the counter: four hundred and forty-nine dollars for Hoss and fifty-one for Joshua.
+Joshua signed. The mill and cabin had fitted into a few lines beneath his hand. He had expected to feel relief when the debt was paid; instead the key still behind the clock came to mind. Boone added his name as a witness, and Morrow folded the deed into his coat. Then he counted the money on the counter: four hundred and forty-nine dollars for Hoss and fifty-one for Joshua.
 
 Hoss separated the sums, entered the twenty dollars still owing from the earlier interest and the twenty-four now due, and set down the four-hundred-dollar principal beneath them. On another line he entered the five-dollar loan. He wrote receipts for both accounts and laid them beside the money.
 
@@ -7826,7 +7887,7 @@ She gathered the notes. Joshua carried the basket inside, and Margaret took her 
 
 “You could help with the corn.”
 
-“I could. When it’s in, you’d still have another mouth at the table.” Joshua looked at the notes between the pages of Margaret’s book. “I’m going across the gap to look for work.”
+“I could. When it’s in, you’d still have another mouth at the table.” Joshua looked at the notes between the pages of Margaret’s book. He could help Jacob bring in the corn; afterward he would be close enough to hear another man start his wheel. Jacob was offering him a place, and he was grateful for it. He could not yet bear to take it. “I’m going across the gap to look for work.”
 
 Margaret closed the book. “Have you a place there?”
 
@@ -7964,6 +8025,8 @@ Tom rubbed his thumb along the seam of his pocket. “They asked me what I’d s
 
 “You told him that.”
 
+Joshua had once let Tom stand under another man’s suspicion when he knew whose name belonged there. Tom had told the court what he knew, no more. Joshua could not ask less of him because the name this time was Caleb’s.
+
 Tom lifted the roll again. The new knot held, and he settled the shovel handle along the top instead of letting it drag against his leg.
 
 “Will your father be in?” Joshua asked.
@@ -7990,17 +8053,13 @@ Joshua tied his mare to a sapling above the ditch and went down to the wagon. Th
 
 “I can get the wheel out if I can get the load off,” he said. “I don’t want it on the wet ground.”
 
-The girl fetched a length of sacking from the wagon bed and spread it on the bank while Joshua climbed onto the lower side and worked one sack toward the end. The man took its weight from below and carried it to the cloth while Joshua brought the second sack within reach. Grain shifted inside as the man set it beside the first.
+The girl spread sacking on the bank. Joshua worked the two sacks to the end of the tilted bed, and the man carried them clear.
 
-The man put the spade under the wheel again, clearing the soft earth ahead of it until he reached firmer clay. Joshua brought a board from the bank, but it was too short to reach from the bottom of the rut to the road. They searched the ditch and found a longer split rail with one end rotted away.
+The man dug ahead of the wheel while Joshua found a split rail in the ditch. One end had rotted away.
 
-Joshua took his hatchet from behind the mare’s saddle and cut the bad end off against a stump. The man laid the sound part before the wheel and packed the loose clay beneath it with the spade. Joshua stood clear of the wagon while the girl led the mule forward. The wheel climbed onto the rail, slipped sideways, and stopped.
+Joshua cut the rotten end off with his hatchet. The man packed clay beneath the sound part and laid it before the wheel. The first time the girl led the mule forward, the wheel slipped off; Joshua set a stone against the rail, and on the second try the wagon came up onto the road.
 
-“Hold him,” the man said.
-
-The girl steadied the mule. Joshua brought another stone and set it against the rail. The man drove it in with the back of the spade, then crossed to the mule’s shoulder. This time the wheel rolled along the wood and came up onto the road.
-
-They loaded the sacks again. The man climbed into the wagon bed and pulled while Joshua lifted each sack by its corners; the girl drew the sacking up after them and shook the dirt from it. The man tied a rope across the load.
+They loaded the sacks again and tied a rope across them.
 
 “Where are you bound?” he asked.
 
@@ -8030,10 +8089,72 @@ Joshua turned to the back. A scrap of paper remained between the last page and t
 
 *I got away Friday. The mare is well. I will write when I know where I am to work.*
 
-He signed his name below the lines, folded the paper, and slipped it back into the book. He closed the cover and wrapped the shirt and oilcloth around it again, tucking in the corners. He set the parcel behind the saddle and tied it down, slipping the hatchet and coil of cord beneath the rope before he drew the knot tight.
+He signed his name below the lines. Margaret would be expecting the promised letter, but he had no place yet to send it from and no answer to give her about work. He folded the paper and slipped it back into the book. He closed the cover and wrapped the shirt and oilcloth around it again, tucking in the corners. He set the parcel behind the saddle and tied it down, slipping the hatchet and coil of cord beneath the rope before he drew the knot tight.
 
 The mare had finished her corn. Joshua slipped the bag off her nose and shook the chaff from it. He rinsed his hands in the branch, then fastened the bag behind the saddle beside the book.
 
-He walked the mare up the last stretch. The trees on either side of the road had lost their leaves, and the first stars showed through the branches above the dark line of the ridge. The road rose between the banks, but the stones underfoot had lost their color.
+He walked the mare up the last stretch. Behind him the road went back to Margaret’s gate and on to the mill; he had kept a way for Caleb along that last part, though he would not be there to meet him. Joshua had meant to leave before he saw Morrow’s boy set the stones turning. He wondered now whether the woman had brought her grain. The trees on either side of the road had lost their leaves, and the first stars showed through the branches above the dark line of the ridge. The road rose between the banks, but the stones underfoot had lost their color.
 
 From the far side of the ridge a blast sounded, low and short. The mare lifted her head. Joshua shortened the rein and led her on.
+
+<a id="epilogue"></a>
+
+# Epilogue
+
+BAKERSVILLE, NORTH CAROLINA
+
+January 20, 1882
+
+To the Commissioner of Internal Revenue:
+
+SIR: In reply to the inquiry concerning operations in the vicinity of Elk Cove, I have the honor to submit the following account.
+
+One still and its worm were seized at the premises occupied by Jacob Brennan on March 4, 1879; six tubs were destroyed there. Brennan was convicted at Statesville in April of that year. In October 1881 Caleb Brennan was convicted at the same place on counts concerning distilling and untaxed spirits. The latter conviction did not determine the questions arising from the firing on the road in June 1881.
+
+Elisha Councill was killed behind William Harper’s barn on March 4, 1879, while carrying whiskey he did not make. A deputy fired. The name has been entered in the report of that operation.
+
+On November 17, 1879, the barn of William Harper was burned during a seizure of spirits. The fire was not ordered by me and not prevented. The statement of Mrs. Margaret Brennan, taken upon oath and transmitted with my answer, sets out what she heard and saw while present. I have been advised that the inquiry into my conduct is closed without adverse finding.
+
+The claim concerning Mrs. Brennan’s land was heard at Statesville in October 1881; the tract remains in contest.
+
+The people of these mountains are not so much disaffected as unaccounted for.
+
+An allowance was authorized for information furnished before the seizure of March 4, 1879. The order sent for payment was returned uncashed from the office at which delivery was to be made, with the notation *person unknown*.
+
+Respectfully submitted,
+
+WILLIAM PARRISH
+
+Internal Revenue Agent
+
+---
+
+From *A History of Mitchell County*, 1896:
+
+In 1877 the revenue law was enforced with spirit in the mountain settlements, where a party of desperadoes, led by one Caleb Brennan, had long resisted its officers. A seizure of illicit apparatus and the destruction of a barn attended the suppression of this disturbance, and the courts afterward dealt with those concerned. The name by which the band became known, the Whistlers, has been preserved in the accounts of the time, though the industry and good order that succeeded them are the better memorial of the county.
+
+---
+
+CALEB BRENNAN,
+
+THE BOY BANDIT OF THE BLUE RIDGE;
+
+OR,
+
+THE WHISKEY WAR IN THE MOUNTAINS.
+
+A TALE OF THE WHISTLERS.
+
+THEIR DARING DEEDS AND STRANGE ADVENTURES IN THE YEARS 1878–1881.
+
+CONTENTS.
+
+CHAP. I.—THE SECRET OF THE MOUNTAIN STILL.
+
+CHAP. II.—THE RIDERS OF THE MIDNIGHT ROAD.
+
+CHAP. III.—THE REVENUE MAN’S LAST PURSUIT.
+
+CHAP. IV.—HOW HE SAVED HIS BROTHER, AND THE GOLD OF THE GOVERNMENT.
+
+PRICE TEN CENTS.

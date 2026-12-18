@@ -180,6 +180,8 @@ The mare moved a foot, and Joshua shortened the rein so it would not catch on th
 
 “No.”
 
+He had wanted Caleb to hear Jacob without the others listening. Now the men at the road would go on without knowing what Jacob had asked of his son, and Margaret would have to choose what to tell him.
+
 She lifted the latch and held the gate for the mare. Joshua led the animal through. The latch did not catch when Margaret let the gate go, so she set it down by hand and waited until the hook had taken the staple.
 
 “I’ll write that he read it,” she said.
@@ -198,7 +200,7 @@ Rafe stood outside with a sack over one shoulder. His rifle was not with him. He
 
 “He’s gone to her house with the boards. He asked me to see it ground.”
 
-Joshua hooked the sack to the scale. The grain shifted to one end, and he pulled the mouth around until it hung clear. Rafe held the lamp while Joshua slid the weight along the beam. It balanced at a hundred and fourteen pounds, two of them for the sack.
+Rafe held the lamp while Joshua weighed the sack: a hundred and fourteen pounds, two of them for the sack.
 
 “Two bushels,” Joshua said.
 

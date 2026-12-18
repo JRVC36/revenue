@@ -59,7 +59,8 @@ class NavigationTests(unittest.TestCase):
             self.assertIn(snapshot["id"], snapshot["url"])
         guide = (ROOT / "docs/drive-start-here.md").read_text(encoding="utf-8")
         for key in keys:
-            self.assertIn(folders[key]["id"], guide)
+            if folders[key].get("drive_cleanup_status") != "trashed":
+                self.assertIn(folders[key]["id"], guide)
 
 
 if __name__ == "__main__":

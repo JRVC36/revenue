@@ -4,7 +4,7 @@ Joshua put the bit into the mare’s mouth and drew the crownpiece over her ears
 
 Joshua took a small sack of corn from the mill and divided it between two bags. The rope Harper had left for the kegs hung on its peg; he took it down and used it to tie the bags behind the saddle with his blanket. He shut the headgate and waited for the wheel to stop, then lifted the shutter so Elihu Burleson would have light to carry his meal out from beside the door.
 
-The three men had waited in the road. Boone held his horse broadside to the bank while Larkin shortened a stirrup on his dark mule. Rafe sat with his stick under the saddle strap.
+The three men waited in the road. Boone held his horse broadside to the bank while Larkin shortened a stirrup on his dark mule. Rafe sat with his stick under the saddle strap.
 
 “Is that for the road?” Joshua asked him.
 
@@ -200,6 +200,8 @@ The yard man shouted. He and the worker stood by the wagon, the board between th
 
 Caleb struck Matthew while he was down. Matthew turned onto his side and covered his head. Rafe kept hold of his coat. Caleb swung again, and the stick landed across Matthew’s right side.
 
+Joshua had ridden all this way because he feared what they might do. Matthew was on the ground before he got hold of the stick.
+
 Joshua seized it before Caleb could lift it. They pulled against each other, the bark turning under Joshua’s hand. Caleb let go, and Joshua threw the stick over the fence into the weeds.
 
 Caleb had Matthew’s coat twisted in his fist. Joshua caught Caleb’s arm and pulled it back. Caleb tried to wrench free. Larkin took hold of him from the other side, and together they got him away from Matthew.
@@ -308,6 +310,8 @@ Matthew drank and set the cup down. A little water remained on his lip; he wiped
 
 “She’s been using him.”
 
+Joshua had seen the boy reach for the mule at the gate. He had brought Matthew’s brother to him on its back, and now the boy was offering it again for Margaret’s work.
+
 Matthew looked toward the window. “I owe for this room.”
 
 “The man who keeps the yard is seeing to it for now.”
@@ -348,4 +352,4 @@ The trees opened above the meadow. Forty paces short of Harper’s gate, Joshua 
 
 Margaret was at Harper’s doorway. A bundle of cloth lay on the bench beside her.
 
-At the barn a man lifted his foot from the stirrup and dropped to the ground. Another tied his horse to the fence. Joshua turned the mare down the lane.
+At the barn a man lifted his foot from the stirrup and dropped to the ground. Another tied his horse to the fence. Joshua had meant to be there that morning with the mare and the rope. He turned her down the lane.

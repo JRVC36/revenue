@@ -6,7 +6,7 @@ Below the mill, the wagon driver had got his trace fastened and was leading the 
 
 “I asked you to wait,” Joshua said.
 
-The deputy reined in. He had a narrow face and a place on his glove where the stitching had come loose; he drew the fingers off his hand one by one and looked back down the road.
+The deputy reined in. He had a narrow face and a place on his glove where the stitching had come loose; he drew the glove off finger by finger and looked back down the road.
 
 “You came after me.”
 
@@ -48,7 +48,7 @@ The deputy pressed the loose stitching against his wrist with his thumb. “Is t
 
 “When I left, she was looking for another stick.” The deputy lowered the coat. “Go on, if you want to speak to them. I’ll be along behind you.”
 
-Joshua started the mare, then stopped her at the patch of ice. The deputy waited without passing. Joshua got down and led her across the frozen rut, keeping the rein short until she found bare ground with both forefeet. He mounted again. When he turned, the deputy had taken the paper from his coat to check the fold.
+Joshua led the mare across a patch of ice and mounted again. The deputy waited, checking the fold of the paper he had taken from his coat.
 
 The deputy studied the road above them. The track narrowed where a wagon had cut the bank, and water from the hill had frozen in the wheel grooves. A man stood at a gate beyond the cut, trying to hang it with a piece of wire, with a maul at his feet and a coil over one arm.
 
@@ -62,31 +62,15 @@ The deputy held the folded paper between two fingers. “I’ve been sent to lea
 
 “I was told to put it in her hand.”
 
-The man at the gate waved. Joshua raised his arm in answer. The deputy touched his heels to the horse. Joshua started to pass him, but the mare balked at the frozen rut and the deputy went ahead. At the cut, both horses picked their way between the ice and the edge of the road.
+The man at the gate waved. Joshua raised his arm in answer. The deputy touched his heels to the horse and went ahead through the narrow cut while Joshua brought the mare over the ice.
 
-The man at the gate had driven a staple into the post, but the wire kept slipping off the hinge, and he held the gate up with his knee while he threaded it again. The deputy drew his horse to the far side to give him room.
+The man held the sagging gate up with his knee while he threaded a piece of wire through its hinge. He stepped into the road as the deputy passed.
 
-“Can I help you lift it?” he asked.
+“Three riders came through?” Joshua called.
 
-“I’ve got it.” The man pulled the wire tight and took his knee away. The gate sagged an inch but stayed above the ground. “That’ll hold till I get another hinge.”
+The man pointed to a narrow track above the field. “I opened for them there. They went toward the bend.”
 
-He swung it toward the post, but the bottom rail scraped the dirt and the wire ran back through the staple. The loose gate swung across the narrow track, and the deputy pulled his horse up. Joshua got down and lifted the far end so the horse could pass. The deputy thanked him and rode on.
-
-Joshua reached for the mare’s rein, but she lifted her near forefoot and held it off the ground. The man brought a stone from beside the fence and wedged it under the gate. Joshua let the weight down and took the mare’s hoof between his knees. A pebble had lodged beside the shoe; he worked it free with the end of his knife while the man passed another turn of wire through the staple.
-
-The mare set her foot down. The man tapped the staple deeper with his maul and pulled the stone away. The rail hung clear of the ground.
-
-“That’ll do for now,” he said. “I’m obliged to you.”
-
-“They came through here?” Joshua asked.
-
-“Three riders. I opened for them at the path.” He pointed to a narrow track above the field. “They went on by.”
-
-Joshua closed the knife. “You saw where?”
-
-“Toward the bend. After that I was at the post.”
-
-The man lifted the maul, set it against the fence, and unwound the last of the wire from his arm. Joshua mounted. The deputy had reached the near edge of the bend, still in the open, though laurel screened the road beyond him. The creek ran on the downhill side, and the mare took two quick steps before slowing on the ice.
+Joshua started after the deputy, who had reached the near edge of the bend. Laurel screened the road beyond him; the creek ran on the downhill side.
 
 A shot cracked over the water. The deputy’s horse sprang sideways. The man slipped from the saddle, struck the road on his shoulder, and rolled against the bank. His horse came back across the track with the loose reins swinging.
 
@@ -150,6 +134,8 @@ The deputy’s eyes moved to him. “What’s your name?”
 
 “Joshua Brennan.”
 
+He had wanted the man to wait at the mill. Now the name could do no more for him than the folded cloth beneath Joshua’s hand.
+
 The deputy moved his lips once more. Joshua bent close, but the words broke apart under the sound of the water. The man raised a finger toward the road. Joshua waited while he drew another breath.
 
 “The mill,” the deputy said.
@@ -174,7 +160,7 @@ The deputy tried to shift his weight. The pad moved under Joshua’s palm, and f
 
 The deputy turned his head until the horse was in view. It had lowered its nose toward a clump of dry grass at the roadside, and the rein hung in a loop without pulling against the bit.
 
-Joshua took the end of the neckcloth and tried to wind it around the man’s body. It was too short. He held the pad with one hand and drew his belt out with the other, but the buckle would not lie where it could be fastened without moving him. Joshua laid the belt on the road and put his hand back over the wound.
+Joshua tried to secure the pad with his neckcloth, then with his belt, but neither would fasten without moving the deputy. He laid the belt on the road and pressed his hand back over the wound.
 
 The deputy’s breathing came in short pulls. His coat had opened across his chest, and Joshua drew the free side over him while water ran beneath the ice at the edge of the ditch. No one appeared on the road above the bend.
 
@@ -202,17 +188,11 @@ The deputy drew a breath. It stopped halfway. Joshua waited for the next and kep
 
 He lifted the hand from the coat once more. The fingers fell back when he let them go. Joshua pressed the pad a little longer. Then he eased his hand away and folded the coat across the man’s chest.
 
-The deputy’s pistol had worked loose against his hip when he fell. Joshua lifted the coat and settled the weapon back in its holster, drawing the flap over it. The folded paper remained inside the coat. He moved the hat from the wet road and laid it beside the man’s shoulder.
+The deputy’s pistol had worked loose when he fell. Joshua settled it back in its holster and drew the flap over it. The folded paper remained inside the coat.
 
-His own hands were red to the wrists. He dipped them in the water at the ditch and rubbed at the skin. The cold took the color from his fingers, but the blood stayed in the creases. He crouched with his hands in the stream until the deputy’s horse pulled against the branch. Then he got up and went to it.
+Joshua washed his hands in the ditch, but blood stayed in the creases. The deputy’s horse pulled against the branch; Joshua freed its rein and led it to a stout sapling on level ground. He loosened the girth a hole and took the blanket from behind the saddle.
 
-The rein had twisted around a twig, and Joshua freed it and led the horse a few steps farther from the ditch, where the ground was level. He checked the girth, which had slipped toward the animal’s belly, and loosened it a hole. The horse stood while he knotted the rein around a stout sapling.
-
-A blanket was tied behind the saddle, and Joshua loosened its straps and lifted it down, keeping the buckles from striking the horse’s side. He carried it to the deputy and shook out the folded end, and a little dry grass fell from it onto the road. He brushed the grass away, laid the blanket over the man, and tucked the edge beneath his boots to keep the wind from lifting it.
-
-Mud had dried along the deputy’s cheek where he had struck the road. Joshua dipped a corner of the blanket in the ditch and wiped the dirt away, turning the cloth to a clean fold when grit came off on it. He left the man’s face uncovered. The collar of the coat had turned inward; Joshua drew it out from beneath the man’s neck and fastened the upper button.
-
-The neckcloth had fallen to one side. Joshua put it back beneath the coat and drew the coat over the man’s exposed wrist. He took his own belt from the road and buckled it around his waist. The deputy’s hat remained beside him; Joshua set it on the blanket, with the brim turned up from the wet ground.
+He laid the blanket over the deputy, tucking it beneath his boots. Mud had dried on the man’s cheek. Joshua wet a corner of the blanket and wiped it away, leaving his face uncovered. He put the neckcloth beneath the coat and set the deputy’s hat on the blanket. Then he buckled his own belt around his waist.
 
 Below the road a branch snapped. Joshua turned. Caleb stood in the creek bed with his rifle in one hand. He climbed onto a stone at the foot of the bank and stood between two laurel stems.
 
@@ -222,7 +202,7 @@ Below the road a branch snapped. Joshua turned. Caleb stood in the creek bed wit
 
 Caleb looked at the man on the road. “Can he get up?”
 
-“He’s dead.” Caleb set the rifle butt on the stone and reached for a root. He climbed partway, then stopped below the lip of the bank.
+“He’s dead,” Joshua said. Caleb set the rifle butt on the stone and reached for a root. He climbed partway, then stopped below the lip of the bank.
 
 “Where are Rafe and Larkin?” Joshua asked.
 
@@ -249,6 +229,8 @@ Joshua kept one hand on the deputy’s coat. “There was a man at the gate. I s
 Caleb shifted the rifle into his other hand. Water dripped from the hem of his trousers onto the stone.
 
 “Did he see me?”
+
+Joshua had not seen who fired. Caleb stood below the bank with a rifle, and the deputy could no longer answer for himself.
 
 “He went before you came up.”
 

@@ -118,7 +118,7 @@ He had stood in Tyler’s dark scale room that March morning with one hand on th
 
 Joshua had left by the back and taken the steep trace, riding above Harper’s place through the laurel. A man had called out below him and a gun had fired. By the time he reached Margaret’s yard, Jacob was in irons. He had not seen the boy who was shot until Harper brought him on the sled.
 
-The wheel turned steadily. Joshua went to the hopper and poured in the corn he had left there, lifting the sack a little at a time so the kernels did not spill over the rim.
+The wheel turned steadily. Joshua went to the hopper and poured in corn from the sack, lifting it a little at a time so the kernels did not spill over the rim.
 
 ---
 
@@ -198,6 +198,8 @@ Joshua went back inside and lifted the tally board from its nail behind the door
 
 He set the board against the window frame, facing the last light. Caleb stood close beside him as Joshua wrote *Matthew* in the clear space below the weights.
 
+He had kept the name from Jacob in the yard and from Margaret on the road to Statesville. Tom Burleson had done nothing, and men were on their way to his door. Joshua could not keep the name to himself and leave them there.
+
 Caleb steadied the board with one hand while he read the name. Joshua laid the chalk on the window frame and took the rag from the sill. He rubbed the letters out, pressing the rag into the grain until no writing remained; then he hung the board back on its nail.
 
 “Where were you?” Caleb asked.
@@ -238,7 +240,7 @@ Caleb held the door frame. “You’ve known since then.”
 
 “Nothing.”
 
-Caleb took his hand off the frame. “You went all the way to Statesville with her. You sat there with us.”
+Caleb took his hand off the frame. “You went all the way to Statesville with her. You sat there beside her.”
 
 Joshua picked up the chalk from the window frame and set it on the shelf. Caleb moved aside to let him pass.
 
@@ -390,6 +392,8 @@ Tom kept his hand on the door. “You knew it before yesterday?”
 
 “You knew I hadn’t done it.” Tom drew the door nearly shut behind him. “He’ll come for his sack.”
 
+Joshua had thought keeping Matthew’s name quiet might keep the boy safe. Tom’s father had brought a gun to his own door because the name was still hidden.
+
 Joshua let the gate close. On the path below the field, Caleb was asking Boone whether he could get away for a few days. Boone said he could if his brother tended the stock. Rafe walked beside them, tapping the stick against the hard places in the road.
 
 ---
@@ -455,3 +459,5 @@ Caleb looked at the three men in the yard. Boone was mounting again. Larkin’s 
 “Rafe, Boone, Larkin,” he said. “Bring them round to the road.”
 
 Joshua took his bridle from the peg and went to the mare.
+
+Harper was expecting him at the barn. Joshua could go down there now and keep his word, or ride with Caleb and the men who meant to find Matthew.

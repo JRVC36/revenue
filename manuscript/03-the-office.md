@@ -16,7 +16,7 @@ Down at the tailrace bridge William Harper’s brown mare already stood blowing 
 
 They turned south together along the cove trace without another word.
 
-At the turnpike fork Hoss Tyler’s frame storehouse sat shuttered under the hemlocks, though a yellow tallow dip moved behind the oiled paper of the counting-room window. Iron scale weights clinked once inside as Tyler weighed out blasting powder or coarse salt for an early teamster. Neither horseman drew rein. Below the store their horses’ shoes rang sharp on frozen red ruts, then snapped thin ice skinning the mule puddles where ore wagons had churned past Cranberry Forge.
+At the turnpike fork Hoss Tyler’s frame storehouse sat shuttered under the hemlocks, though a yellow tallow dip moved behind the oiled paper of the counting-room window. Iron scale weights clinked once inside; Tyler might be weighing out blasting powder or coarse salt for an early teamster. Neither horseman drew rein. Below the store their horses’ shoes rang sharp on frozen red ruts, then snapped thin ice skinning the mule puddles where ore wagons had churned past Cranberry Forge.
 
 River fog hung thick over the bloomery dam, though the big undershot wheel was already turning inside its ice-slicked frame. Every four breaths the trip-hammer fell with a dull iron thud that shook wet hemlock needles off the boughs along the road. Under the open shed roof two soot-blackened striker boys dragged a white-hot loop of charcoal iron from the hearth to the anvil block with long tongs. Across the yard, stacked dry under the porch eaves of the company office out of the frost, leaned six red-and-white level rods and three iron-shod surveyor’s tripods left overnight by the Pennsylvania party. Beyond Cranberry Creek the road climbed out of the laurel gorge and crossed the wide, treeless frost-flat called the Old Fields of Toe. Dead sedge stood knee-high in silver rime. Crows walked stiff-legged among the dry cattle droppings without rising as the two mares trotted past.
 
@@ -52,7 +52,7 @@ Harper drank half a dipper from the cedar bucket by the door and leaned an elbow
 
 “Went across five minutes back, Mister Harper,” the boy said. He shut *Deed Book D* with both hands and slid it toward the rack. “Had me pulling Cranberry and Harrell’s township books since Tuesday morning for that revenue gentleman across the street.”
 
-Harper set the tin dipper back on its nail without haste. His gaze met Joshua’s once across the oak rail without expression. Then he turned toward the street glare.
+Harper set the tin dipper back on its nail without haste. His gaze met Joshua’s once across the oak rail. Then he turned toward the street glare.
 
 “Door’s latched open upstairs,” was all Harper said.
 
@@ -74,7 +74,7 @@ Down in the valley a church bell struck twelve slow iron strokes. When the twelf
 
 Old Squire Wiseman cleared his throat once. “We had a deputy collector up from Statesville two summers back, Mister Parrish. Took chicken dinner at the boardinghouse, rode three miles out Cane Creek, and went back down the mountain before frost.”
 
-“Congress altered the service two Augusts ago, Squire,” Parrish said. “The old district supervisors were abolished in seventy-six. Agents in my corps answer to no county party committee, and I do not touch one cent of public money across this table. All tax receipts pass by draft or stamp through Collector Mott’s office at Statesville. Every moiety and informer’s share was repealed six summers back. Ten seizures in Mitchell County or none between today and grass adds not a dime to my salary.”
+“Congress altered the service two Augusts ago, Squire,” Parrish said. “Agents in my corps answer to no county party committee. Tax receipts pass through Collector Mott’s office at Statesville. Every moiety and informer’s share was repealed six summers back. Ten seizures in Mitchell County or none between today and grass adds not a dime to my salary.”
 
 He drew the upper white paper slip half an inch further from the sheep-bound volume without opening the board.
 
@@ -146,7 +146,7 @@ Parrish looked six inches left to Harper. “And down at the turnpike forks abov
 
 Nobody in the half-circle answered him. Squire Wiseman studied the brick courthouse cornice across the street. The Grassy Creek magistrate pared a thumbnail with a shut pocketknife.
 
-Parrish pressed a strip of white blotter once over his two lines, closed the canvas book, and stood erect.
+Parrish pressed a strip of white blotter over his two lines, closed the canvas book, and stood erect.
 
 “I am obliged to you for riding twenty-two miles in October frost, gentlemen,” he said. “This room stands open every Tuesday and Thursday until spring whenever a landowner cares to read how the statute touches an adjoining line or an unpaid mortgage before trouble begins. Any man who climbs that stair on his own boots speaks with me alone, and no clerk sits behind the door.”
 

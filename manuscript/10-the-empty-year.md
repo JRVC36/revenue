@@ -30,6 +30,8 @@ Caleb took the rope. Rafe walked on one side of the mule and Boone on the other,
 
 Joshua went back to the mill and opened the first of his own sacks. He had set it beside the hopper before leaving for Statesville. He shook it once to loosen the corn at the bottom, then rolled the mouth down and waited for the pond.
 
+The same stones had ground Jacob’s corn. Joshua had opened the gate for these men knowing where the chop would go. He could not bring Jacob home by keeping the water shut.
+
 ---
 
 In May, Margaret sent Caleb up for him while the morning ground still held the cold. A plow stood at the edge of her lower field, its handles resting against the fence. Matthew’s bay mule waited in harness with the traces loose.
@@ -110,7 +112,7 @@ The woman tied the white sack and braced her shoulder under it while Joshua lift
 
 Caleb wound the rope over his arm. “Boone’s wife has her nephew watching the turnpike. If he sees the revenue, she’ll send word up.” He followed the cousin down the path.
 
-Before supper the woman came past the mill again with a covered pan in the crook of her arm, walking toward the ridge. In the morning Caleb led a mule up and lashed the brown sack across its back.
+Before supper the woman came past with a covered pan, walking toward the ridge. Caleb collected the brown sack the next morning.
 
 ---
 
@@ -190,6 +192,8 @@ Caleb went to the ruts and looked uphill. Brown water still ran across the track
 
 “Your yard’s open to the road.” Harper dropped the wet cloth onto the barn floor. “They shot that boy behind my barn. You know where he fell.”
 
+Joshua remembered the weight of Lish under the sheet on the sled. He had held the boy’s shoulder steady all the way up North Fork, and now he had helped bring whiskey back to Harper’s barn.
+
 Rafe lowered the stick he had been holding. The cattle came around the bend, their hooves slipping in the new mud, and Harper waited for the man leading them to pass the yard before he spoke again.
 
 Joshua went inside and knelt beside the loose board. The space below the floor was dry. He slid the straw to one side with his hand; there was room for the kegs between the stone piers.
@@ -218,13 +222,15 @@ After she left, Joshua set the pouch on the counter. He took out the two notes, 
 
 “That’s what I have.”
 
+Joshua had counted on paying the whole of it. Six dollars left unpaid would still be there when the next interest came due.
+
 Hoss drew a sheet of ruled paper from beneath the counter and laid it beside the money. At the top was Joshua’s name. He wrote the date and the sum received, then turned the sheet toward him. The principal stood at four hundred dollars; the year’s interest was twenty-four. Hoss put the six dollars still owing on the next line.
 
 “I’ll bring the rest,” Joshua said.
 
 Hoss folded the notes and put them with the coins in his cash drawer. “I’ll give you a receipt for this.”
 
-He wrote it on a narrow slip and sanded the ink. Joshua waited while he shook the sand back into its box, then brushed away a little that had caught in the crease and handed him the slip.
+He wrote it on a narrow slip and sanded the ink. Joshua waited while Hoss shook the sand back into its box, then brushed away a little that had caught in the crease and handed him the slip.
 
 Joshua folded it and put it in the empty pouch.
 

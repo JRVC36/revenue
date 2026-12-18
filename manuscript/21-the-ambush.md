@@ -154,7 +154,7 @@ The woman came down from the gate, leaving the cow tied to the post. “Is there
 
 “Send him on. Ask there.”
 
-She turned and ran back up the road. The cow pulled against the rope when she passed, and she stopped long enough to draw the knot higher on the post. Joshua took off his coat and put it beneath Parrish’s head while the deputy kept pressure on the cloth.
+She turned and ran back up the road. The cow pulled against the rope when she passed, and she stopped long enough to draw the knot higher on the post. Parrish lay back on the road. Joshua took off his coat and put it beneath Parrish’s head while the deputy kept pressure on the cloth.
 
 “I can sit,” Parrish said.
 
@@ -225,6 +225,8 @@ Joshua kept his hands on the edge of the table. “I called to Caleb.”
 Joshua turned toward the window. Harper’s son was at the trough below, giving the gelding water from a bucket. A strip of cloth had been tied around the animal’s near foreleg, and the boy waited while it drank.
 
 “Rafe Winters,” Joshua said.
+
+Once he had written Matthew’s name where Rafe could see it and rubbed it away again. These names would stay on the page, and Caleb would know who had put his there. Joshua could not give the clerk a shot he had not seen in place of the men he had.
 
 The clerk wrote both names and turned the sheet so the justice could read it. Joshua stood close enough to read the top line, where the clerk had written *The Whistlers* above the account. Below it were the words he had given about the men in the road.
 

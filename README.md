@@ -3,7 +3,7 @@
 **A novel. Western North Carolina, 1878–1881.** The whiskey tax at ninety cents on the proof gallon, and
 the law that takes the land underneath the still. A railroad is coming the whole time and never shows up.
 
-Status: **All 28 main-story chapters are drafted and a local editorial revision is ready for review.** Prior versions of Chapters 9–13 received qualified primary approval; other revisions remain under review except for specific decisions in the revision log. Chapters 14–28 await broader author review. The separate three-document epilogue is unwritten, and important historical and legal research remains open. The [revision log](docs/editorial-revisions.md) records the changes and their overlap with—but not wholesale adoption of—the [frozen 1–17 proposal](editorial-review/README.md). The earlier draft is [preserved](snapshots/pre-editorial-revisions/README.md). Drive snapshots predate this local revision; see [sync status](docs/drive-sync-status.md).
+Status: **All 28 main-story chapters are drafted and a local editorial revision is ready for review.** Prior versions of Chapters 9–13 received qualified primary approval; other revisions remain under review except for specific decisions in the revision log. Chapters 14–28 await broader author review. The three-document epilogue is drafted locally for author review, and important historical and legal research remains open. The [revision log](docs/editorial-revisions.md) records the changes and their overlap with—but not wholesale adoption of—the [frozen 1–17 proposal](editorial-review/README.md). The earlier draft is [preserved](snapshots/pre-editorial-revisions/README.md). Drive snapshots predate this local revision; see [sync status](docs/drive-sync-status.md).
 
 ## Start here
 

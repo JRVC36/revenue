@@ -44,6 +44,8 @@ Margaret looked at the money. “If they don’t call Jacob on Monday?”
 
 “Then we’ll need more than this.”
 
+Joshua had counted the money twice before he left the mill. It had seemed more in his hand there, when he was not looking at the road it had to cover.
+
 She drew her two dollars back, less the half she had set aside, and wrapped the coins in a corner of her handkerchief while Joshua gathered his own into the sacking. The half-dollar stayed on the table.
 
 Caleb came in from the shed with a currycomb and an empty water pail. He set the pail beside the hearth, and Margaret gave him the half-dollar.
@@ -136,9 +138,9 @@ The clerk set the government’s paper to one side. “You can leave a statement
 
 He slid a blank sheet toward her and placed his pen beside it. Joshua put his hand to the sacking of coins inside his coat, then let his hand fall. Margaret folded the old deed along its creases before she touched the pen. She set both deeds on the oilskin within reach of her left hand.
 
-The clerk moved the inkwell nearer the window. Margaret dipped the pen and wrote in short, upright strokes. Joshua stood at her shoulder, his hand near the corner of the sheet. She wrote that she claimed the forty acres on Elk Cove Creek named by the United States and asked to answer what had been brought against them. Below that she signed her name.
+The clerk moved the inkwell nearer the window. Margaret dipped the pen and wrote in short, upright strokes. Joshua stood at her shoulder, his hand near the corner of the sheet. She wrote that she claimed the forty acres on Elk Cove Creek named by the United States and asked to answer the claim against her land. Below that she signed her name.
 
-On the last letter the nib caught in the paper. She lifted it, and a small bead of ink remained at the foot of her name. The clerk handed her a piece of blotting paper, and she laid it over the wet line, pressed it with the side of her finger, and lifted it by one corner.
+On the last letter the nib caught in the paper. She lifted the pen, and a small bead of ink remained at the foot of her name. The clerk handed her a piece of blotting paper, and she laid it over the wet line, pressed it with the side of her finger, and lifted it by one corner.
 
 “Will you put it with the land papers?” she asked.
 
@@ -212,6 +214,8 @@ Jacob’s thumb moved over the cuff again. “Is Caleb using him?”
 
 Jacob turned to Joshua. “If you find Matthew, tell him to come home. There’s work for him there.”
 
+Joshua had heard Matthew give Parrish the day. Jacob was offering the boy work at home, and Joshua could not tell him where to find him.
+
 “I’ll tell him,” Joshua said.
 
 A man at the table called Jacob’s name. The deputy stepped away from the bench. Jacob took Margaret’s hand for a moment, the shirt held between his arm and his coat, then followed the deputy toward the front of the room.
@@ -274,11 +278,15 @@ Jacob’s lawyer asked whether Tyler had seen either of them make the whiskey.
 
 “There was no fire,” Jacob’s lawyer said to the jurors. “Nobody has told you he saw my client make that whiskey.”
 
+Joshua had held on to Kerr’s answer about the cold fire. Now Tyler’s book lay open beside it, and the jurors had heard what Jacob brought to the store. He watched them instead of looking at his brother.
+
 The lawyer for the United States laid his hand on the open book. “He brought it to Tyler. You have that and the still in the barn.”
 
 Afterward the jurors left the room, and Margaret kept her hands around the strap of her bag while people moved past them and the seats emptied and filled again. At the front, Jacob had set the shirt on the table. He picked at a loose end of thread on his coat, wound it twice around his finger, and broke it off.
 
 When the jurors came back, their verdict was guilty. The sentence was two years and a fine.
+
+Joshua had known the court could send Jacob away. He had reckoned on the cost of the road and the days away from the mill; he had not found a way to reckon those two years.
 
 Joshua put his hand inside his coat. The coins lay in their sacking where he had tied them that morning. Margaret had risen. Jacob stood at the front with the shirt under his arm. He looked toward her, and she lifted her hand. The deputy led him through the door by which he had entered.
 
@@ -360,7 +368,7 @@ At the mill he untied the sacking of money and poured what remained onto the des
 
 ---
 
-On Saturday morning Caleb came up the mill path with Rafe Winters and Boone Pritchard. A mule followed on a rope, two sacks of corn balanced across its back. Caleb led it through the door yard and stopped beside the scale.
+On Saturday morning Caleb came up the mill path with Rafe Winters and Boone Pritchard. A mule followed on a rope, two sacks of corn balanced across its back. Caleb led the mule through the door yard and stopped beside the scale.
 
 “Yours?” Joshua asked him.
 

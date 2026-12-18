@@ -10,7 +10,7 @@ Six eggs lay in the bottom under a cloth. Joshua lifted the cloth clear and coun
 
 “She has more. He’ll get them Monday.”
 
-Joshua took two and found a cup to stand them in. Larkin stayed by the gate until the water filled the flume and the wheel picked up its weight; then they went inside together.
+Joshua took two and found a cup to stand them in. He had not meant the warning to cost her a trip to the store, and she had sent him part of what she would have sold there. He could not give the eggs back without refusing her thanks as well. Larkin stayed by the gate until the water filled the flume and the wheel picked up its weight; then they went inside together.
 
 “Rafe brought Boone’s meal over,” Larkin said. “Boone’s sister had the boards up before dark.”
 

@@ -20,7 +20,7 @@ Jacob set his bundle down. He had a small paper packet in one hand. His beard wa
 
 Jacob picked up the bundle and stepped into the yard. “I came up the branch road with the wagon.”
 
-Joshua closed the gate. For a moment neither of them moved. Water ran through the flume behind him, slipping over the edge where the board had come away.
+Joshua closed the gate. For a moment neither of them moved. He had expected Jacob on horseback with Caleb, not standing alone with wet boots and bread from a stranger. Joshua wanted to take the bundle from him, but Jacob had picked it up again. Water ran through the flume behind them, slipping over the edge where the board had come away.
 
 “What’s in the packet?” Joshua asked.
 
@@ -76,7 +76,7 @@ The bay mule was gone from the shed. Margaret had set a pail at the well and lef
 
 Margaret came out carrying a bowl and stopped on the threshold. Jacob lifted his hat, and she set the bowl down on the step and crossed the yard to him. He put the bundle on the ground before she reached him.
 
-They stood close together. Margaret held his face between her hands and turned it toward the light. A strand of her hair had come loose at her temple. Jacob caught it between two fingers and tucked it back.
+They stood close together. Margaret held his face between her hands and turned it toward the light. A strand of her hair had come loose at her temple. Jacob caught it between two fingers and tucked it back. Joshua kept the pail in his hand. For two years he had come into this yard expecting to find Margaret alone; he was glad to see Jacob there and did not yet know where to put himself.
 
 “You’re cold,” she said.
 
@@ -214,7 +214,7 @@ He lifted the blade. “I thought you had them over by the fence.”
 
 He set the hoe where she pointed and drew it toward him. The first stroke pulled up a clod with a root through it. Margaret stooped, shook the earth off the root, and laid it outside the bed. She spaced the onion sets in the shallow furrow while Jacob followed with the hoe, drawing a little soil over each one.
 
-The handle rubbed a red place across the base of his thumb, and he shifted his grip; at the end of the row Joshua took the hoe and turned it so the worn face of the handle lay against his palm.
+The handle rubbed a red place across the base of his thumb, and he shifted his grip. Joshua had seen Jacob work a longer day with that hoe without stopping. At the end of the row he took it and turned it so the worn face of the handle lay against his palm.
 
 “The wood’s raised,” Joshua said. “I’ll shave it down.”
 

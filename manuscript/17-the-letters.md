@@ -54,19 +54,19 @@ The man held the hat against his coat. “Three. They went toward the bend. I wa
 
 The man with the badge looked up from his notebook. Joshua stood with his hands at his sides. Water knocked against the stones below the road. The man closed the notebook and returned it to his coat.
 
-Joshua stepped to the edge of the ditch. From there a strip of Caleb’s sleeve showed below the lip of the bank, between two laurel stems. Caleb drew his hand back when Joshua moved nearer. Behind Joshua, the man from the gate had set the deputy’s hat on the blanket and was untying a coil of rope from the mare’s saddle. Joshua stayed at the edge until the man with the badge called him.
+Joshua stepped to the edge of the ditch. From there a strip of Caleb’s sleeve showed below the lip of the bank, between two laurel stems. Caleb drew his hand back when Joshua moved nearer.
+
+Joshua had told the man about the rifle on the road. He had not told him Caleb was below the bank. He could still call out before the man left; he stood where he was. Behind Joshua, the man from the gate had set the deputy’s hat on the blanket and was untying a coil of rope from the mare’s saddle. Joshua stayed at the edge until the man with the badge called him.
 
 “We’ll need to get him off the ground,” he said.
 
 “I have a sled by the gate,” the other man said. “It’s small, but it will carry him as far as the shed.”
 
-He picked up the hat and gave it to Joshua, then went down the road with the coil over his arm. The man with the badge followed as far as the sapling where the deputy’s horse stood, then loosened the knot and led it away from the creek. He rubbed its neck while Joshua lifted his own coat from under the deputy’s head. He folded it over his arm.
+He picked up the hat and gave it to Joshua, then went down the road with the coil over his arm. The man with the badge followed as far as the sapling where the deputy’s horse stood, then loosened the knot and led it away from the creek. He rubbed its neck while Joshua lifted his own coat from under the deputy’s head. Joshua folded it over his arm.
 
-A few minutes later the man from the gate returned, pulling the sled by its drawrope; one runner scraped on a patch of bare earth, and the coil hung over his shoulder. Joshua put the hat on the ground and took the blanket at the deputy’s shoulders; the man with the badge lifted at his feet, and they lowered him onto the boards. Joshua set the hat beside the deputy’s boots. The man from the gate tied the spare rope across the blanket, passing it beneath a crosspiece so it would hold on the slope.
+The man returned with the sled. Joshua and the officer lifted the deputy onto it, and the gate owner tied the blanket down for the slope. Together they pulled him to the shed.
 
-They pulled the sled toward the gate, with Joshua at the front and the other two holding it back when the runners slid too fast. The man’s shed stood a short distance inside the fence, and they carried the sled through and set it under the roof. The man brought a clean feed sack to put beneath the deputy’s head.
-
-The man with the badge asked where he could find another horse and a wagon, and the gate owner offered his own team and went to fetch it. Joshua took the deputy’s horse to the water trough. When it had drunk, he led it beneath the shed and tied it where it could reach the hay.
+The gate owner went to fetch his wagon and team. Joshua watered the deputy’s horse and tied it beneath the shed where it could reach the hay.
 
 “I’ll stay till someone comes,” the man with the badge said.
 
@@ -102,6 +102,8 @@ The man wrote, then asked whether the deputy had spoken after he fell. Joshua to
 
 The man closed his book. He thanked Joshua for the chair and carried it back to the door. Joshua stayed there until the rider had gone, then lifted the cover and set it over the stone.
 
+The man had asked about the road, not the creek below it. Joshua had let the answer stand. Caleb had been there with his rifle after the shot; Joshua still did not know who had fired, and the officer had ridden away without Joshua telling him Caleb was there.
+
 ---
 
 In March the creek rose against the lower fence, and Joshua found one post leaning with the wire that held its rails together caught under a mat of leaves. He went to Margaret’s for a spade and met Caleb at the shed. The bay mule stood inside with a fresh rub on his shoulder.
@@ -134,6 +136,8 @@ At dinner Margaret cut bread at the table. Joshua sat near the window, and Caleb
 
 “No one has brought it.” She set the knife down. “If they want me to answer something, they can send it again.”
 
+Joshua had put the paper back in the deputy’s coat. He could still see the man holding its fold between two fingers on the road. Margaret did not know what had been written inside it, and neither did he.
+
 Caleb turned his boots toward the hearth. A little steam rose from the toes.
 
 “I’m taking the mule up to Winters’s this afternoon,” he said.
@@ -147,6 +151,8 @@ Caleb turned his boots toward the hearth. A little steam rose from the toes.
 Caleb looked at Joshua. “Will you go by the fork when you leave? Rafe wants to know who’s on the road.”
 
 “I won’t watch it for him.”
+
+The last time he had seen Caleb with a rifle on that road, a man had died. Joshua had not seen the shot. He would not help them watch for another rider.
 
 “The turn is only a little way past your mill.”
 
@@ -170,7 +176,7 @@ One morning a man asked him to leave his name out. Joshua held the book open at 
 
 The man gave his name. He waited outside while Joshua ground, then tied the sack shut and carried it away himself.
 
-Another afternoon the wheel slowed with grain still in the hopper. Joshua shut the feed and went out to the headrace, where a limb had lodged across the gate and caught a bank of leaves behind it. He pulled off his shoes and stockings and waded in above his ankles to work the limb loose. The leaves broke apart and went down through the opening, and the wheel found its speed again. He hung his stockings on the rail while he finished the sack.
+Another afternoon a limb caught a bank of leaves across the headgate. Joshua waded in to free it; afterward he hung his wet stockings on the rail while the wheel finished the sack.
 
 Joshua sold meal from the toll box when he could spare it. A little money went into the drawer beneath his description of the land. By harvest a folded five-dollar note lay there with a roll of half-dollars. He counted the coins at the table, wrapped them again, and put them with the note.
 
@@ -275,6 +281,8 @@ She looked up. Caleb had his hand on the edge of the table. The leather he had h
 “It’s better,” Caleb said.
 
 “I’ve told him that.” She touched the unfinished sheet. “I haven’t finished the letter.”
+
+Joshua had carried Jacob’s request for Matthew to come home out of the courtroom. Caleb had told the boy not to come back. Jacob’s letter lay between them, asking them all to stay alive until he returned.
 
 Caleb held out his hand. Margaret gave him Jacob’s page. He read it by the window, keeping it above the damp ring left by a cup. He read the last lines again, then laid the page under the edge of the salt dish.
 

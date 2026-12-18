@@ -30,8 +30,8 @@ STATUS = (
     "Prior versions of Chapters 9–13 had qualified primary approval; the new revisions "
     "remain under review except for specific author decisions recorded in the revision log. "
     "The separate 1–17 editorial proposal was "
-    "not adopted wholesale, although some changes overlap. The documentary epilogue "
-    "is not yet drafted. Drive snapshots predate this local revision and may also have "
+    "not adopted wholesale, although some changes overlap. The documentary epilogue is a "
+    "new draft for review. Drive snapshots predate the epilogue and may also have "
     "later edits or comments; there is no two-way synchronization."
 )
 
@@ -69,6 +69,21 @@ def load_chapters(source: Path = SOURCE) -> list[dict]:
     return chapters
 
 
+def load_epilogue(source: Path = SOURCE) -> dict:
+    path = source / "epilogue.md"
+    raw = path.read_text(encoding="utf-8").strip()
+    if not raw.startswith("# Epilogue\n\n"):
+        raise ValueError("epilogue.md: expected Epilogue heading")
+    body = raw[len("# Epilogue\n\n"):]
+    blocks = [re.sub(r"\s*\n\s*", " ", part.strip())
+              for part in re.split(r"\n\s*\n", body) if part.strip()]
+    if (blocks.count("---") != 2 or any(b.startswith("#") or ("---" in b and b != "---") for b in blocks)
+            or "**" in body or "`" in body or "[[PAGE_BREAK]]" in body
+            or 2 * len(ITALIC_RE.findall(body)) != body.count("*")):
+        raise ValueError("epilogue.md: expected three documents and supported markup")
+    return {"raw": raw, "blocks": blocks}
+
+
 def render_markdown(chapters: list[dict]) -> str:
     out = ["# REVENUE — Working Manuscript", "", f"**{STATUS}**", "", "## Contents", ""]
     for chapter in chapters:
@@ -76,9 +91,10 @@ def render_markdown(chapters: list[dict]) -> str:
         if n in ACTS:
             out.extend([f"**{ACTS[n]}**", ""])
         out.append(f"- [Chapter {n}: {chapter['title']}](#chapter-{n})")
-    out.append("")
+    out.extend(["- [Epilogue](#epilogue)", ""])
     for chapter in chapters:
         out.extend([f'<a id="chapter-{chapter["number"]}"></a>', "", chapter["raw"], ""])
+    out.extend(['<a id="epilogue"></a>', "", load_epilogue()["raw"], ""])
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -116,7 +132,7 @@ def render_html(chapters: list[dict]) -> str:
                 out.append("</ol>")
             out.append(f'<h3>{html.escape(ACTS[n])}</h3><ol start="{n}">')
         out.append(f'<li><a href="#chapter-{n}">{html.escape(chapter["title"])}</a></li>')
-    out.extend(["</ol>", "</nav>"])
+    out.extend(["</ol>", '<p><a href="#epilogue">Epilogue</a></p>', "</nav>"])
     for chapter in chapters:
         n = chapter["number"]
         if n in ACTS:
@@ -129,7 +145,13 @@ def render_html(chapters: list[dict]) -> str:
             else:
                 out.append(f"<p>{inline_html(block)}</p>")
         out.append("</section>")
-    out.extend(["</main>", "</body>", "</html>"])
+    out.extend(['<section class="chapter" id="epilogue">', '<h2>Epilogue</h2>'])
+    for block in load_epilogue()["blocks"]:
+        if block == "---":
+            out.append('<p class="scene-break" role="separator" aria-label="Document break">* * *</p>')
+        else:
+            out.append(f"<p>{inline_html(block)}</p>")
+    out.extend(["</section>", "</main>", "</body>", "</html>"])
     return "\n".join(out) + "\n"
 
 
