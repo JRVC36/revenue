@@ -10,7 +10,7 @@ Thirty yards below the stopped waterwheel, the narrow log bridge crossed his rac
 
 The mule had shied at the white spill of creek water. Both hind hooves hung over the downstream edge, six feet above jagged slate. The weight of four bushels—more than two hundred pounds of shelled corn—dragged its hindquarters sideways. Its front shoes gouged white splinters from the wet oak. Its belly sank hard onto the logs.
 
-“Hold his head up!” Matthew shouted from the bank. “Don’t let him roll in that ditch, Uncle Joshua—I still owe twelve dollars on my half of that mule at Hoss Tyler’s!”
+“Hold his head up!” Matthew shouted. “Uncle Joshua, don’t let him roll!”
 
 Caleb dropped the brown mare’s rein and jumped into the knee-deep icy water below the bridge.
 
@@ -24,9 +24,9 @@ Matthew wiped wet hair from his eyes and pinched the bottom corners of both fall
 
 Caleb climbed out of the race ditch. Dark creek water streamed from his trouser cuffs. Before touching the corn, he walked to the mule’s hip and lifted the leather strap where a skipped buckle hole had rubbed the skin raw above the hock during the scramble. He drew the tongue one notch tighter and tucked the strap end.
 
-“Should’ve let the old mare lead him close,” Matthew muttered, heaving one sack onto the mill porch. “Water’s loud after midnight.”
+“Should’ve let the old mare lead him close,” Matthew muttered, heaving one sack onto the mill porch. “I still owe Hoss for my half of him.”
 
-“Little water left to be loud,” Joshua said. He leaned the ash pole back against the logs. “Bring your father’s corn inside before the fog damps the cloth.”
+“Little water left in it,” Joshua said. He leaned the ash pole back against the logs. “Bring your father’s corn inside before the fog damps the cloth.”
 
 ---
 
@@ -34,21 +34,21 @@ Inside the dim millhouse Caleb swung two sacks from the mare’s back onto his s
 
 Matthew dragged Jacob’s fourth sack over the threshold. He blew dry chaff off his lip.
 
-“Father shelled eight bushels out of the back crib last night,” Matthew said. “And Mother wants half a peck out of the clean bag ground fine for bread if your sieve cloth ain’t torn, Uncle Joshua—seven pounds’ll carry our skillet past Sunday. We’re scraped down to the bottom of the meal chest.”
+“Mother wants half a peck ground fine for bread,” Matthew said. “We’re at the bottom of the meal chest.”
 
 “Set the bread sack by itself, then,” Joshua said.
 
 He hooked his hanging iron scale into the ears of the first two-bushel bag. The brass weight slid out until the beam hung level. “One hundred and fourteen pounds less two for the sack,” Joshua said. “Full fifty-six to the bushel. Dry corn.”
 
-Matthew kept his eyes on the brass weight. His thumb worked against his frayed breeches seam. “Wagons that went over Jonas Ridge to Morganton last month barely got twenty-five cents a bushel when town buyers paid silver at all,” the boy said. “Eight bushels brings two dollars for hauling two days down and two days back, feeding two mules out of the load.”
+Matthew kept his eyes on the brass weight. “A man could haul that to Morganton and come back with less than he started, after feeding the mules.”
 
 Joshua unhooked the sack. “Your father hasn’t wagoned shelled corn to Morganton since spring.”
 
 Matthew shut his mouth and took the lower corner. Together they hoisted the bag breast-high and poured the hard yellow kernels into the wide pine hopper above the millstones.
 
-Joshua took his toll according to how close he set his stones. When he lowered the upper French buhrstone almost touching the granite bedstone to grind soft white meal for a woman’s bread pan, he took seven pounds out of every fifty-six-pound bushel. When he turned the iron adjusting screw half a round to lift the upper stone the thickness of shoe leather and crack coarse chop for livestock, his toll dropped to four pounds a bushel. Here at the end of three dry August weeks, with old corn scarce and new field ears still milky in the shuck, every farmer up Elk Cove who rode to Joshua’s door before breakfast asked for coarse chop. Nobody fattened hogs in August.
+Joshua took seven pounds a bushel for fine bread meal, four for coarse chop. At the end of three dry August weeks, with old corn scarce and new ears still milky in the shuck, every farmer who rode to his door before breakfast asked for chop. Nobody fattened hogs in August.
 
-Joshua gave the iron screw its half-turn upward. He pulled the long wooden gate lever.
+Joshua gave the iron screw its half-turn upward and pulled the long wooden gate lever.
 
 Outside the wall pond water rushed down onto the twelve-foot wheel. Heavy oak timbers creaked once as the iron axle took the strain, then settled into a deep, even beat through the soles of their boots. Shelled corn rattled down into the center of the turning stone.
 
@@ -76,7 +76,7 @@ Caleb tied the last chop sack with twine. He did not lift it. Standing square be
 
 Joshua wiped chalk off his thumb onto his apron. “Say it.”
 
-“Spring behind Mother’s lower barn dropped to the width of a straw last night,” Caleb said. “Water coming out of the bank’s warm enough to wash hands in. Father stripped half of Tuesday’s sixteen bushels yesterday, and he’s got the doubling charge on the fire right now with the rest of the mash standing ripe in the tubs. If he keeps that fire going without water, the singlings will go off as vapor. If he draws it, the mash in the tubs may sour before he can run it.”
+“The spring behind Mother’s barn was down to a straw last night,” Caleb said. “Father has the doubling charge on the fire and the rest of the mash ripe in the tubs. He needs cold water. If he draws the fire, the mash may sour before he can run it.”
 
 Matthew stopped tying the bread poke at the door. He looked back at his uncle.
 
@@ -84,15 +84,15 @@ Matthew stopped tying the bread poke at the door. He looked back at his uncle.
 
 Silence held in the dim room. Outside, the stopped wheel dripped slow.
 
-“Cranberry Forge boarding wagon’s coming to Hoss Tyler’s store at four o’clock,” Joshua said. “Cook promised me fifty cents a bushel in hard silver for those twelve bushels of fine white meal against the wall. Six dollars toward my November interest. If I open that ditch plug at eleven, my pond won’t turn this wheel once before dark.”
+“The Forge wagon comes to Hoss’s at four,” Joshua said. “Those twelve bushels are promised to the cook. If I open the ditch now, my pond won’t turn the wheel before dark.”
 
-“Father knows the pond’s low,” Caleb said, without heat. “Said tell you he’s counting on twenty gallons out of that corn for Mother’s winter salt and cloth.”
+“Father knows the pond’s low,” Caleb said. “He’s counting on that run for Mother’s winter salt and cloth.”
 
 “My father and I kept the mill water on this side of that granite stone thirty years, Caleb,” Joshua said. “Tell Jacob to pack wet moss round his barrel and haul branch water up in buckets. My water stays in my ditch.”
 
 Caleb neither argued nor frowned. He nodded once, lifted two full chop sacks onto his dry shoulder, and walked out across the sill behind Matthew.
 
-Joshua stood in the doorway until the two boys and their mules passed out of sight down the rutted cart road through the laurel toward Jacob and Margaret’s clearing. Behind the shut gate the slack pond crept up the post a hair’s breadth a minute. Up Cranberry Creek a grown man swung an axe ten hours from sunup to dark for seventy-five cents. Six silver dollars waited on that water at one o’clock: eight full days of a man’s sweat.
+Joshua stood in the doorway until the two boys, the mare, and the mule passed out of sight down the rutted cart road through the laurel toward Jacob and Margaret’s clearing. Behind the shut gate the slack pond crept up the post a hair’s breadth a minute. Up Cranberry Creek a grown man swung an axe ten hours from sunup to dark for seventy-five cents. The cook had promised six silver dollars for the meal: eight full days of a man’s sweat, and money toward November interest.
 
 ---
 
@@ -116,9 +116,9 @@ In her early forties, lean-shouldered and dark-haired, she wore a faded blue apr
 
 “Seven pounds won’t carry four people past Sunday,” Joshua said. He set the sack on her scoured pine bench and loosed the string.
 
-Margaret did not test the meal today. Her eyes went once through the open breezeway toward the foot of the clearing forty paces below her kitchen step, where her lower log barn stood tucked under overhanging hemlocks and creek willows. Down the steep bank between the barn and the shallow creek, Caleb moved at a steady, heavy trot carrying two brimming oak water buckets on a shoulder yoke.
+Margaret folded the loosened sack mouth back over the meal and set the salt gourd beside it. Through the breezeway she watched Caleb on the steep bank below her barn, carrying two brimming water buckets on a shoulder yoke. He had to stop and shift it before he reached the door.
 
-“We’re down to two quarts of coarse salt in the gourd,” Margaret said, neither looking at Joshua nor asking him for anything, “and not enough bread soda left to raise a pan of buttermilk pone. Jacob’s had the fire under the doubling charge since ten. That laurel spring behind the logs barely wets the moss.”
+“We’re down to two quarts of coarse salt in the gourd,” Margaret said, without looking at Joshua, “and not enough bread soda left to raise a pan of buttermilk pone. Jacob’s had the fire under the doubling charge since ten. That laurel spring behind the logs barely wets the moss.”
 
 “I’m riding down to Hoss Tyler’s before sundown for flat iron to mend my wheel rim,” Joshua said. “I can fetch salt on my credit.”
 
@@ -162,7 +162,7 @@ Three minutes later the hot steam above the barrel had died. Cold sweat beaded b
 
 Jacob lifted a narrow clear glass vial from a wall peg, caught an inch of the fresh run, thumbed the mouth, and rapped the bottom hard once against his palm. Small round bubbles rose clean along the surface. The bead held before breaking, a sign of whiskey near a hundred proof: roughly half spirit and half water.
 
-Jacob held the vial an inch toward the sunny doorway. Then he poured the sample back into the stone jug. He rested two fingers in the overflow trough where Joshua’s cold pond water poured across Margaret’s spring.
+Jacob held the vial an inch toward the sunny doorway, then poured the sample back into the stone jug. He rested two fingers in the overflow trough where Joshua’s cold pond water poured across Margaret’s spring.
 
 “The water is right,” Jacob said.
 
@@ -206,7 +206,7 @@ Jacob did not smile. “Fifty pounds of coarse Kanawha salt,” he said. “Four
 
 “Heavy bolt came off the Tennessee wagon Thursday,” Tyler said. Taking his brass-tipped yardstick from its cleat on the counter edge, he measured off four full yards thumb to nail, nicked the edge with his pocketknife, and ripped the stout cream cloth straight across. Over by the cold stove Matthew looked up from a pair of new calfskin boots hanging by their pull straps from a rafter peg with the cash price penciled white on the sole.
 
-Tyler scooped green coffee onto the scale pan, then glanced across the counter at Joshua. “Forge boarding boss left word he’d pay fifty cents cash silver for twelve bushels of your bolted meal today, Joshua. Didn’t bring the mare?”
+Tyler scooped green coffee onto the scale pan, then glanced across the counter at Joshua. “Forge boarding boss left word he’d pay fifty cents a bushel in cash silver for your twelve bushels of bolted meal today, Joshua. Didn’t bring the mare?”
 
 “Rim-band parted on the third grinding,” Joshua said. He walked back to the iron rack behind the stove, lifted a six-foot bar of three-quarter-inch flat iron hammered out at the Cranberry Forge bloomery, and sighted down its dark edge toward the door light. “Set this eighteen-pound bar down to my mill toll instead.”
 

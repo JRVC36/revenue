@@ -6,7 +6,7 @@ Down in the drained wheel pit Joshua braced one boot against the wet stone wall.
 
 He stepped back on the slick plank. With his boot heel he knocked the oak scotch out.
 
-Slowly the twelve-foot wheel crept half a bucket downward toward the iron patch, pulled heavy by the bolted iron strap, then stopped still. Joshua reached into his apron pocket, drew out a strip of hammered lead saved from old tea-chest lining, and tacked it beneath the opposite bucket rim with three short clout nails. He tested the rim with two fingers. The big wheel held still on its center. He took the cow horn of warm mutton tallow from the wall chink and greased the iron axle neck.
+The wheel crept toward the weight of the iron patch and stopped. Joshua tacked a strip of lead beneath the opposite bucket rim to balance it. When the wheel held, he greased the axle.
 
 Alone beneath the dripping buckets, he counted days against meal.
 
@@ -22,7 +22,7 @@ He crossed the dim mill floor without waking a board. Sunlight struck him on the
 
 Halfway down the bench grade, abreast of the scarred boundary oak and the granite cornerstone, sat William Parrish on his bay gelding.
 
-Nobody rode behind him. No deputy waited in the laurel toward the turnpike. Parrish wore a heavy dark riding coat buttoned to his chin against the ridge wind, gray wool trousers strapped snug under his boot arches, and brown leather gloves creased at the knuckles. All four of the gelding’s iron shoes stood planted two inches uphill of the granite post on Joshua’s side of the line.
+Nobody rode behind him, and Joshua saw no deputy in the laurel. Parrish’s coat was buttoned to his chin. His gelding stood on Joshua’s side of the granite post.
 
 Parrish did not look up toward the millpond. Both gloved hands rested quiet on the pommel while he sighted straight down the unfenced cart ruts and the split-chestnut water trough carrying Joshua’s tailrace across the unmarked grass to Margaret’s lower log barn forty paces below her kitchen porch.
 
@@ -32,7 +32,7 @@ Down on the house porch Margaret stepped out carrying an empty cedar water pail.
 
 Up by the forked oak Parrish lifted his eyes to the mill sill.
 
-He touched two gloved fingers to his hat brim. Without setting one hoof past the granite post onto Margaret’s turf, he reined the bay gelding neatly round in its own length. He rode slow up the rocky grade. At Joshua’s hitch rail he drew halt.
+Without setting one hoof past the granite post onto Margaret’s turf, he reined the bay gelding neatly round in its own length. He rode slow up the rocky grade. At Joshua’s hitch rail he drew halt.
 
 Swinging down easily, he looped the leather rein once round the worn locust bar and walked across the chips to the mill door like any farmer come out of the wind.
 
@@ -40,7 +40,7 @@ Swinging down easily, he looped the leather rein once round the worn locust bar 
 
 Dry corn dust hung faint in the cold shaft through the south shutter. Outside the logs the bypass water hissed down the slate ditch.
 
-Parrish stepped over the worn oak threshold and halted beside the meal chest. He took off neither his hat nor his brown riding gloves. For a moment he studied the level hang of the upper French millstone suspended two inches clear of the lower stone on its iron bail. His eyes moved once to the bright brass beam of the hanging scale on its peg and the county-sealed half-bushel measure sitting mouth-down on clean pine. He did not glance toward the open shelf where Joshua’s chalk board hung.
+Parrish stopped beside the meal chest, keeping on his hat and gloves. He studied the raised millstone and the scale, but did not look at Joshua’s chalk board on the shelf.
 
 “Good morning to you, Mister Brennan,” Parrish said.
 
@@ -82,9 +82,7 @@ He turned his head two inches toward the open mill door. Beyond the sill the rut
 
 “Where untaxed spirits are run in an unbonded barn on one deed,” Parrish said, “and the meal comes coarse off the adjoining stones, the condensing water runs out of the adjoining race, and one unfenced cart road carries wood and kegs across the line without a gate, the mill goes with the barn. The dam, the road, all of it. A second deed will not keep it out.”
 
-Parrish lifted one gloved hand an inch and let it settle back against his coat skirt.
-
-“More than that,” he said. “If a man knowingly helps a distiller, I can send the facts to the attorney as well as put them in the land case. A man with an encumbrance at Bakersville cannot afford a claim against his ground, Mister Brennan.”
+“More than that,” Parrish said. “If a man knowingly helps a distiller, I can send the facts to the attorney as well as put them in the land case. A man with an encumbrance at Bakersville cannot afford a claim against his ground, Mister Brennan.”
 
 “You told the men a land claim must go before the court,” Joshua said.
 
@@ -94,7 +92,7 @@ Parrish lifted one gloved hand an inch and let it settle back against his coat s
 
 “Water runs down rock by nature,” Parrish said. “Water does not hew a chestnut trough and prop it on forked locust stakes across a boundary stone by nature.”
 
-Five slow breaths went past between them on the dim floor. Neither raised his chin or dropped his gaze.
+Wind rattled the loose shingle above them.
 
 “Come up my stair in Bakersville on any Tuesday before hard freeze, Mister Brennan,” Parrish said, “and give me a statement setting out where your mill use ends at that granite post. It would stand beside my description when the attorney looked at your ground. Wait until deputy marshals ride down your cart track behind a gauger, and they will send their own account.”
 
@@ -126,11 +124,11 @@ Under the south window stood the small walnut table his father had brought over 
 
 Right in front lay the tied oilskin pouch.
 
-He loosened the leather string and counted every piece out onto the bare walnut top in separate piles so no coin touched its neighbor. Thirty-six worn silver half-dollars stood stacked six high for eighteen dollars. Four silver quarters made nineteen. One creased five-dollar United States note brought the count to twenty-four dollars even. Every piece stood for white bread meal struck level in a half-bushel tub four pounds at a grinding since dog days, hauled down rocky ruts behind the claybank mare and sold out at forty cents and fifty cents while town buyers pinched the flour between their thumbs.
+He counted the money onto the table. The silver and a five-dollar note made twenty-four dollars, the interest due Hoss. He had ground and hauled bread meal since dog days to put it together.
 
 Three-line schedules sent to Bakersville bought that pile four times over in one winter.
 
-Joshua looked into the open drawer behind the front strip. No dime had slipped into the crack. With two fingers he lifted the gray homespun flannel lining the bottom.
+He lifted the flannel lining the drawer.
 
 Three papers lay side by side on the bare poplar board.
 
@@ -145,9 +143,9 @@ Half showing beneath the receipt lay a stitched double leaf of coarse blue-lined
 
 Under the stitched foolscap leaf, rubbed soft as dressed buckskin along its three folds, lay a stiff oblong of heavy government rag paper headed by a spread-winged eagle dimmed brown with age. It had been signed at Knoxville, Tennessee, in August eighteen sixty-five: a United States Army discharge. Folded inward so neither troop letter nor regiment showed upward in the light, the paper rested with its lower edge even against last November’s mortgage receipt.
 
-For half a minute no sound moved in the shut room save a dry oak leaf sliding across the roof shakes overhead and the small brass pendulum swinging behind the glass door on the mantel.
+An oak leaf slid across the roof shakes. Joshua put his hand on the edge of the drawer, then took it away. The small brass pendulum swung behind the glass door on the mantel.
 
-Lifting none of them from its place, Joshua laid the gray flannel smooth over all three papers. He swept the thirty-six half-dollars, the four quarters, and the five-dollar greenback back into the oilskin pouch, knotted the leather string tight, and set the pouch on the flannel before locking the walnut drawer.
+Lifting none of them from its place, Joshua laid the gray flannel smooth over all three papers. He returned the money to the pouch and locked it in the drawer.
 
 After hanging the key back behind the clock, he unbolted his door and went down.
 
@@ -161,7 +159,7 @@ Joshua halted two paces uphill of the granite post on his own turf.
 
 Saturday work went brisk in the raw wind round Margaret’s lower barn. Caleb had thrown off his wool roundabout and stood in rolled shirtsleeves at the chopping block, swinging a five-pound poll axe into seasoned chestnut bolts from the shoulder. His broad wrists dropped on the helve without hurry, splitting every bolt through the heart at a single blow.
 
-Twenty feet lower, right beside the split-chestnut trough where Joshua’s cold tailrace splashed into the spring branch, Jacob knelt over an eighty-gallon mash barrel laid on its side. He poured a steaming bucket of scalding kettle water through the bunghole, drove a wooden plug snug with his palm, and rolled the heavy oak staves hard back and forth over two peeled skids to sweeten the sour meal crust inside. Beside the skids stood a covered half-bushel of kiln-dried sprouted corn malt and a gourd of winter rye meal to cap the next set of mash. Over by the corncrib corner Matthew sat hunched on an upturned half-bushel tub beside the bay mule, scraping dried red turnpike clay off the welts of his brogans with an old case knife.
+Twenty feet lower, right beside the split-chestnut trough where Joshua’s cold tailrace splashed into the spring branch, Jacob knelt over an eighty-gallon mash barrel laid on its side. He poured a bucket of scalding kettle water through the bunghole, drove a wooden plug snug with his palm, and rolled the heavy oak staves hard back and forth over two peeled skids to sweeten the sour meal crust inside. Beside the skids stood a covered half-bushel of kiln-dried sprouted corn malt and a gourd of winter rye meal to cap the next set of mash. Over by the corncrib corner Matthew sat hunched on an upturned half-bushel tub beside the bay mule, scraping dried red turnpike clay off the welts of his brogans with an old case knife.
 
 Jacob straightened from the barrel and wiped wet ash off his wrist. “Fetch me that long white-oak scraper off the sill, Son, before this water chills.”
 

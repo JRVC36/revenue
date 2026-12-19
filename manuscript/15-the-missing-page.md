@@ -56,7 +56,27 @@ Harper stood by the fence, his rope still hanging over the post. Joshua went to 
 
 “Let me look tomorrow.” Harper took the rope from the fence post and handed it back. “You’ll need this for the load.”
 
-Joshua untied the mare. Caleb came from the well and took the bay’s rein. Margaret walked between them as far as the road, carrying the basket against her hip. At the junction Joshua stopped and looked back. Harper had taken Parrish’s leaf from under the stone and was standing with it open while Luke held the door for him.
+Joshua untied the mare. Caleb came from the well and took the bay’s rein. Margaret walked between them as far as the road, carrying the basket against her hip.
+
+“At the yard,” she said to Caleb, “did you mean to hurt him so badly?”
+
+Caleb stopped with the rein in his hand. “I went to ask him what he’d done.”
+
+“You broke his arm.”
+
+“I told you.”
+
+She set the basket on the ground. “He’s my son too. You could have left him where he was.”
+
+Caleb looked toward the lane. “I can’t put his arm right.”
+
+“No.” She picked up the basket. “And I can’t go to him while he won’t tell me where to write.”
+
+Joshua had left Matthew in a room behind the yard office, without an address to give her. He could offer her the name of the town and the road past the wheelwright, but not a letter that would find the boy.
+
+“I’ll ask at Hoss’s,” he said. “If word comes, I’ll bring it.”
+
+Margaret nodded, but she did not ask Caleb to walk beside her. At the junction Joshua stopped and looked back. Harper had taken Parrish’s leaf from under the stone and was standing with it open while Luke held the door for him.
 
 ---
 
@@ -120,6 +140,8 @@ Boone folded the empty sack. “Caleb said I could take them. I told him I had r
 
 “I gave Harper my word.”
 
+Boone had lent him the doctor’s money too. Joshua could pay neither debt by naming the others who had stood in Harper’s yard.
+
 Boone put the sack beneath the spout. “He asked all of us to move them.”
 
 Joshua set the measure in the toll box. When the meal began to flow, Boone slid the sack forward to catch it. Neither moved it until the bottom had filled enough to stand.
@@ -130,7 +152,7 @@ Rain held through the first part of December, softening the road at Harper’s f
 
 “A man left this at the house,” Thomas said. He took a folded letter from inside his coat. “He said you’d know the hand.”
 
-Joshua opened it under the lantern. Parrish had written that he expected to be in Bakersville in January and would send the day when the papers were ready. The writing filled only half the sheet. Joshua folded it and tucked it behind the first leaf.
+Joshua opened it under the lantern. Parrish had written that he expected to be in Bakersville in January and would send the day when the papers were ready. The writing filled only half the sheet. Joshua folded it and tucked it behind Parrish’s first request.
 
 “Did the man say anything else?” he asked.
 
@@ -258,27 +280,51 @@ The clerk raised his pen. Parrish looked at the entry and closed the book withou
 
 From a packet at the end of the table Parrish took several sheets sewn together with thread. “These are entries from Mister Tyler’s day book. They concern the corn and meal.”
 
-He laid the sheets beside the window, and Joshua drew his chair close enough that the page was a foot from his eyes. The light fell across the writing, and Parrish held the top sheet by a corner while Joshua read the heading. A clerk had certified the sheets as selected extracts from Tyler’s day book for eighteen seventy-two to eighteen seventy-nine.
+He laid the sheets beside the window. Parrish held the top sheet by a corner while Joshua read the heading. A clerk had certified the sheets as selected extracts from Tyler’s day book for eighteen seventy-two to eighteen seventy-nine.
 
 The first extract showed *Folio 113* above a purchase of meal. Joshua followed the copy to the next heading. The number there was *Folio 115*.
 
-He put one finger at the foot of the first extract and moved it down to the next. Parrish held the page until the clerk had copied the date from Joshua’s mill book. Then he gathered the sheets and tied them back into their packet.
+Joshua put a finger between the two entries. “Where’s the one between them?”
+
+Parrish looked at the headings. “These are the entries selected for this inquiry.”
+
+“Matthew Brennan’s account is on that page. You paid it at Tyler’s.”
+
+The clerk stopped writing. Parrish kept his hand on the sheets. “This copy does not include it.”
+
+“Then I want it understood I asked for it.”
+
+The clerk looked to Parrish, who nodded. He wrote the request beneath the date from Joshua’s mill book.
+
+Joshua leaned across the table. “Put the number too.”
+
+The clerk added *Folio 114*. “I haven’t seen that page.”
+
+“I’m asking for it,” Joshua said. “Not asking you to say what’s on it.”
+
+Parrish gathered the sheets and tied them back into their packet. “The clerk has put down your request.”
 
 “What will you do with those?” Joshua asked.
 
-“I intend to send the selection with the other papers. The court must decide what use it has.”
+“I intend to send the selection with the other papers. The attorney asked for the entries concerning meal. He will have the clerk’s note that you requested the other page.”
+
+“Will he have the page itself?”
+
+“Not from this copy.”
+
+Joshua looked at the gap between the folio numbers. Parrish had let the clerk record his request; that did not put Matthew’s account before the attorney. Joshua would have to ask Hoss what could be brought from the original book.
 
 “Will I get back what I brought?”
 
 “Your book and description are here.”
 
-Parrish returned the folded description. Joshua checked the corners before wrapping it with the book in the oilcloth. The clerk sanded his own sheet and shook the sand away.
+Parrish returned the description. Joshua wrapped it with the book while the clerk sanded his sheet.
 
 “I have written that the trough carried water for cooling,” the clerk said. “And that it was down before the fourth of March.”
 
 “That’s right.”
 
-The clerk offered the sheet to him. Joshua held it by the window and read the lines from less than a foot away. Below them the clerk had written that carts had gone to the barn.
+The clerk offered the sheet to him. Joshua read the lines at the window. Below them the clerk had written that carts had gone to the barn.
 
 “They brought wood and corn,” Joshua said. “I told you what I carried. I can’t answer for every cart.”
 
@@ -290,9 +336,23 @@ At the farm where he had left the mare overnight, Joshua took the saddle into th
 
 Parrish had asked for Matthew’s account in the store that March morning. Folio one hundred and fourteen. Hoss had read out the charge for Doctor Garland’s ride, the plow point, and the unpaid balance on the mule’s half-share, then tested Parrish’s silver and written the settlement in his own hand: *by order of the agent*.
 
-The copy on Parrish’s table had carried a clerk’s words saying it was a selection. Its numbers had passed on either side of that account. Joshua took the small folded request from his coat and laid it beside the mare’s feed bag. The paper was creased where he had held it at the burning barn.
+The copy on Parrish’s table had carried a clerk’s words saying it was a selection. Its numbers had passed on either side of that account. Joshua could not tell why it had been left out or what other papers Parrish had. He knew what he had seen at Tyler’s counter, and he knew the line in Hoss’s hand.
+
+He took the small folded request from his coat and laid it beside the mare’s feed bag. The paper was creased where he had held it at the burning barn.
 
 He put it away and went in to supper.
+
+The next day he stopped at Hoss’s store and told him about the selected pages.
+
+“Can I take your book down and show them the account?” Joshua asked.
+
+Hoss rested a hand on the ledger. “You can read it here. If they want my book again, I want a receipt and a day for its return.”
+
+“Will you copy the entry for me?”
+
+“I’ll put down the whole account and date it. Whether their lawyer takes it is for him to say.”
+
+Joshua waited while Hoss wrote the charges and Parrish’s payment on a sheet. He read it against the ledger before Hoss signed it. He folded the copy into his coat; the original stayed on Hoss’s counter.
 
 ---
 
@@ -313,6 +373,14 @@ Caleb came inside. Rafe and Larkin waited in the yard. “Hoss told me a deputy 
 Caleb touched the pick with one finger, turning its handle on the stone. “Did Parrish say he was coming?”
 
 “He asked about the mill and the cart road. I brought my papers home.”
+
+“Did he say what’s in the paper?”
+
+“No.”
+
+“Then he can put anything he likes in it.”
+
+“He hasn’t shown it to me.” Joshua set the pick across the stone. “Your mother can read what comes and decide what to do.”
 
 “What did you tell him about Mother’s barn?”
 
@@ -355,5 +423,7 @@ The deputy looked toward the bend. “A wagon passed me below the fork. Are they
 “They went on ahead.” Joshua caught the mare’s halter. “Wait till I can go with you.”
 
 The deputy put the paper back in his coat. “I can find the house.” He touched the horse with his heels and went up the road.
+
+Caleb had asked for the road and ridden out with his rifle. Joshua did not know what he meant to do, but the deputy was going toward him alone.
 
 Joshua brought the saddle from the shed. The near strap had twisted, and he pulled it through the buckle before he could tighten the girth. By the time he mounted, the deputy had passed the bend. Joshua turned the mare after him.

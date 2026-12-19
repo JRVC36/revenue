@@ -1,0 +1,34 @@
+# Chapter 9: Act One comparison and revision assessment
+
+This is a craft assessment of the current Chapters 1–8, not a claim that the earlier act is flawless or that every reader will respond the same way. The comparison concerns scene construction and prose, not historical or legal verification.
+
+## What makes Act One distinctive
+
+1. **Work becomes a decision under pressure.** In Chapter 1, the bridge emergency and mill repair are not background demonstrations of period skill: they compete with Jacob's need for water and with Joshua's obligations. In Chapter 7, dressing the millstone is interrupted by the consequences of Matthew's debt. The physical problem establishes what the characters must do, then another demand makes the doing costly. Chapter 9 previously had a great deal of competent handling—packing, filing, riding, waiting—but less of that work changed the pressure within its scenes.
+2. **The economy has faces.** Chapter 4's offer makes a refusal measurable in money and land, while Chapter 7 makes a debt a lever between people with competing needs. Amounts matter because someone must choose who bears a loss, not simply because a historical sum has been supplied. Chapter 9's travel budget and missed Forge order already had this potential; the revision makes their bearing on Joshua's next decision more explicit.
+3. **People want incompatible things in the same room.** The meeting in Chapter 5 gives neighbors reasons to continue distilling and reasons to fear it. Parrish's work in Chapter 3 has an institutional logic of its own. In Chapter 7, the store scene is tense because those present do not share a purpose or the same knowledge. Chapter 9's clerk, witnesses, family and mill customers risked speaking in a single, evenly cooperative register. The revised clerk still has limited authority rather than becoming a villain; the strongest conflict remains between what people need and what each can actually do.
+4. **Objects retain consequences across scenes.** The water, store books, land papers and notice carry earlier choices forward. Chapter 8 makes Margaret's ownership and the posted notice matters of immediate action, not atmosphere. Chapter 9 now lets the deeds, shirt, water and chalked order connect the court outcome to what comes afterward. An object earns its recurrence when its meaning or use changes.
+5. **Knowledge is unevenly distributed.** Joshua's position behind the partition in Chapter 7 changes the meaning of later conversations without making the others know what he knows. Chapter 9 uses that asymmetry when Jacob asks him to bring Matthew home and when Joshua later considers what he has not said. The defense's questions and the government's account also leave different inferences available without pretending the evidence settles more than it does.
+6. **Spatial and procedural clarity give tension a surface.** Act One often lets us follow tools, doors, ground and the placement of bodies well enough to understand what can and cannot be done. The best detail is selective and causal. The standard is not every measurement, repeated hand movement, explanatory sentence or forceful metaphor: those are existing weaknesses in parts of Act One, not rules to reproduce.
+
+## What changed in Chapter 9
+
+- Tightened routine staging while preserving the travel budget, the lost order, Margaret's claim, the trial testimony and outcome, the return home, and the handoff into Chapter 10.
+- Gave Margaret's protection of the vulnerable deed more immediate physical pressure at the filing table, without treating her statement as a proven legal cure or changing ownership.
+- Put Joshua's knowledge of Matthew and his own water in sharper tension with what Jacob and the jury hear. Added a private reckoning at the mill where Joshua can consider the cost of speaking or keeping silent.
+- Made the last mill scene a choice under material pressure: the men state what the corn is for; Joshua weighs the lost order, the fine and Margaret's needs before the existing unresolved gate ending. Chapter 10 still supplies his action.
+- Retained the limited evidence and arguments already in the courtroom rather than inventing a witness, a definitive legal ruling on the land, or a reason for the jury's decision.
+
+## Post-revision assessment
+
+**Closer in causal pressure, not a perfect match.** The final sacks now have a clearer relationship to the failed Forge order and the family's needs, and the private mill moment makes Joshua's promise to Jacob more than a report of dialogue. Margaret's deeds remain an active concern rather than a prop that disappears after filing. The chapter's machinery is consequently closer to Act One's pattern of practical choices carrying moral costs.
+
+The trial still necessarily compresses a proceeding into selected testimony and a short verdict; it does not have the extended reversals or multiple tactical shifts of the store scene in Chapter 7. Much of the first half remains preparatory, and the clerk and lawyers have less distinctive voices than the best antagonists in Act One. Some gestures and objects remain familiar. A longer courtroom or travel scene might deepen characterization, but would need new dramatized material and careful legal/historical review; expansion alone would not make it better. The comparison is an editorial judgment, not independent reader validation, and the chapter remains for author review.
+
+## Follow-up revision
+
+The next pass expands the existing court evidence into a small reversal: the defense establishes what Kerr did **not** see, and the government returns the jury's attention to what was found. Hoss distinguishes a transaction he recorded from a place of manufacture he cannot identify. The testimony remains limited to established evidence; the questions are dramatized, not a historical transcript or a finding about what the jury believed.
+
+Jacob's request about Matthew now puts pressure directly on Joshua in the room, before his later private reckoning. After the verdict, Margaret chooses to wait for a chance to see Jacob while the lawyer asks about the land, and leaves without certainty about either. At the mill, Caleb argues for the corn toll while Rafe offers to take the sacks away and Boone has a competing practical need. Joshua's answer remains in Chapter 10.
+
+**Assessment:** These changes bring the chapter closer to Act One's scene mechanics: a temporary advantage can be lost, family obligations compete in dialogue, and other people can resist Joshua rather than waiting silently for his decision. They do not reproduce the full complexity of Chapter 7, and the courtroom remains selective and compressed. The newly dramatized legal exchanges and the opportunity to speak with Jacob are fiction requiring historical/procedural review, not verified court practice. The land claim and its outcome remain unresolved here.

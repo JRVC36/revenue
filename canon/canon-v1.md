@@ -1,3 +1,5 @@
+> **Current draft update:** The three documentary epilogue artifacts are now drafted in `manuscript/epilogue.md` for author review. References below to an unwritten epilogue describe the earlier state. Historical and procedural questions remain open.
+
 # CANON — *REVENUE* — v1
 
 Single source of truth for *REVENUE*: timeline, cast, technical and legal mechanics, voice rules,
@@ -26,11 +28,13 @@ conflict.
 
 **Recent author decisions on the working draft:**
 
-- **Chapter 26 / R-20:** Use the appellate decision in *Scott v. Battle* in Bell's argument if research
-  confirms that the decision was available to him by the October 1881 hearing. If availability cannot be
-  confirmed or the decision was not yet available, revisit the scene with the author. The current reference
-  to the earlier trial and appeal remains provisional; neither the date nor communication to Statesville
-  is established, and the case does not itself decide the federal forfeiture claim.
+- **Chapter 2 / rye (author decision):** Elihu took the ground rye home on Monday. Joshua’s later remark to Tom no longer says it remains at the mill.
+- **Chapter 23 / Sarah’s visit (author decision):** Margaret brings Sarah’s kettle, not her own pan, on this visit. She leaves without a pan.
+
+- **Chapter 26 / R-20 (author decision, 2026-12-17):** Treat the appellate outcome in
+  *Scott v. Battle* as known to Bell by the October 18 hearing and use it in his argument. This is
+  story canon, not a verified historical decision or circulation date. The case concerns a defective
+  conveyance and purchaser's claims; it does not decide the federal forfeiture claim.
 - **Chapter 25:** Jacob stays home to bring in the corn rather than attend Caleb's trial, as in the
   revised working draft. This settles his attendance, not approval of every line of the chapter.
 - **Chapter 8:** Keep the officers' destruction of the six tubs and research the authority and practice.
@@ -193,8 +197,7 @@ Joshua privately recalls Matthew's account and the settlement he heard in Chapte
 not proof of a torn original or false certification. Caleb asks Joshua for the deputy's route and is
 refused; Caleb, Rafe, and Larkin ride uphill before the deputy and Joshua follow.
 
-On January 22, 1880, Chapter 16 shows Joshua warn the deputy of men ahead and a rifle; a gate and a
-stone in the mare's shoe delay him. One shot sounds, the deputy falls in Joshua's view, and Joshua
+On January 22, 1880, Chapter 16 shows Joshua warn the deputy of men ahead and a rifle; the icy road and the man at the gate delay him. One shot sounds, the deputy falls in Joshua's view, and Joshua
 cannot identify the shooter. The gate owner helps him and rides for help before Caleb comes up below
 the bank with a rifle. The fictional deputy dies; he is unnamed in the current draft, although R-9
 calls for a name other than Burns. This remains an implementation gap, not a change to the ruling.
@@ -228,11 +231,10 @@ given two years and an unspecified fine; the shooting matter is separate and unr
 
 Margaret's land hearing and later visit to Caleb take place October 18. A limited record search does
 not locate the relevant examination, but does not prove none exists everywhere. Bell makes a state-law
-argument, and neither tract receives a final federal decision. **Research qualification to R-20:** the
-exact decision date of *Scott v. Battle* and any advance circulation by October 18 are unverified. The
-draft refers to the earlier trial and appeal rather than claiming its appellate outcome was then known.
-The author has directed use of the appellate decision if its availability is verified; otherwise revisit
-the scene. The Boone fire alone does not prove that Margaret's paper is the sole surviving copy. See
+argument, invoking *Scott*'s appellate outcome, and neither tract receives a final federal decision.
+The decision's actual date and availability in Statesville remain historically unverified; the author's
+story ruling accepts Bell's knowledge without representing that historical timing as established.
+The Boone fire alone does not prove that Margaret's paper is the sole surviving copy. See
 `docs/act-3-draft-review.md` for sources and limits.
 
 Joshua and Margaret reach home October 21 after paying for part of their return with work. On November
@@ -244,6 +246,12 @@ deed-of-trust release is complete, or that the right of way is legally effective
 questions. Joshua leaves with his mare and mill book, writes but does not send a short note, and
 continues after an unlocated blast from beyond the ridge. No train or railway whistle appears. The full
 per-chapter checks are in `docs/act-3-draft-review.md`; the frozen 1–17 proposal is a separate artifact.
+
+**Priority 3–4 character and prose pass — provisional, for author review:** After Parrish sends a selection omitting Folio 114 to the attorney, Joshua asks Hoss for a copy of Matthew's account; Hoss keeps the original and makes a signed copy without promising its use in court. In Chapter 24 Joshua offers to show Margaret the copy and distinguishes the payment recorded there from what he personally heard Matthew say. The copy does not establish the contents of the omitted selection or prove wrongdoing in its preparation. At Harper's fire Caleb offers to help repair the roof after Luke repeats his father's warning. At Gouge's he offers Tom his own name as the person tending the fire; the offer does not shield Tom from legal consequences. When Jacob returns, Caleb declines an invitation to stay for a meal and goes to watch the road for Rafe. The road scene preserves the distinction between what Joshua sees and who fired. Act One's Chapter 1 and trough ending are unchanged.
+
+**Priority 2 shootings revision — provisional, for author review:** Chapter 16 compresses Joshua's efforts for the dying deputy while retaining the warning, the deputy's memory of it, Joshua sending for help and remaining with him, and the paper, horse, hat, blanket and Joshua's coat needed by Chapter 17. Joshua's regret does not establish that his warning caused the shot. In Chapter 21 the woman Joshua asked to wait is present when the shooting starts; she secures her cow and helps summon a doctor. Caleb and Rafe disappear up the bank, leaving Joshua with the aftermath. He later names both armed men in his sworn account while explicitly stating that he did not see either fire. Both shooters remain unidentified; neither the earlier silence nor the later identification establishes guilt for either shooting.
+
+**Priority 1 ending revision — provisional, for author review:** On the return from Statesville in Chapter 27, Margaret and Joshua revisit her unanswered question about what he wanted her to say at the land hearing; she invokes his earlier silence about Matthew, already disclosed in Chapter 24, and keeps authority over her own decisions. At the farewell Jacob repeats his offer of a place, which Joshua does not accept; Margaret offers to write and ask for help if she needs it. Joshua leaves voluntarily and privately reckons with the mill and the old trough. In Chapter 28, Matthew separately writes Margaret a new letter admitting he gave the day, apologizing, and including a return direction. He gives it to his boardinghouse keeper for her boy to take to the post; delivery, Margaret’s receipt and any response are not established. His location is not disclosed to the family in the existing scenes. This does not change Chapter 24’s earlier unsent reply or create a delivery at that time. The epilogue’s returned uncashed payment remains unidentified; no connection to Matthew is established. The final distant blast remains unlocated, with no train or railway whistle shown.
 
 **Current editorial-pass continuity — provisional, for author review:** The chapter-by-chapter history
 above describes the pre-pass draft where it differs. Chapter 19 now lets Joshua weigh Rafe's errand
@@ -1152,7 +1160,7 @@ this table can be reordered without breaking them.**
 | 23 | The Deposition | M | (new, R-9 / **RULED R-19**) | **Parrish must ask Margaret to save him.** Before signing, she requires him to strike `"a boy"` and enter **`Elisha Councill`** in his report; she swears to no fire-setting order within her hearing and his call as fire caught beside the split kegs and whiskey ran. She cannot attest to a private instruction outside her hearing. The proposed 1882 outcome remains in the unwritten epilogue. |
 | 24 | The Surrender | J | The Capture | Joshua identifies Matthew aloud as the informer after giving Caleb the name in writing in Ch. 12 (R-21). Caleb gives himself to the court, not to the agent. |
 | 25 | The Term, 1881 | J | (new, R-13) | **Statesville, term opened Monday 17 October 1881.** The circuit, the hotel rooms, the marshal's fees, and the fact that a trial in this district is a schedule before it is a judgment. |
-| 26 | Did She Know? | M | The Broader Tragedy / the trial | **R-20, provisional draft:** Margaret produces her Watauga and Mitchell deeds; a search of specified books finds no examination. The fire does not prove that her old deed is the only copy. Bell invokes state-law arguments and refers cautiously to the earlier *Scott* trial and appeal; availability of an appellate decision is unverified. The government offers her Harper statement, Bell objects, and no admission or final land judgment is shown. Her narrow answer names neither Caleb nor Joshua. |
+| 26 | Did She Know? | M | The Broader Tragedy / the trial | **R-20, provisional draft:** Margaret produces her Watauga and Mitchell deeds; a search of specified books finds no examination. The fire does not prove that her old deed is the only copy. Bell invokes *Scott*’s appellate outcome as a state-law argument, known to him by authorial story decision; its actual historical availability remains unverified. The government offers her Harper statement, Bell objects, and no admission or final land judgment is shown. Her narrow answer names neither Caleb nor Joshua. |
 | 27 | The Mill Sold | J | Joshua's End | He sells and leaves; a father leaving the son he raised as his brother's, and neither of them says so (R-8). The only Brennan who dies where the streets have names. |
 | 28 | The Far Side of the Ridge | J | (new, R-5) | November 1881. A blast from the wrong side of a ridge, and he does not go and look. No engine, no rails, no lesson. |
 
@@ -1294,7 +1302,7 @@ not liable for her husband's debts under the claimed separate estate. **RULED Q-
 Her knowledge is central to the fictional hearing. The postwar deed is dated 1868 and rests on her father's
 1854 Watauga deed; the Boone fire does not prove no other copy survives. In the provisional Chapter 26 she
 produces both papers and invokes a limited search for an examination; no universal absence or automatic
-federal-law result is established. The availability of *Scott v. Battle* by the hearing remains open.
+federal-law result is established. Bell knows the *Scott v. Battle* appellate outcome by the hearing as an authorial story decision; its historical availability remains unverified.
 The intended *E1* phrase `"the tract remains in contest"` (R-12) is part of the unwritten epilogue.
 
 **MATTHEW BRENNAN** — 19 in 1878 (b. ~1859), Jacob's son, raised as Caleb's brother (R-8). Informs; is

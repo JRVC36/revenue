@@ -63,7 +63,7 @@ def load_chapters(source: Path = SOURCE) -> list[dict]:
 def render_markdown(chapters: list[dict]) -> str:
     lines = ["# REVENUE — Act Three", "",
              "**Revised local working draft for author review.** Chapters 18–28; the separate documentary "
-             "epilogue is not included. Drive snapshots do not include this local revision.", "", "## Contents", ""]
+             "epilogue is not included. The full manuscript contains its new draft.", "", "## Contents", ""]
     for ch in chapters:
         lines.append(f"- [Chapter {ch['number']}: {ch['title']}](#chapter-{ch['number']})")
     lines.append("")
@@ -100,7 +100,7 @@ def render_html(chapters: list[dict]) -> str:
            "</style>", "</head>", "<body>", "<main>",
            "<h1>REVENUE<br>Act Three: The Reckoning</h1>",
            '<p class="status">Revised local working draft for author review · Chapters 18–28<br>'
-           'The separate documentary epilogue is not included. Drive snapshots do not include this local revision.</p>',
+           'The separate documentary epilogue is not included. The full manuscript contains its new draft.</p>',
            '<nav aria-label="Contents"><h2>Contents</h2><ol start="18">']
     for ch in chapters:
         out.append(f'<li><a href="#chapter-{ch["number"]}">{html.escape(ch["title"])}</a></li>')

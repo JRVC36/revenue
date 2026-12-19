@@ -28,7 +28,7 @@ He looked toward the stair. “Come to the room at the end of Water Street tomor
 
 “As far as I know.”
 
-She asked his name and wrote it on the corner of Sloan’s receipt while the deputy waited; when she had finished, he went downstairs and Bell stayed until she folded the receipt into her bag.
+She wrote his name on Sloan’s receipt before he went downstairs. Bell waited while she put it away.
 
 That evening Bell came to the lodging house and sat with Margaret and Joshua at the end of the dining table, after the other guests had eaten and the woman who kept the house had set a lamp beside them. Bell laid his notes out and moved the shade so the light reached the pages.
 
@@ -52,7 +52,7 @@ Bell kept his hands clear while Margaret unfolded the older sheet, pressing besi
 
 “The government says the still was on this ground,” he said. “They say the use of the barn makes the ground subject to forfeiture.”
 
-“They found the still there.”
+“They found the still there.” She drew the deed toward her. “I want the court to see whose ground it was before they ask me about the barn.”
 
 “Tomorrow they may ask what you knew about it.”
 
@@ -68,7 +68,7 @@ Joshua released the corner of the deed. Margaret held it down before it could fo
 
 He drew a folded letter from his coat and showed her the upper line. In his correspondent’s hand were the names *Scott and Battle*.
 
-“It concerns a woman in Nash County who signed a deed without her husband and without an examination. The court there said the deed had not conveyed her interest, but it required her to repay the buyer before she could recover the land. Both sides appealed. I’ve asked for word of the appeal, but I don’t have the answer.”
+“A woman in Nash County signed away her land without her husband and without an examination. The Supreme Court has said that deed was void. The buyer had no lien for his money or improvements.”
 
 “Is it like mine?”
 
@@ -76,7 +76,7 @@ He drew a folded letter from his coat and showed her the upper line. In his corr
 
 “Will they have to answer that?”
 
-“I can ask the court to hear it. I can’t tell you what answer it will give.”
+“I’ll put it before the court. The government may answer that federal law reaches the land regardless.”
 
 Margaret folded the older deed while Bell copied the date from the newer one. Then she wrapped both sheets and tied the tape. The woman who kept the house came in for the lamp at the far end of the table, and Bell gathered his notes to make room for her.
 
@@ -88,9 +88,7 @@ Margaret folded the older deed while Bell copied the date from the newer one. Th
 
 ---
 
-Before breakfast Margaret went downstairs and paid fifty-five cents for Tuesday night. The woman counted the coins, put them in a tin box, and wrote a mark beside their names. Margaret took a quarter to the stable for another night for the animals.
-
-The man at the stable carried a measure of corn to the bay mule and tipped it into the manger, and Margaret waited until the animal came forward to eat. The mare had pushed her bedding into one corner; Margaret spread it out with a fork while the man checked the water.
+Before breakfast on Tuesday, Margaret paid fifty-five cents in advance for that night’s room and a quarter for the animals. At the stable she waited while the man fed the bay and checked the water.
 
 “Will there be any feed to carry when we leave?” she asked.
 
@@ -100,7 +98,7 @@ She turned the pouch over in her hand. The man rested his arm on the gate while 
 
 “I can pay you in the morning if we need some,” she said.
 
-He nodded and went to fill the pail. Margaret straightened the saddle blanket on the rail, shook the chaff from its fold, and followed him out.
+He nodded and went to fill the pail.
 
 When she returned to the room, Joshua had the remaining thirty cents laid on the washstand.
 
@@ -110,13 +108,13 @@ When she returned to the room, Joshua had the remaining thirty cents laid on the
 
 “I can ask for work where we stop.”
 
-She put the coins in the pouch and drew the cord. The receipt for the powder horn had come loose among the other papers in her bag. She smoothed it and slipped it into an inside pocket. Henson had not returned the horn; Parrish had sent no word about it.
+She put the coins away. Among her papers was the receipt for the powder horn; Henson had not returned it, and Parrish had sent no word.
 
-“I’ll find Bell,” Joshua said. He took his hat and went downstairs. Margaret stayed in the room to tie the deeds once more. The older paper lay beneath her hand, soft at the folds. Her father’s name and the bounds of the land were there, and on the newer sheet was her own name. She folded the old deed along its worn lines and put it into the oilskin.
+“I’ll find Bell,” Joshua said and went downstairs. Margaret stayed with the deeds. Her father’s name and the bounds were on the older paper; the newer one bore her own name.
 
 The barn had stood forty paces from her kitchen throughout the years Jacob worked there, and she had measured out corn at the house and taken away the clothes that came back smelling of the run. When the men came in March, the tubs were empty and the fire had been raked out. She had stood on the porch while they went down the path.
 
-She tied the tape and placed the parcel against the inside of the bag. The cloth she had put beneath the torn fold stayed where it belonged.
+She wrapped the deeds, keeping cloth beneath the torn fold, and put them in her bag.
 
 ---
 
@@ -184,13 +182,13 @@ Bell came to his feet. “That barn was not on her land.”
 
 The lawyer held the paper by its corners. “She can be asked.”
 
-Bell looked toward Margaret. He had put his pencil across the newer deed, and she moved it so it would not leave a mark on the fold. No one ruled on the offered statement before the lawyer approached her.
+Bell looked toward Margaret. She moved his pencil from the fold of her deed. No one ruled on the offered statement before the lawyer approached her.
 
 “Mrs. Brennan, the barn where the still stood was forty paces from your kitchen door. Did you know what was being done there, and did you give those men leave to use it?”
 
 “My husband owned no part of my father’s ground, and I never went before a clerk to give any man leave upon it.”
 
-The lawyer waited. Margaret kept both hands on the table. Behind her a chair scraped against the floorboards.
+The lawyer waited. Margaret pressed her palms against the table. She had never gone before a clerk; that was true. So was the smell on Jacob’s clothes when she took them to wash. She would not name the men to fill the silence. A chair scraped behind her; she did not turn.
 
 “Were you aware—” he began.
 
@@ -200,7 +198,7 @@ Bell rose. “The United States has offered no instrument from Mrs. Brennan conv
 
 “I understand the distinction. I ask the court to consider the title she has shown and what use of it the law permits to be charged against her.”
 
-He took the folded letter from his notes. “The state decision in *Towles against Fisher* concerns a married woman’s claim to land. I ask the court to consider it, the provision for separate estates in article ten, section six, and the state law on leases by a husband. There is also a case called *Scott against Battle* from Nash County. I’ve asked for word of its appeal and would like to supply it when I can.”
+He took the folded letter from his notes. “I ask the court to consider her title under article ten, section six, and the state law, including *Towles against Fisher* and *Scott against Battle*. In *Scott*, a deed without the husband’s joinder and her examination conveyed nothing. I offer it on her title, not as a decision on the government’s claim.”
 
 The government lawyer asked to see the letter. Bell handed it across. The lawyer read it, returned it, and laid Margaret’s statement about Harper beside the map.
 
@@ -236,7 +234,7 @@ Margaret waited until the clerk had finished with her deeds, then folded each on
 
 “He asked me about more than the water.”
 
-Joshua reached for the parcel. She tied the tape and put it into her bag before he touched it.
+Joshua reached for the parcel. She put it into her bag before he touched it. He had spoken of what he had told Parrish, not of what she had been asked to risk. For a moment she waited for him to answer her. When he did not, she took up the bag and left him at the table.
 
 ---
 

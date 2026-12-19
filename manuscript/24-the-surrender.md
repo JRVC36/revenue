@@ -32,7 +32,29 @@ Caleb looked toward the door. “Did you tell them where I went?”
 
 “Will you tell them if I come back here?”
 
-Joshua went to the stove and set the kettle over the coals he had banked the night before. Caleb brought his coat to the table. The seam at one shoulder had come open; he folded the cloth so the tear lay underneath.
+Joshua looked at him. “I won’t take them to you. If they ask me what I saw, I won’t give them a lie.”
+
+“You kept quiet when that deputy died.”
+
+“I did.”
+
+“Then you can keep quiet now.”
+
+“I should have told them you were there after the shot. That isn’t the same as saying you fired it.”
+
+Caleb pulled his coat away from the table. “You gave them my name anyway.”
+
+“You stood in the road with a gun. I saw you.”
+
+“And you saw him coming. You didn’t tell us.”
+
+“I tried to stop him. I went after him when he wouldn’t turn.”
+
+Caleb looked toward the rifle. “You could have told me to go before he reached us.”
+
+“I did tell you.” Joshua heard how little that had been against the men on the bank and the guns in their hands. “I should have done more before that day.”
+
+Caleb did not sit. Joshua set the kettle over the banked coals. At the table Caleb folded his coat with a torn shoulder seam underneath.
 
 “There’s bread,” Joshua said. “And some cold beans.”
 
@@ -72,7 +94,7 @@ Caleb took the rifle and went out through the shed, following the pond bank unti
 
 ---
 
-For the next few days Joshua left food at the mill. Sometimes Caleb came for it while Joshua was there; sometimes the bag was gone when he returned from a delivery, and the door was shut with a cord looped over the latch. Once a folded scrap lay beneath the scale weight with a request for a needle and thread. Joshua put both in the bag, along with a clean shirt from his own press.
+For the next few days Joshua left food at the mill. Sometimes Caleb came while he was there; sometimes the bag was gone when he returned, with a cord looped over the latch. Once Caleb left a scrap beneath the scale weight asking for needle and thread. Joshua put both in the bag with a clean shirt.
 
 Harper came for meal in the last week of August and found Joshua mending a sack; he took the loose end of the yarn while Joshua passed the needle through the torn seam.
 
@@ -188,9 +210,23 @@ Margaret held the edge of the pan. “You knew when you went after him?”
 
 She drew the pan toward her but did not pick up the knife. Joshua kept his hands on his knees.
 
+“You let me ask Caleb how it happened,” she said. “You let me think that was all you knew.”
+
+“I should have told you.”
+
+“When you came back and told me his arm was broken, I was trying to find a way to write to him. You knew what had sent you after him.”
+
+“I knew.” He had kept the day to himself even when she asked about Matthew’s arm.
+
+Margaret turned the pan so the cut apples were away from the edge. “I don’t know what I would have said to him. You didn’t leave me the choice.”
+
 “Why?” Jacob asked.
 
-“Parrish paid the money he owed at the store. Matthew asked for a paper giving him work. Parrish wouldn’t give it.”
+“Parrish paid the money he owed at the store. Matthew asked for a paper giving him work. Parrish wouldn’t give it. Hoss copied the account for me later, if you want to see it.”
+
+Margaret looked at him. “Does it say what Matthew told Parrish?”
+
+“No. I heard that myself.”
 
 Jacob looked at Caleb. “You knew this?”
 
@@ -218,7 +254,9 @@ Jacob rose, carried the cloth to the bench and laid it over the harness, then we
 
 Jacob took the pan from Margaret. He carried it outside and set it on the board beneath the eaves, then returned for the next. Joshua went with him. They laid the slices out separately so air could reach the cut sides.
 
-Joshua carried an empty pan back inside and set it on the table. Margaret had Matthew’s letter beside her book. She drew a scrap from beneath the book; the words *Your father was tried in April* stood at the top. She added a line beneath them, then turned over the envelope. After a moment she folded the scrap around his letter and put both back in the box.
+Joshua carried an empty pan back inside and set it on the table. Margaret had Matthew’s letter beside her book. She drew a scrap from beneath the book; the words *Your father was tried in April* stood at the top. She added a line beneath them, then turned over the envelope. Joshua could not see what she had written. After a moment she folded the scrap around his letter and put both back in the box. He wanted to ask whether she meant to tell Matthew what Joshua had kept from her. She had the letter in her hands; he left the question to her.
+
+“I’ll tell him,” Margaret said. “If he writes again and gives me a place to send it. He has a right to hear it from me, not from somebody at the store.”
 
 At the table she opened her book. Caleb had shifted the rifle to his lap. He moved it farther from her as she wrote the date at the head of a clean page.
 
@@ -260,7 +298,7 @@ They left on Monday morning. Margaret packed bread and dried apples in one sack 
 
 Caleb tied it behind the saddle. Margaret put the food sack beside it and checked that the rope passed beneath the girth rather than across the mule’s rubbed shoulder. Joshua mounted. Caleb held the gate while he rode through, then swung up and followed.
 
-They took three days on the road. The first night a farmer let them shelter the animals and charged a half-dollar for the hay and the loft. The second night they paid a dollar at a house where both animals could be put under cover. Joshua counted the remaining coins in the morning: four dollars and fifty cents.
+They took three days on the road. The first night a farmer let them shelter the animals and charged a half-dollar for the hay and the loft. The second night they paid a dollar at a house where both animals could be put under cover. Joshua exchanged a half-dollar for two quarters there. He counted the remaining coins in the morning: four dollars and fifty cents.
 
 At a creek crossing Caleb got down to let the bay drink. Joshua kept the mare in the shallow water while Caleb loosened the mule’s girth. The sacking Margaret had folded beneath it had worked back. Caleb drew it forward and tightened the buckle again.
 

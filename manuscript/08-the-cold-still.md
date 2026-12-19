@@ -38,7 +38,7 @@ Down at the shallow creek ford, iron horseshoes splashed loud through unseen wat
 
 ---
 
-Margaret stepped to the half-open kitchen doorway as six horses and a pack animal rode out of the fog into her yard.
+Margaret stepped to the half-open kitchen doorway as six horses and a pack animal came out of the fog into her yard.
 
 In front on a tall bay gelding rode a neat-bearded man in a dark cape. Close at his stirrup came a broad-shouldered deputy United States marshal in a belted frieze overcoat with a black oilcloth parcel strapped tight behind his saddle. Behind them rode a gray-whiskered gentleman carrying a brass-cornered case. Last came two older Bakersville freeholders holding a ruled pine tally board and one younger hired deputy cradling a blued lever carbine across his thigh.
 
@@ -48,7 +48,7 @@ Up the slate path from the springhouse walked Jacob.
 
 In his left hand Jacob carried the brimming cedar pail of spring water. In his right he held Margaret’s clean ash butter paddle. Six strange horses blocked his yard between chopping block and gate. Jacob did not check his stride. Not a drop spilled over his boot. Walking straight to the lower porch bench, he set the full pail level on the oak plank, laid the butter paddle dry across the rim, and wiped both damp palms down his jeans trousers.
 
-Forty paces below the bank his barn stood cold and empty. Under his boots lay forty acres carrying no Brennan man’s name on the tax roll. Jacob turned square toward the bay gelding. Both hands hung open at his sides.
+Forty paces below the bank the barn stood cold, with no one at the door. Under his boots lay forty acres carrying no Brennan man’s name on the tax roll. Jacob turned square toward the bay gelding. Both hands hung open at his sides.
 
 Margaret stepped onto the edge of her kitchen porch. Both flour-dry hands folded over the brass key at her waist.
 
@@ -72,7 +72,7 @@ The deputy marshal walked up to the chopping block and unfolded a printed sheet.
 
 “United States against Jacob Brennan,” the deputy marshal read out briskly. “Warrant upon oath under sections thirty-two fifty-eight, thirty-two sixty-six, and thirty-two eighty-one of the Revised Statutes: having in custody one set-up eighty-gallon copper still unregistered with the collector; using a distilling boiler inside a barn connected with a dwelling house; and carrying on the business of a distiller without bond. Put out your wrists.”
 
-Jacob held both callused wrists forward together without a word. Steel ratchets clicked twice. Once only Jacob lifted his eyes toward Margaret on the porch in a steady look that asked no question and named her in nothing. Then he turned toward his brown pack mare under the shed so the marshal could saddle her for the twenty-two-mile ride to Bakersville jail.
+Jacob held out his wrists. Steel clicked, and he looked once toward Margaret on the porch. Then he turned toward his mare so the marshal could saddle her for the ride to Bakersville.
 
 Parrish turned back toward the porch steps, hat in hand. Behind him waited the two Bakersville appraisers with board and pencil.
 
@@ -134,7 +134,7 @@ Before Jacob spoke again, heavy oak sled runners grated slow in the bend. An iro
 
 Through the open yard gate walked William Harper, bareheaded in the cold mist, leading his yoke of big red steers by the horn rope. Close beside the low oak tailboard walked Harper’s eldest son, Luke, steadying a rough hemp sacking sheet against the pitch of the ruts. Ten paces behind the sled rode another young hired deputy in mud-splashed boots. White as lard around the mouth, the man sat stiff in his saddle with his blued carbine across his pommel and the broken neck ring of a two-gallon gray stoneware jug dangling on rawhide from his horn.
 
-Harper halted his steers in the middle of Margaret’s yard. He did not glance at Parrish or the deputy marshal. Walking back to the sled, Harper took the upper corner of the hemp sacking. Both weathered hands folded the coarse cloth back from the boy’s face.
+Harper halted his steers in the middle of Margaret’s yard. He did not glance at Parrish or the deputy marshal. Walking back to the sled, Harper took the upper corner of the hemp sacking. His weathered hands folded the coarse cloth back from the boy’s face.
 
 Lying on his side in dry oat straw was fifteen-year-old Lish Councill.
 
@@ -148,7 +148,7 @@ She turned back into her kitchen and crossed to the walnut press. Pulling open t
 
 Carefully she drew the rough hemp sacking away from Lish Councill’s cold frame. Once she shook out the white sheet from crown to boot heel. She tucked the hem smooth beneath the boy’s bound chin and folded both sides firm under his thin shoulders so neither fog-damp nor coarse sacking would touch widow Sarah Councill’s child before his mother washed him up North Fork Hollow.
 
-William Parrish walked slowly across the yard to the sled tailboard. Removing his slouch hat completely, he held it down against his wet cape.
+William Parrish walked slowly across the yard to the sled tailboard. Removing his slouch hat, he held it down against his wet cape.
 
 “Behind your lower barn, Mister Harper?” Parrish asked.
 
@@ -156,7 +156,7 @@ William Harper kept both hands on the oak standard of his sled, looking straight
 
 Back on his horse by the gate, the young deputy wet his lips. “Fog hung thick as sheep’s wool, Mister Parrish,” the man muttered huskily. “Looked like a grown man running for cover.”
 
-Parrish did not look round at the horseman. He drew a narrow black-leather memorandum book from his coat breast and rested it open on the oak tailboard, four feet from where Margaret rose upright with wet red clay soaking both knees of her apron. Uncapping a brass lead pencil, Parrish stood bareheaded at the sled tail and wrote in his small, upright hand where every word lay plain under her eyes before he shut the cover:
+Parrish’s pencil caught against the lining of his coat pocket. He freed it without looking round at the horseman, then drew out a narrow black-leather memorandum book. He rested it open on the oak tailboard, four feet from where Margaret rose with wet red clay soaking both knees of her apron. Uncapping a brass lead pencil, Parrish stood bareheaded at the sled tail and wrote in his small, upright hand where every word lay plain under her eyes before he shut the cover:
 
 “Fourth of March—one eighty-gallon copper still and six mash tubs seized at Brennan barn; one prisoner bound over; one boy, killed running at junction barn.”
 
@@ -172,7 +172,7 @@ North up the steep creek trace toward North Fork creaked Harper’s red steers. 
 
 High up Beech Creek, Caleb had not yet come down off the mountain.
 
-All through the gray noon hours Margaret worked alone without sitting down once. Three iron kettles of spring water came to a boil over oak coals. She poured two dippers of biting wood-ash lye into her cedar scrubbing tub. Down on a folded sack with her stiff shuck brush she scoured all twelve revenue mud tracks out of the pale poplar floorboards until the wet planks smelled fresh as split timber. She washed Jacob’s cold tin cup, scalded it with boiling water, and set it bottom-up on the shelf to dry.
+Through the gray noon hours Margaret boiled water and scrubbed the revenue men’s mud from the floor with lye and sand. When the boards smelled of wet timber, she washed Jacob’s cold tin cup and set it upside down on the shelf.
 
 At four o’clock slow iron mule shoes clicked alone up the cart road.
 

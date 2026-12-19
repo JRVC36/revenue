@@ -16,13 +16,13 @@ Down at the tailrace bridge William Harper’s brown mare already stood blowing 
 
 They turned south together along the cove trace without another word.
 
-At the turnpike fork Hoss Tyler’s frame storehouse sat shuttered under the hemlocks, though a yellow tallow dip moved behind the oiled paper of the counting-room window. Iron scale weights clinked once inside as Tyler weighed out blasting powder or coarse salt for an early teamster. Neither horseman drew rein. Below the store their horses’ shoes rang sharp on frozen red ruts, then snapped thin ice skinning the mule puddles where ore wagons had churned past Cranberry Forge.
+At the turnpike fork Hoss Tyler’s frame storehouse sat shuttered under the hemlocks, though a yellow tallow dip moved behind the oiled paper of the counting-room window. Iron scale weights clinked once inside; Tyler might be weighing out blasting powder or coarse salt for an early teamster. Neither horseman drew rein. Below the store their horses’ shoes rang sharp on frozen red ruts, then snapped thin ice skinning the mule puddles where ore wagons had churned past Cranberry Forge.
 
-River fog hung thick over the bloomery dam, though the big undershot wheel was already turning inside its ice-slicked frame. Every four breaths the trip-hammer fell with a dull iron thud that shook wet hemlock needles off the boughs along the road. Under the open shed roof two soot-blackened striker boys dragged a white-hot loop of charcoal iron from the hearth to the anvil block with long tongs. Across the yard, stacked dry under the porch eaves of the company office out of the frost, leaned six red-and-white level rods and three iron-shod surveyor’s tripods left overnight by the Pennsylvania party. Beyond Cranberry Creek the road climbed out of the laurel gorge and crossed the wide, treeless frost-flat called the Old Fields of Toe. Dead sedge stood knee-high in silver rime. Crows walked stiff-legged among the dry cattle droppings without rising as the two mares trotted past.
+River fog hung over the bloomery dam. The wheel was turning and the trip-hammer fell inside the shed as two boys drew hot iron from the hearth. Beyond Cranberry Creek the road climbed out of the laurel gorge and crossed the frost-flat of the Old Fields of Toe.
 
 First sun struck the high chestnut ridges as they dropped into the crooked valley of the North Toe.
 
-Teams were moving early on the county road. Out of a side hollow came two yoke of red steers hauling boxed sheet mica from the Clarissa pits toward Marion station. Nailed iron hoop-straps bound the pine crates tight. Loose mica flakes dusted the wagon bed and caught the low sun like fish scales in the frozen ruts. Half a mile lower an old man from Plumtree walked beside an ox sled piled with dried apple quarters sewed up in tow sheets. Every driver lifted two fingers off whipstock or rein as Joshua and Harper passed. Nobody halted on an open bank to ask courthouse business.
+Teams were moving early on the county road. A pair of oxen hauled boxed mica toward Marion, loose flakes catching the low sun on the wagon bed. The drivers raised their hands as Joshua and Harper passed. Nobody stopped to ask about courthouse business.
 
 North of Ledger Hill the road benched above a rocky bend of the river. Twenty acres of cleared south slope lay grown up shoulder-high in sassafras sprouts and blackberry briars behind a rotted chestnut worm fence. Halfway up the brush stood a roofless stone chimney. Nailed to the roadside white oak hung a weathered pine board split down the grain, its black stenciled letters washed gray by seven winters since the sheriff cried the place off at the courthouse door for unpaid township land tax under the sixty-eight law.
 
@@ -34,35 +34,35 @@ Harper looked once at the split board as his mare took the grade. He spat past t
 
 “Read plain enough when the deputy brought the writ,” Harper said.
 
-On the windy crest of Ledger Hill they breathed the mares five minutes in the oak shade. Standing by their stirrups, they ate dry corn pone and cold fried middling out of greased paper, wiped their knives on dead grass, and swung back into leather. Below them the south pitch dropped two miles into the Cane Creek valley, where clear water ran a foot deep and sixteen feet wide over bright gravel straight into Bakersville.
+On Ledger Hill they rested the mares and ate corn pone and cold middling. Below them the road dropped into the Cane Creek valley and on to Bakersville.
 
 ---
 
 By half past eleven six saddled horses and three mud-caked road mules stood tied along the locust hitch rail opposite the brick courthouse.
 
-Clear ditch water ran brisk beside the rough plank sidewalk on Water Street. Across the square two lean hogs rooted chestnut hulls under the brick pilasters of the portico while a deputy sheriff in mud-spattered boots tacked a stray-stock notice beside the double doors. Directly facing the courthouse stood a narrow two-story weatherboard house. Newly oiled horse collars hung on pegs beside its lower doorway, sending the warm smell of bark-tanned sole leather, beeswax, and neat’s-foot oil across the street. Up the north gable climbed an unpainted outside pine stair to a four-panel door on the landing.
+A deputy sheriff tacked a stray-stock notice beside the courthouse doors. Across Water Street, an outside stair climbed the side of a narrow house above a saddler’s shop.
 
 Joshua tied the claybank at the end of the locust rail and loosened her girth one hole. Harper tied his brown mare beside the roan of old Squire Wiseman, the Three Mile magistrate, knocked red Ledger dust off his trouser cuffs with his hat brim, and nodded across at the brick portico.
 
 “Ten minutes yet till the bell,” Harper said. “Come inside the hall while I get a gourd of well water and ask young McKinney, the register’s clerk, whether my meadow deed got indexed.”
 
-Cool lime-plaster shade met them inside the brick passage. Tax lists and administrator’s sale bills hung three deep on a slatted pine board beside the clerk’s door. Across the hall the register’s room stood open behind its waist-high oak rail, empty save for the freckled nineteen-year-old deputy clerk shelving mortgage bundles. On the high standing desk by the south window two heavy calfskin county volumes—*Deed Book C* and *Deed Book D*—still lay spread wide instead of racked in their slots. Between them sat a sheet of clean white blotting paper, black with reverse strokes of a fine steel pen that did not belong to the county inkpot.
+In the courthouse passage, tax lists and sale bills hung beside the clerk’s door. Across the hall the register’s young deputy was shelving mortgage bundles. Two deed books lay open on the desk by the window, with blotting paper between them marked by another man’s pen.
 
 Harper drank half a dipper from the cedar bucket by the door and leaned an elbow on the oak rail. “Register upstairs already, son?”
 
 “Went across five minutes back, Mister Harper,” the boy said. He shut *Deed Book D* with both hands and slid it toward the rack. “Had me pulling Cranberry and Harrell’s township books since Tuesday morning for that revenue gentleman across the street.”
 
-Harper set the tin dipper back on its nail without haste. His gaze met Joshua’s once across the oak rail without expression. Then he turned toward the street glare.
+Harper set the tin dipper back on its nail without haste. His gaze met Joshua’s once across the oak rail. Then he turned toward the street glare.
 
 “Door’s latched open upstairs,” was all Harper said.
 
 They crossed Water Street and climbed the steep pine treads together.
 
-Inside the upper room seven split-bottom chairs and a planed pine bench had been set in an even half-circle on freshly swept boards. No spittoon sat by the hearth, nor any tobacco stain along the whitewashed baseboard. Under the front window stood a plain walnut table holding a cast-iron screw press for tissue letter copies, a pewter inkstand with two clean steel pens, a locked tin dispatch box, and two thick sheep-bound volumes of the *Revised Statutes of the United States*. Narrow slips of white paper marked places along the fore-edge. Behind the washstand in the corner leaned a leather saddle scabbard with the iron butt plate and brass trap of a blued lever carbine showing above the flap.
+Chairs had been set in a half-circle in the upper room. On the table under the window stood a letter press, an inkstand, a locked dispatch box and two marked volumes of the *Revised Statutes of the United States*. A carbine in its scabbard leaned behind the washstand.
 
 Five men already sat along the wall. Closest to the door sat the Mitchell County sheriff with both thumbs hooked in his vest pockets. Next to him sat the register of deeds holding a rolled linen township map across his knees, old Squire Wiseman from Three Mile, a gray magistrate from Grassy Creek, and the young timekeeper from the Cranberry bloomery.
 
-Behind the walnut table stood a spare, dark-haired man shy of forty in a broadcloth frock coat brushed free of stage clay. Short-trimmed hair cleared his ears above a close-cropped dark beard. Spotless linen cuffs showed at his wrists. Wind and sun had browned his face, not desk lamp-smoke. When Joshua and Harper crossed the sill, he stepped two paces round the table corner without offering a politician’s handshake. He inclined his head slightly from the shoulders.
+Behind the table stood a spare, dark-haired man with a close beard. His broadcloth coat was free of road dust, but the sun had browned his face. When Joshua and Harper came in, he stepped around the table and inclined his head without offering a hand.
 
 “Good day, gentlemen,” he said. His voice sat middle-low, clear, and wholly unhurried, carrying neither Yankee clip nor mountain drawl. “Mister Harper, from Cranberry Forks. And Mister Joshua Brennan from Elk Cove. Pray take those two chairs by the window.”
 
@@ -74,9 +74,9 @@ Down in the valley a church bell struck twelve slow iron strokes. When the twelf
 
 Old Squire Wiseman cleared his throat once. “We had a deputy collector up from Statesville two summers back, Mister Parrish. Took chicken dinner at the boardinghouse, rode three miles out Cane Creek, and went back down the mountain before frost.”
 
-“Congress altered the service two Augusts ago, Squire,” Parrish said. “The old district supervisors were abolished in seventy-six. Agents in my corps answer to no county party committee, and I do not touch one cent of public money across this table. All tax receipts pass by draft or stamp through Collector Mott’s office at Statesville. Every moiety and informer’s share was repealed six summers back. Ten seizures in Mitchell County or none between today and grass adds not a dime to my salary.”
+“Congress altered the service two Augusts ago, Squire,” Parrish said. “Agents in my corps answer to no county party committee. Tax receipts pass through Collector Mott’s office at Statesville. Every moiety and informer’s share was repealed six summers back. Ten seizures in Mitchell County or none between today and grass adds not a dime to my salary.”
 
-He drew the upper white paper slip half an inch further from the sheep-bound volume without opening the board.
+He drew a marker farther out of the statute book.
 
 “In some districts,” Parrish went on, “men making untaxed spirits have come into court, pleaded guilty, and been allowed to go with their sentences suspended during good behavior. Some have kept their word. Others have gone back to their furnaces. The law stands.”
 
@@ -146,7 +146,7 @@ Parrish looked six inches left to Harper. “And down at the turnpike forks abov
 
 Nobody in the half-circle answered him. Squire Wiseman studied the brick courthouse cornice across the street. The Grassy Creek magistrate pared a thumbnail with a shut pocketknife.
 
-Parrish pressed a strip of white blotter once over his two lines, closed the canvas book, and stood erect.
+Parrish pressed a strip of white blotter over his two lines, closed the canvas book, and stood erect.
 
 “I am obliged to you for riding twenty-two miles in October frost, gentlemen,” he said. “This room stands open every Tuesday and Thursday until spring whenever a landowner cares to read how the statute touches an adjoining line or an unpaid mortgage before trouble begins. Any man who climbs that stair on his own boots speaks with me alone, and no clerk sits behind the door.”
 
@@ -170,11 +170,11 @@ Joshua untied his homespun poke from the cantle, spread a dry square of sacking 
 
 Wiseman checked his rein one breath in mid-stream, clear creek water dripping bright off his mare’s fetlocks. “Used to be a man hid his worm in a laurel slick and worked out his fine on the road,” the old magistrate said to nobody in particular. “Hard thing to hide a bottom meadow under laurel.”
 
-He touched two fingers to his hat brim and rode on up the bank. Neither Joshua nor Harper answered him. When the mares had licked the last white kernel off the sacking, Joshua shook the cloth out, tied it behind his saddle, and led the way north out of the valley.
+He rode on up the bank. Neither Joshua nor Harper answered him. When the mares had licked the last white kernel off the sacking, Joshua shook the cloth out, tied it behind his saddle, and led the way north out of the valley.
 
 Dusk overtook them three miles south of Ledger Hill.
 
-Over the eastern Blue Ridge rose a round white Hunter’s moon. Its cold light washed the frost-stiffened ruts pale as bone. Sharp stars pricked out above the spruce line toward Roan. Down on their left the North Toe brawled loud over ledges where August drought had starved it to dry boulders. Six miles past the moonlit mica dumps neither man spoke above the steady *clink-scrape* of eight iron shoes climbing frozen gravel.
+Moonlight showed the frozen ruts. The North Toe ran loud over the ledges, and neither man spoke as they climbed toward home.
 
 Only when the wide, silver frost-flat of the Old Fields of Toe dropped behind them and overhanging hemlock timber shut out the moon along Cranberry Creek did William Harper check his mare to an easy walk.
 

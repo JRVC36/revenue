@@ -14,7 +14,7 @@ Caleb stopped beside them. Joshua came up the last few steps from the creek and 
 
 “I brought you to hear what we mean to do.”
 
-Boone drew the buckle free. He wiped the blade on his trousers and shut it, then held the two ends of the strap together to see whether enough leather remained to take another hole.
+Boone freed the buckle and laid the two ends of the strap together. The leather had cracked at the hole he ordinarily used.
 
 “Parrish rides through here,” Rafe said. “He goes to Bakersville and comes back by the fork. Hoss can tell you.”
 
@@ -28,7 +28,7 @@ Boone drew the buckle free. He wiped the blade on his trousers and shut it, then
 
 Caleb set the butt of his own rifle on the frozen ground. “He keeps coming. We end it.”
 
-Joshua looked at the gun, then at the bend below the ford. A cart could pass there if the driver kept the wheels out of the ditch. Beyond the bend a screen of laurel hid the next length of road.
+Joshua looked from the rifle to the bend below the ford. A cart could pass if the driver kept out of the ditch, but the laurel hid whatever came after it.
 
 “What will you do when he comes?”
 
@@ -102,9 +102,7 @@ Caleb took a step toward the ford. “If a rider comes when the fields are empty
 
 “I’m asking you to listen.”
 
-Boone found the point of the old hole in the strap and pushed the buckle tongue through. It barely reached. He folded the short end back on itself and held it with both hands while he considered the leather left for a new hole.
-
-Joshua took the strap from him. He drew it through the buckle, measured the length against the harness, and found a sound place above the cracked edge. Boone offered his knife. Joshua opened the awl blade and worked a hole through, turning the point until the tongue would pass.
+Boone tried the old hole in the strap, but the buckle barely reached. Joshua took it and, with Boone’s knife, made a new hole above the cracked edge.
 
 “That will hold for the walk home,” he said.
 
@@ -154,7 +152,7 @@ He took a piece and sat down. Margaret shook the empty sack, folded it, and drew
 
 “I can do it before I go.”
 
-She picked up the pen, wiped its point on a scrap, and put it back across her unfinished letter while Joshua wound the cord and slipped it into the folded sack. Caleb ate with his head bent over the table.
+Margaret laid her pen across the unfinished letter. Caleb ate with his head bent over the table while Joshua wound the cord around the empty sack.
 
 Outside, Margaret came as far as the gate with Joshua. She stood with her hands tucked into her apron while he loosened the mare’s rein.
 
@@ -180,7 +178,9 @@ The mare moved a foot, and Joshua shortened the rein so it would not catch on th
 
 “No.”
 
-She lifted the latch and held the gate for the mare. Joshua led the animal through. The latch did not catch when Margaret let the gate go, so she set it down by hand and waited until the hook had taken the staple.
+He had wanted Caleb to hear Jacob without the others listening. Now the men at the road would go on without knowing what Jacob had asked of his son, and Margaret would have to choose what to tell him.
+
+She held the gate for the mare, then shut it behind Joshua.
 
 “I’ll write that he read it,” she said.
 
@@ -198,7 +198,7 @@ Rafe stood outside with a sack over one shoulder. His rifle was not with him. He
 
 “He’s gone to her house with the boards. He asked me to see it ground.”
 
-Joshua hooked the sack to the scale. The grain shifted to one end, and he pulled the mouth around until it hung clear. Rafe held the lamp while Joshua slid the weight along the beam. It balanced at a hundred and fourteen pounds, two of them for the sack.
+Rafe held the lamp while Joshua weighed the corn: a hundred and fourteen pounds with the sack. Meal dust rose when they set it down.
 
 “Two bushels,” Joshua said.
 
@@ -252,7 +252,7 @@ He took a small sack from the desk and weighed fourteen pounds of the finished m
 
 “I can’t carry this and be at his place before his mother goes out.”
 
-Joshua went to the door. The sky above the pond had cleared, and the wet ground had already begun to shine where it froze. He could make out the mare beneath the shed roof. He had brought her home, fed her, and hung the bridle on its peg.
+Joshua went to the door. Beyond the freezing pond, the mare stood fed and sheltered. He had thought he was home for the night.
 
 Rafe came to the threshold behind him. “I’m not asking you to carry a gun.”
 
@@ -274,7 +274,7 @@ Rafe picked up the meal sack. “Tell Larkin I’ll bring this up after sunup.�
 
 Joshua rode toward the upper field. At the bend he met Boone coming back with the empty board sled. Boone drew his mule aside and waited while the mare passed. He asked whether the meal was ground, and Joshua told him Rafe would bring it in the morning.
 
-The sled’s runner had picked up a crust of mud. Boone knocked it against a stone, then drew the mule on toward home. Joshua rode the other way, with the mare’s breath rising ahead of her on the road.
+Boone drew the mule on toward home. Joshua rode the other way, the mare’s breath rising ahead of her.
 
 At Dugger’s he found Larkin’s mother packing a basket on the kitchen bench, setting eggs small end down into a folded cloth she had laid in the bottom. Larkin sat at the table cutting a strip from an old boot top.
 
@@ -300,7 +300,7 @@ Larkin stopped cutting. The strip of leather lay in a curve on his knee.
 
 “I can do it after.”
 
-His mother pulled the cloth away from the basket. One egg had a rough white ridge across its shell; she turned that side downward before settling the others around it.
+His mother uncovered the basket.
 
 “If the roads are bad,” she said, “you can take them Monday.”
 
@@ -314,7 +314,7 @@ Larkin rose and went to the door with Joshua. The mare had pulled the rein loose
 
 “He said to tell you.”
 
-Larkin glanced back through the doorway. His mother was moving the eggs one by one into a crock. When she had finished, she set the crock on the cool shelf and folded the cloth over its mouth.
+Larkin glanced back at his mother putting the eggs away.
 
 “I’ll see Rafe in the morning,” Larkin said.
 

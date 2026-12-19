@@ -22,7 +22,7 @@ High on that south granite shelf a man stood level with the crow-tops of the che
 
 Old Amos Councill’s grandson from North Fork had grown three inches since corn-shucking without putting an ounce of tallow on his ribs. He wore his dead father’s cut-down homespun jeans coat buttoned to the throat with horn disks. Two inches of chapped red wrist stuck bare out the short sleeves above split yarn mittens. Between his knees stood an iron splitting froe and an oak club. Forty fresh-riven locust fence pins lay stacked beside his boot. Around his thin neck on waxed hemp twine hung a hollowed six-inch bone from a wild gobbler’s wing, scraped smooth at the lip.
 
-Lish did not lift the bone to his mouth when the claybank mare rounded the laurel bend. He stood up off the log. Setting his froe quiet against the bark, he pointed one mittened finger straight down through the bare winter oaks toward the crossroads store.
+Lish did not lift the bone to his mouth when the claybank mare rounded the laurel bend. He rose from the log. Setting his froe quiet against the bark, he pointed one mittened finger straight down through the bare winter oaks toward the crossroads store.
 
 Joshua halted the mare at the foot of the shelf. Down at Hoss Tyler’s hitch rail stood four strange beasts in the thin ten o’clock sun: a tall clean-limbed bay gelding at the post end, two rough-coated livery mares, and a short-coupled government pack mule carrying a battered green bundle across its saddletree.
 
@@ -66,11 +66,7 @@ Nobody told him to halt. Parrish inclined his head half an inch.
 
 “Mister Parrish,” Joshua said. He brushed white meal dust off his coat sleeve.
 
-At the counter Kerr drew eight inches of clear whiskey out of the brown jug with a slender copper tube and let it run smooth into a tall copper testing cup. First he dipped a narrow glass thermometer into the liquor, held it to the north window, and read the cold spirit at fifty-six degrees. Then from a velvet slot in his case he lifted a weighted glass hydrometer stem with a rolled paper scale sealed inside its neck. Gently he lowered it into the cup.
-
-The weighted bulb sank. Twice it bobbed, then settled dead still in the clear liquor.
-
-Bending at the waist, Kerr sighted level with the surface ring. He opened a thumb-worn red leather table book at his elbow.
+Kerr drew whiskey from the jug into a testing cup. He measured its temperature, lowered a weighted hydrometer into it, and consulted his table book.
 
 “Fifty-six degrees, Mister Parrish,” Kerr said in the dry, even voice of a man who measured fifty casks a week down at the Statesville warehouses. “The table gives one hundred and four proof. Vessel holds three wine gallons even. Three and twelve-hundredths proof gallons, unstamped.”
 
@@ -82,11 +78,11 @@ Without lifting his nose from his red table book, the Statesville gauger poured 
 
 Carson shut his mouth. He spat into the sand box.
 
-Parrish stepped straight before Hoss Tyler’s slant-top desk and glanced up at the bare pine boards above the coffee drawers, where federal law required every merchant trading spirits under five gallons to tack a twenty-five-dollar annual Retail Liquor Dealer stamp. Since New Year’s Day Washington redeemed every paper greenback dollar for dollar in gold coin, yet five full weeks of a mountain axe-hand’s cash wages still went into that single square of green paper.
+Parrish stopped at Hoss Tyler’s desk and looked at the bare pine above the coffee drawers. No liquor dealer’s stamp hung there.
 
 “No special-tax stamp hangs posted above your shelf, Mister Tyler,” Parrish said pleasantly. “And three gallons of untaxed spirit sit behind your molasses cask.”
 
-Tyler neither blinked nor moved a thumb. “Wagoners out of Carter County and North Fork tie at my rail six days the week to warm their toes and buy tenpenny nails,” the old storekeeper said. “Men set jugs, butter firkins, and axe-head pokes behind that barrel till they come back down the creek so stray hounds don’t knock them over. I bought no whiskey, sold no whiskey, and drank none.”
+“Wagoners tie at my rail six days a week to warm their toes and buy nails,” Tyler said. “They leave jugs and butter firkins behind that barrel so the hounds don’t knock them over. I bought no whiskey, sold no whiskey, and drank none.”
 
 “Whose teamster set that jug behind the cask?” Parrish asked.
 
@@ -94,11 +90,11 @@ Tyler neither blinked nor moved a thumb. “Wagoners out of Carter County and No
 
 ---
 
-Parrish showed neither heat nor surprise. Reaching inside the breast of his dark coat, he drew out no warrant of arrest and no pistol. He laid a folded summons from the collector across the walnut slant of Tyler’s desk, beside the two thick calfskin-bound ledgers holding eighteen winters of Cranberry Township trade. A smaller dated receipt lay beneath it.
+Parrish laid a folded summons from the collector on Tyler’s desk beside the two ledgers. A dated receipt lay beneath it.
 
 “Mister Kerr will take the jug to Bakersville,” Parrish said calmly. “As to how spirits move across this counter without coin, I applied to the collector. He has sent a summons for you to produce the books.”
 
-Over by the meal bin Joshua’s hands stopped still on the hemp sack tie.
+Over by the meal bin Joshua’s hands stopped on the hemp sack tie.
 
 Tyler’s gray brows drew together behind his steel rims. One thick veined hand moved six inches sideways, his palm coming down heavy upon the rubbed leather spine of his current day book.
 
@@ -128,13 +124,11 @@ Kerr adjusted his gold spectacles. At Parrish’s slight nod, Kerr read the firm
 
 Kerr dipped Tyler’s pen. Beneath the flourish he signed *Arthur Kerr, United States Gauger, Sixth District, North Carolina*. He handed the pen back.
 
-Tyler pushed the foolscap sheet across the walnut board into Parrish’s palm like a cocked rifle.
-
-Three seconds passed while Parrish read Tyler’s witnessed protest.
+Tyler pushed the protest across the counter. Parrish read it.
 
 “You keep a clear hand, Mister Tyler,” Parrish said.
 
-Tyler pushed both books across the walnut board. Carefully folding the foolscap protest once down the middle so neither signature creased, Parrish opened the front calfskin cover of the *eighteen seventy-two to eighteen seventy-nine* ledger. He laid Tyler’s signed protest inside the flyleaf and shut the heavy leather board. Unrolling a square of black tarred oilcloth on the counter, he stacked both calfskin volumes inside. Two leather straps buckled crosswise round the parcel.
+Tyler pushed both books across the walnut board. Parrish folded the protest into the newer ledger and strapped both books in oilcloth.
 
 ---
 
@@ -170,4 +164,4 @@ Matthew had not gone inside the store. All three cased muskrat pelts hung tied b
 
 Joshua untied the claybank mare’s halter from the rail and swung up into the cold leather. Looking down at the boy’s bent wool cap beside the bay mule’s shoulder, he asked, “You riding up to your mother’s supper?”
 
-Matthew did not look up from the frayed girth buckle under his thumb. Slowly he set his split brogan into the iron stirrup, pulled himself onto the bay mule, and turned its head behind Joshua’s mare without speaking a single word the whole two miles up the dark hollow.
+Matthew did not look up from the frayed girth buckle under his thumb. Slowly he set his split brogan into the iron stirrup, pulled himself onto the bay mule, and turned its head behind Joshua’s mare without speaking the whole two miles up the dark hollow.

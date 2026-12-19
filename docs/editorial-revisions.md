@@ -1,5 +1,33 @@
 # REVENUE — editorial revision log
 
+> **Current author decision (2026-12-17):** Bell knows the appellate outcome of
+> *Scott v. Battle* by the October 18 hearing and invokes it on state property law.
+> This supersedes earlier conditional/provisional scene instructions below. Actual
+> decision and circulation dates remain historically unverified; the case does not
+> decide the federal forfeiture.
+
+## Developmental revision pass — 2026-12-17
+
+**Working changes, for author review; no wholesale approval assumed.** In order:
+
+1. Tightened the aftermath of the deputy's death in Chapter 16 and the stuck-wagon
+   sequence in Chapter 28. The pistol, paper, coat, horse, blanket and hat handoffs,
+   Joshua's help, the road warning and the final unassigned blast remain.
+2. Reduced explanation in the Chapter 1 rescue and mill conversation; the later
+   store scene retains Matthew's exact debt and the whiskey/corn arithmetic.
+3. Adjusted the brothers' speech around the water request and shortened Joshua's
+   bond explanation in Chapter 5. Parrish's author-approved Chapter 4 threat and
+   the deliberate warning gap were not altered.
+4. Gave Margaret an entry recording Buchanan's visit and landmarks in Chapter 11,
+   and a specific request to Bell in Chapter 26; neither implies a legal victory.
+5. Reconciled the chapter map with the author's *Scott* decision, without treating
+   its historical timing as verified. Unresolved legal and procedural gates remain.
+
+This is a targeted first implementation across the five priorities, not a complete
+line-by-line revision of all 28 chapters. The frozen proposal and baseline remain
+unchanged.
+
+
 ## Read and compare
 
 - **Current local manuscript:** [browser reading copy](../deliverables/REVENUE-full-manuscript.html) · [Markdown](../deliverables/REVENUE-full-manuscript.md). The [Act Three copies](../deliverables/REVENUE-act-three.html) cover Chapters 18–28.

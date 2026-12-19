@@ -1,5 +1,11 @@
 # Act Three: chapter-by-chapter draft and continuity review
 
+> **Current author decision (2026-12-17):** Bell knows the appellate outcome of
+> *Scott v. Battle* by the October 18 hearing and invokes it on state property law.
+> This supersedes earlier conditional/provisional scene instructions below. Actual
+> decision and circulation dates remain historically unverified; the case does not
+> decide the federal forfeiture.
+
 **Later editorial pass:** The entries and metrics below record the earlier drafting handoff. Subsequent local revisions are summarized in the [revision log](editorial-revisions.md), with an exact diff and preserved baseline. They ground Gouge's work and the warning, clarify the limits and costs of Margaret's fire statement and Joshua's testimony, and develop the sale alternatives. Chapter 23 now says fire caught *beside* the split kegs while whiskey ran; it does not claim the whiskey ignited. At the author's direction, Sarah asks that the record say where Lish was going; her request does not establish what the report contains or endorse Margaret's bargain. The offer and objection in Chapter 26 receive no shown admission ruling. Earlier wording or word counts below do not supersede that revised text.
 
 **Organization update:** A separate 1–28 manuscript snapshot and Act Three checks were added to Drive before this pass. The earlier “No Drive document was created” sentence records the drafting handoff; Drive was not updated by the later revisions and nothing is automatically synchronized. See [Drive status](drive-sync-status.md).
