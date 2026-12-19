@@ -34,7 +34,7 @@ Jacob’s mallet stopped on the hoop edge. He looked up.
 
 “He looked at my cart ruts crossing the stone,” Joshua said. “He looked at those four locust stakes Caleb and I drove in August, and my ditch water running down your trough. And he counted the steps between Margaret’s kitchen porch and this sill.”
 
-Jacob stood up slowly from the barrel, brushing white-oak curls off his knees. “Margaret’s forty acres don’t owe Hoss Tyler a copper cent. Father’s old Watauga grant came down clear through her people, and her Mitchell deed sits in the cedar box in her own name.”
+Jacob stood slowly from the barrel, brushing white-oak curls off his knees. “Margaret’s forty acres don’t owe Hoss Tyler a copper cent. Father’s old Watauga grant came down clear through her people, and her Mitchell deed sits in the cedar box in her own name.”
 
 “Parrish says they can claim the ground the still stands on,” Joshua said, “and any ground connected with it.”
 
@@ -44,7 +44,7 @@ Jacob let out a short, rough breath through his nose. Turning to the wall bench,
 
 Jacob frowned. “Why not?”
 
-“A collector wants clear title to the ground where the still stands, or a writing from the owner and any man with a lien putting the United States first,” Joshua said. “They could call my ditch part of it. Go ask Hoss Tyler to put the United States ahead of his four hundred dollars so you can boil corn. And even if Hoss signed it, section twelve forbids a still in a shed or yard connected with a dwelling house. They could put you in jail for it.”
+“The collector wants the land clear, or a writing from the owner and every man with a lien putting the United States first,” Joshua said. “Go ask Hoss to put the government ahead of his four hundred dollars. And this barn stands too close to the house for their rules.”
 
 Silence held under the low oak rafters. Outside, sleet ticked faster on the stacked firewood.
 
@@ -136,13 +136,13 @@ Jacob turned to the circle of wet coats. “Winter’s locking down. Move copper
 
 Old Amos Councill tapped his sourwood stick once on the plank. “Sarah’s boy Lish splits locust fence pins up on Beech Knob four days the week anyhow. Boy’s fifteen and sharp-eyed as a hawk. Half a bushel of white meal a week keeps his mother’s skillet greased through February.”
 
-“Half a bushel out of Sugar Hollow and Little Elk turn about,” Rafe Winters said. “And from tonight till April court sits, no man asks whose mule carried coarse chop home, and no man knows whose sled went down the junction road after dark. What a man doesn’t know, a man can’t swear to at Statesville.”
+“Half a bushel out of Sugar Hollow and Little Elk turn about,” Rafe Winters said. “And from tonight till April court sits, no man asks whose mule carried coarse chop home or whose sled went down the junction road after dark. What a man doesn’t know, a man can’t swear to at Statesville.”
 
 Low nods went round the lantern ring. Men shifted weight, ready to reach for the door latch.
 
 Beside the oat bin William Harper had not nodded.
 
-Sixty next birthday, broad-backed in his gray homespun coat, Harper stepped half a pace clear of the doorpost so the small yellow flame caught his square-trimmed beard and the deep lines beside his eyes. His two hundred acres lay flat across the mouth of Elk Cove where every sled road met the county turnpike. Four sons stood behind his name, and not one copper rivet had ever crossed his sill.
+Harper stepped clear of the doorpost. His farm lay where the cove road met the turnpike; he had four sons and no copper kettle.
 
 “Jacob,” Harper said.
 
@@ -150,13 +150,11 @@ The shuffling boots stopped. Jacob turned toward the door.
 
 “Don’t fire another kettle this winter, Jacob, or that man will take the roofs off men that never made a gallon.”
 
-Dead quiet dropped across the room. Nobody coughed. Even the sleet outside sounded loud on the oak shingles.
+No one spoke. Sleet rattled on the shingles.
 
 Rafe Winters spat brown tobacco juice into the loose hull chaff beside the post. “Easy talk for a man with forty tons of cured timothy hay in a tight double-crib loft and four grown boys hauling Forge iron, William. My young ones don’t eat hay.”
 
-Harper did not turn his head toward Winters. He stood looking straight at Jacob five breaths longer around the silent circle.
-
-Nobody spoke. Jacob’s eyes stayed level and hard as flint on the floor between them.
+Harper kept looking at Jacob. Jacob’s eyes stayed on the floor between them.
 
 Harper settled his damp wool hat on his head. Once he looked past the lantern to the scale post where Joshua stood silent with folded arms. A single brief nod passed from Harper’s chin to Joshua’s. Then Harper lifted the oak latch. With Luke and Nathan behind him, he stepped out into the sleet and pulled the door shut.
 

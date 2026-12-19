@@ -1,0 +1,28 @@
+# Post-revision preservation and continuity review
+
+Scope: manual comparison of the recent Priority 1–4 additions with the manuscript, continuity notes and epilogue, plus the local tests and mechanical checks reported below. This is a narrative continuity review, not independent historical or legal validation.
+
+## Epilogue and unresolved questions
+
+The epilogue source was reviewed and left unchanged (SHA-256 `3d52614b87bd029f0974201bf5b438f0199da50bdb3d4a9ef3f3054705659f3b`). It still moves from Parrish's official letter to the self-serving 1896 county history and the sensational pamphlet contents. Those later documents make deliberately unreliable claims; the 1877 date and Caleb's supposed leadership should not be read as factual corrections to the narrative. The uncashed order's *person unknown* notation remains unattributed. Matthew's new letter has a return direction but is only entrusted to the boardinghouse keeper; its mailing and delivery are not established, and it does not identify the recipient of the order.
+
+Jacob's April 1879 conviction and Caleb's October 1881 convictions concern whiskey. Caleb's conviction does not decide the June 1881 shooting. The January 1880 deputy's shooter and the shooter or shooters in June 1881 remain unidentified. Joshua identifies the armed men he saw in June but explicitly cannot say who fired. Margaret's land claim and the separate papers concerning Joshua's tract remain undecided; neither the sale nor the epilogue establishes that the government claim or deed-of-trust release has been resolved. Parrish's statement that the inquiry into his own conduct closed without adverse finding is a fictional documentary assertion, not a legal review or a finding about who set the fire.
+
+## Dates and travel
+
+- Calendar checks: Friday April 18 / Monday April 21, 1879; Monday November 17, 1879; Thursday January 22, 1880; Monday April 25, Monday June 20, and Thursday August 4, 1881; Monday October 17 through Wednesday October 19, 1881; and Thursday November 10 / Friday November 11, 1881. These are Gregorian weekday checks, not verification that a court sat, travel was possible, or a real-world event occurred on those dates.
+- The conviction is Monday, October 17; Bell says the land hearing is tomorrow, and it and the visit to Caleb occur Tuesday, October 18. The return trip begins Wednesday and arrives Friday. The added loft conversation takes place Thursday night on that return, not before the hearing. **Fixed:** Chapter 26's payment for Tuesday night now explicitly occurs in advance on Tuesday morning; it previously read as if the night had already passed before the Tuesday hearing.
+- Joshua's Bakersville meeting and the added stop at Hoss's are before January 22, 1880; the text specifies the meeting only as mid-January. The stop occurs on the return from a farm on the road and does not require a second journey to Bakersville. The Johnson City journey precedes the November 17 barn fire. The new Matthew scene does not disclose his location or establish a date independent of its placement near Joshua's November departure.
+- **Fixed:** Jacob's strap is now handed to Joshua at the Chapter 27 farewell; the previously mentioned roll is not packed until Joshua returns to the cabin. Joshua still departs the mill the next morning, Friday November 11.
+
+## Money, paper and testimony
+
+- Chapter 9: $5 from Joshua + $2 from Margaret − 50¢ held for Caleb = $6.50 for the journey.
+- Chapter 13: Joshua has 90¢, Boone lends the $10 doctor fee, and Joshua leaves 50¢ for Matthew's food; other feed costs are not fully itemized and no precise final balance is asserted there. The $10 remains owed until Chapter 27.
+- Chapters 24–27: $6 on the surrender trip − $1.50 travel − 25¢ stable − $2 Sloan − $1.50 return = 75¢. The later $1.60 meal sale, $1.50 from Margaret and $5 loan yield $8.85; $1.75 travel, $1.10 lodging and 50¢ stable leave $5.50; Bell $1, Sloan $3 and 40¢ fees leave $1.10. Tuesday night's room and animals cost 80¢, leaving 30¢; 10¢ Wednesday and 10¢ Thursday leave 10¢ on return. The $500 sale pays Hoss $449, Boone $10 and Margaret $7 for Bell, leaving Joshua $34; Chapter 28's 25¢ purchase leaves $33.75. These are manuscript arithmetic checks, not validation of historical prices.
+- Joshua heard Matthew name the day, while the new copy from Hoss documents the account and payment, not Matthew's words; Joshua says so to Margaret. The original remains with Hoss. The clerk-certified selection omits Folio 114; this does not establish a falsified original or false certification, and no court use of Hoss's later copy is established.
+- Tom's Gouge testimony remains limited to what he says he saw and did: whiskey drawn, jugs, and payment. He cannot establish whose copper it was or what bond arrangements Gouge made. His later discussion with Joshua is consistent with that testimony. Margaret's sworn barn-fire statement remains limited to what she heard while present, includes the whiskey, and does not identify who ordered the fire outside her hearing. Parrish's report bears the name she required him to write, Elisha Councill.
+
+## Open review
+
+No new independent historical research or legal review was performed. The standing questions about forfeiture and notice, the distinction between federal and state property law, circulation of *Scott* by October 18, 1881, informer payment and return procedures, court practice, prison outcomes, fees, travel conditions and the epilogue's documentary forms still need specialist or primary-source review. The 1896 history and pamphlet are fictional artifacts, not cited historical documents. Existing review notes and author-selected fictional premises remain in force. Drive copies are older snapshots.

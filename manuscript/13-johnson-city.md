@@ -1,10 +1,10 @@
 ## Chapter 13: Johnson City
 
-Joshua put the bit into the mare’s mouth and drew the crownpiece over her ears while, at the rail, the bay mule pulled against Caleb’s hand to reach the grass on the far side. Caleb shortened the rein and swung up.
+Joshua bridled the mare. At the rail, the bay mule pulled against Caleb’s hand to reach the grass; Caleb shortened the rein and mounted.
 
 Joshua took a small sack of corn from the mill and divided it between two bags. The rope Harper had left for the kegs hung on its peg; he took it down and used it to tie the bags behind the saddle with his blanket. He shut the headgate and waited for the wheel to stop, then lifted the shutter so Elihu Burleson would have light to carry his meal out from beside the door.
 
-The three men had waited in the road. Boone held his horse broadside to the bank while Larkin shortened a stirrup on his dark mule. Rafe sat with his stick under the saddle strap.
+The three men waited in the road. Boone held his horse broadside to the bank while Larkin shortened a stirrup on his dark mule. Rafe sat with his stick under the saddle strap.
 
 “Is that for the road?” Joshua asked him.
 
@@ -76,7 +76,15 @@ Caleb put his foot in the stirrup. “You asked me that at the mill.”
 
 “I haven’t got an answer.”
 
-Caleb settled into the saddle. “I don’t have one for you.”
+“He can tell me why he sent them to our house. He can tell me why he let Mother ask after him all that time.”
+
+“And Rafe?”
+
+Caleb settled into the saddle. “He wants an answer about Lish.”
+
+“You mean to let him ask with that stick?”
+
+“I mean to ask first.” Caleb gathered the rein. “I don’t know what comes after.”
 
 That evening a farmer let them bed the animals beneath his shed. Joshua bought hay from him and carried an armful to each horse and mule, adding some of the corn he had brought. The farmer’s boy fetched a bucket, and Boone drew water while Larkin held the animals clear of the well, taking the reins of each one in turn as the bucket came up.
 
@@ -110,7 +118,7 @@ The man rested the fork against the fence. “He cleaned stalls for me. Left bef
 
 “In a little while,” Joshua said.
 
-They led the animals on. At the yard a wagon stood between two stacks of sawn boards, and a plank scraped across the tailboard while a young man on the wagon eased it down to another on the ground. The man below caught it against his shoulder, walked it to the stack, and lowered it onto two crosspieces. He went back for the next.
+They led the animals on to a yard where two men were unloading sawn boards. One eased a plank off the wagon; the other caught it on his shoulder and carried it to the stack. The boards scraped together as he went back for the next.
 
 Joshua stopped at the gate. The man on the ground had a patch on the elbow of his coat and a wool cap pulled low over his hair. He scraped a muddy boot against the crosspiece before he laid down the board; when he straightened and pushed his cap back, Joshua recognized Matthew. Caleb looped the bay’s rein over the rail.
 
@@ -200,6 +208,8 @@ The yard man shouted. He and the worker stood by the wagon, the board between th
 
 Caleb struck Matthew while he was down. Matthew turned onto his side and covered his head. Rafe kept hold of his coat. Caleb swung again, and the stick landed across Matthew’s right side.
 
+Joshua had ridden all this way fearing this. Matthew was on the ground before he got hold of the stick.
+
 Joshua seized it before Caleb could lift it. They pulled against each other, the bark turning under Joshua’s hand. Caleb let go, and Joshua threw the stick over the fence into the weeds.
 
 Caleb had Matthew’s coat twisted in his fist. Joshua caught Caleb’s arm and pulled it back. Caleb tried to wrench free. Larkin took hold of him from the other side, and together they got him away from Matthew.
@@ -244,7 +254,7 @@ The man looked at Matthew. “There’s a woman across the lane can bring him fo
 
 Joshua followed the doctor into the office, where the doctor closed his bag and named his fee: ten dollars.
 
-Joshua took his coins from his pocket and laid them on the table: three quarters, a dime, and a nickel. The doctor waited while Joshua counted them again.
+Joshua laid his three quarters, dime, and nickel on the table. The doctor waited.
 
 Boone stood in the doorway. He reached into his coat and took out a folded ten-dollar note.
 
@@ -252,7 +262,7 @@ Boone stood in the doorway. He reached into his coat and took out a folded ten-d
 
 Joshua held out his hand. “Lend it to me. I’ll pay you.”
 
-Boone gave him the note. Joshua laid it beside the coins, and the doctor entered ten dollars in his book. He put the note between the pages and pushed the coins back across the table. Joshua counted the three quarters, dime, and nickel into his pocket.
+Boone gave him the note. The doctor entered the ten dollars in his book and returned Joshua’s ninety cents.
 
 “I’ll tell your brother,” he said.
 
@@ -308,11 +318,19 @@ Matthew drank and set the cup down. A little water remained on his lip; he wiped
 
 “She’s been using him.”
 
+Joshua had seen the boy reach for the mule at the gate. He had brought Matthew’s brother to him on its back, and now the boy was offering it again for Margaret’s work.
+
 Matthew looked toward the window. “I owe for this room.”
 
 “The man who keeps the yard is seeing to it for now.”
 
 “I’ll pay him when I can work.”
+
+“He knows you can’t work yet.”
+
+Matthew drew the blanket away from his feet. “He was paying me to unload. He’ll have to find somebody else.”
+
+He shifted against the pillow, then stopped, holding his side. “When I can stand, I’ll ask him what I owe for the room.”
 
 Joshua picked up the empty bowl. Caleb stood outside the door, his cap in both hands. Joshua stepped past him into the office and set the bowl on the table, leaving the doorway open between him and the bed.
 
@@ -338,6 +356,24 @@ They left on Sunday morning. The yard man had found a second blanket, and the wo
 
 Caleb rode the bay out first. Boone and Rafe followed, with Larkin behind them. Joshua turned once at the bend. The yard man was fastening the gate, and the woman stood under the eaves waiting for the rain to pass.
 
+---
+
+Matthew heard the riders leave. He had known Caleb could find him; Tom had seen him at the stable, and Tom knew the road home. He had not expected Joshua to come with them, or to stand between him and his brother.
+
+The yard man came in with broth. Matthew tried to sit up and had to wait for the pain in his side to pass.
+
+“You needn’t pay me for today,” he said. “Or the days I can’t work.”
+
+“I wasn’t going to.” The man put the bowl within reach. “You can settle for the room when you’re earning again.”
+
+Matthew looked at the sling. “Will you take me back?”
+
+“If you can lift a board, I’ve work for you.”
+
+After he left, Matthew ate with his right hand. His mother had his letter, but she did not know where he was. Joshua could tell her, if Caleb let him. Matthew could write again and give her the yard’s direction himself. He thought of her coming through the gate and seeing the men at work while he stood waiting for her. When he had finished the broth, he left the bowl on the chair and lay back without asking for paper.
+
+---
+
 They stopped that night below the gap, where a family let them put the animals in a rail pen. Joshua and Boone walked a field edge to gather what dry wood they could find, and Larkin borrowed an axe to split it. In the morning they fed the last of the corn, and Joshua checked the mare’s back before saddling her; the skin under the blanket was sound.
 
 The road down the mountain took the better part of Monday. At the branch where they had watered on the way out, Caleb dismounted and led the bay to the bank; the mule drank and raised its head, water falling from its muzzle. Joshua held the reins while Caleb shifted the piece of sacking under the girth.
@@ -348,4 +384,4 @@ The trees opened above the meadow. Forty paces short of Harper’s gate, Joshua 
 
 Margaret was at Harper’s doorway. A bundle of cloth lay on the bench beside her.
 
-At the barn a man lifted his foot from the stirrup and dropped to the ground. Another tied his horse to the fence. Joshua turned the mare down the lane.
+At the barn a man lifted his foot from the stirrup and dropped to the ground. Another tied his horse to the fence. Joshua had meant to be there that morning with the mare and the rope. He turned her down the lane.

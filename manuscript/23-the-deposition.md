@@ -26,7 +26,7 @@ Jacob laid the file down. “What did you tell him?”
 
 “I know.”
 
-Jacob picked up the blade and looked along its edge, where a burr had turned up at one corner; he worked it off with two strokes and ran a piece of cloth across the metal.
+Jacob worked a burr from the edge of the hoe and wiped the blade.
 
 “Do you want me here?” he asked.
 
@@ -34,13 +34,13 @@ Jacob picked up the blade and looked along its edge, where a burr had turned up 
 
 “I can finish it tomorrow.”
 
-Margaret lifted the sheet of beans by two corners and brought them together. Jacob took the other end so she could pour the dry beans into the waiting crock without spilling them in the grass. They spread the sheet again for the damp ones and weighted its corners with stones.
+Together they poured the dry beans into the crock. The damp ones stayed on the sheet in the sun.
 
 Before the visitors came, Margaret put the powder-horn receipt beside her book. She opened the book to the autumn two years before. On the page for the seventeenth of November she had entered the cloth she took to Harper’s and the seed she brought home. A few words in the margin marked the seed that had spilled when the cow knocked her basket over.
 
 She had not written what was in the kegs. She had been at the fence with Joshua, close enough to hear Parrish give his instructions, and she had taken the cow from Thomas after the fire caught. She could not repeat what Parrish and the men might have said where she had not stood. She ran her finger down the page to the next day’s entry, then closed the book.
 
-She swept the table clear and set two chairs near the window. Her own chair stayed at the end, where the light reached the page without shining into her eyes. Jacob brought water from the well and filled a pitcher.
+She set the chairs where the window light would reach the page. Jacob brought water from the well.
 
 A wagon stopped at the gate after dinner, and Parrish climbed down on the near side, using his left hand on the rail. The right sleeve of his coat hung a little away from his body, and he kept that arm close as he came up the path. A young man followed with a leather case.
 
@@ -70,7 +70,7 @@ Webb poured for him. Parrish took the cup in his left hand, drank, and set it ne
 
 “The Commissioner’s office. A letter came after I was hurt.” He took a folded sheet from Webb and laid it on the table. “They have questions about the work here, including that day.”
 
-Margaret leaned forward. The paper rested less than two feet away. At its head were the words *Treasury Department* and a date in July; below them a short paragraph asked for an explanation of the destruction at Harper’s barn and the seizure that preceded it. She did not move the sheet or try to read the smaller lines at the bottom.
+Margaret leaned forward. At the head of the paper were the words *Treasury Department* and a date in July; below them a short paragraph asked for an explanation of the destruction at Harper’s barn and the seizure that preceded it. She did not move the sheet or try to read the smaller lines at the bottom.
 
 “Are they asking you who set it?”
 
@@ -82,13 +82,9 @@ Margaret leaned forward. The paper rested less than two feet away. At its head w
 
 Jacob took a cup from the shelf and filled it, then leaned against the wall while he drank. Webb had opened a blank page before himself but had not yet dipped the pen.
 
-“What do you want me to say?” Margaret asked.
+“Do you want the fire or the kegs?” Margaret asked.
 
-“What you saw and heard.”
-
-“That’s all?”
-
-“That is what I’m asking for.”
+“Both. Where you stood, what you saw, and what you heard me say.”
 
 She looked at his right sleeve. A small dark mark showed near the seam above the elbow, where the cloth had been mended. Parrish moved his arm a little and then returned it to the table.
 
@@ -102,7 +98,7 @@ She looked at his right sleeve. A small dark mark showed near the seam above the
 
 “And the whiskey in the kegs.”
 
-Webb looked up from the page. Parrish folded the Department’s letter along its crease.
+Webb looked up from the page. Parrish did not answer at once.
 
 “If you saw the contents,” he said, “I want your account of them.”
 
@@ -112,7 +108,7 @@ He waited. Outside, one of the hens scratched beneath the window and sent a litt
 
 “Will it go to the court?” she asked.
 
-“I’m sending my answer to the Commissioner. I can’t tell you who may ask for the statement afterward.”
+“The Commissioner will have my answer. After that it may be requested by others.”
 
 “Could the lawyer for the United States use it against Harper?”
 
@@ -158,13 +154,17 @@ Webb picked up the pen. Margaret kept her finger on the paper.
 
 “I want Mr. Parrish to write it.”
 
-Parrish looked at the pen in Webb’s hand. “It is difficult for me to write for long at present.”
+Parrish looked at the pen in Webb’s hand. “I wrote what I knew that day. I did not have his name.”
+
+“You have it now.”
+
+“It is difficult for me to write for long at present.”
 
 “It won’t take long.”
 
 He shifted the pages nearer his chair. Webb found a folded cloth in the case and put it beneath Parrish’s right elbow. Parrish took the pen in his right hand and held it above the ink while he settled his arm. Margaret moved the inkwell within reach. He struck one line through *a boy*, leaving the words legible beneath it, and wrote Elisha Councill above them.
 
-He stopped at the last letter, leaving a small pool where the point of the pen had rested. Webb offered blotting paper, but Parrish shook his head and held the page by its dry edge until the ink had lost its shine.
+He stopped at the last letter, leaving a small pool where the point of the pen had rested. His hand shook when he lifted it; a drop of ink fell beside the boy’s name, and he stared at it before setting the pen down. Webb offered blotting paper, but Parrish shook his head and held the page by its dry edge until the ink had lost its shine.
 
 “Will that be in the answer you send?” Margaret asked.
 
@@ -198,7 +198,7 @@ Parrish returned the pen to Webb. He tucked his right hand under the table for a
 
 She sat in her own chair. Jacob moved from the wall and took the seat beside the hearth, facing the table. The paper for the powder horn lay at Margaret’s elbow. She slipped it beneath her book while Webb drew the open inkwell back to his side of the table.
 
-“You asked me whether I heard an order,” she said to Parrish. “I can tell you what I heard while I was standing there. I can’t tell you what you said before I came or after I went away.”
+“You asked me whether I heard an order,” she said to Parrish. “I’ll say what I heard while I was standing there. Whatever you said before or after, you’ll have to answer for yourself.”
 
 “That is understood.”
 
@@ -230,7 +230,7 @@ Margaret gave him the sentence slowly. He wrote it, then read it aloud:
 
 “That is what I can swear,” she said.
 
-Webb put the pen beside the sheet. “Do you swear that sentence is true to the best of your knowledge?”
+Webb asked, “Do you swear that sentence is true to the best of your knowledge?”
 
 “I do.”
 
@@ -242,7 +242,7 @@ He turned the page toward her. Margaret read it from beginning to end, keeping o
 
 “I’ll make it.”
 
-She opened her book to a blank page and copied the sentence in her own hand while Webb waited. At the name *Harper* her pen caught on the paper, and she lifted it before the point could tear the page. When she had finished, she read her copy against the signed sheet and closed the book.
+She opened her book to a blank page and copied the sentence in her own hand while Webb waited. At the name *Harper* her pen caught on the paper, and she lifted it before the point could tear the page. She had wanted Lish’s name on Parrish’s paper; now William’s name was on hers, beside the whiskey. She would have to tell him what she had given. When she had finished, she read her copy against the signed sheet and closed the book.
 
 Parrish drew his report together and fastened the sheets with the clip, and Webb put Margaret’s sworn page behind them, without folding it, before he laid both in the case.
 
@@ -252,7 +252,7 @@ Parrish looked at her.
 
 “Deputy Henson took Jacob’s powder horn. He gave me a paper for it.” She drew the receipt from beneath her book and turned it so he could read. “Will he bring it back?”
 
-“I can ask what has been done with it. I can’t speak for the marshal’s office.”
+“Henson answers to the marshal, not to me. I’ll ask where the horn is and whether it can be returned.”
 
 “Ask him, then.”
 
@@ -324,7 +324,7 @@ Sarah folded the towel once. “And that will go to his people?”
 
 “He did.”
 
-Sarah sat down. Her daughter brought the bread board from the shelf, and Sarah moved her chair to give her room. The girl began kneading the dough with the heels of her hands. It stuck to the board, and Sarah scattered a little flour beneath it.
+Sarah sat down. Her daughter began kneading bread at the table, and Sarah scattered flour beneath the sticking dough.
 
 “I asked him to put Lish’s name in the report,” Margaret said. “He wrote Elisha Councill.”
 
@@ -346,6 +346,8 @@ Sarah took the towel and wiped the loose flour from the edge of the board. “He
 
 “I want them to write where he was going, too,” Sarah said. “He was on his way to the store.”
 
+Margaret had made Parrish write the name, but she had not asked him to put down where the boy was going. She could not take the page back from him now and make it hold what Sarah wanted.
+
 The girl stopped kneading. Sarah put her hand over the child’s for a moment, then turned the dough and showed her where to press. The kettle began to make a low sound over the coals.
 
 “I don’t know what they’ll do with what I said,” Margaret told her.
@@ -354,4 +356,4 @@ Sarah lifted the lid. A line of bubbles had gathered around the edge. She looked
 
 “You told me,” she said.
 
-Margaret took her empty pan from the shelf. At the door she waited while Sarah’s daughter carried the bread board to the table. Sarah held the door open, and Margaret went down the path with the pan against her side.
+At the door Margaret waited while Sarah’s daughter carried the bread board to the table. Sarah held the door open, and Margaret went down the path.

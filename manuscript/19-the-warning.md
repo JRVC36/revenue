@@ -10,7 +10,7 @@ Six eggs lay in the bottom under a cloth. Joshua lifted the cloth clear and coun
 
 “She has more. He’ll get them Monday.”
 
-Joshua took two and found a cup to stand them in. Larkin stayed by the gate until the water filled the flume and the wheel picked up its weight; then they went inside together.
+Joshua took two and found a cup to stand them in. He had not meant the warning to cost her a trip to the store, and she had sent him part of what she would have sold there. He could not give the eggs back without refusing her thanks as well. Larkin stayed by the gate until the water filled the flume and the wheel picked up its weight; then they went inside together.
 
 “Rafe brought Boone’s meal over,” Larkin said. “Boone’s sister had the boards up before dark.”
 
@@ -38,7 +38,7 @@ Larkin folded the corner of the basket cloth while Joshua adjusted the feed unti
 
 “I’ll tell him.”
 
-Larkin took the basket by its handle. On the way out he stopped to look at the two eggs in the cup. One had a small brown feather caught in the shell’s dried dirt. He picked it off and laid it on the sill.
+Larkin took the basket and went out.
 
 ---
 
@@ -56,25 +56,7 @@ Joshua drew the rope across the sacks. “The Forge driver’s calling at Hoss�
 
 “The turning is. The house isn’t.” Joshua pulled the knot tight. “I’ll tell him you want him. I won’t tell him to go.”
 
-He led the mare down the lane and took the turning to Dugger’s. Larkin’s mother said he was at the springhouse. Joshua waited with the sled until she had fetched him.
-
-“Rafe wants you to come by the upper road,” Joshua said. “He wants someone watching it.”
-
-“I know,” Larkin said. He picked up his mother’s basket from the step. “I’ll see him.”
-
-The road down was rutted hard, with a thin skin of thawing mud along the bank where the sun had reached it. At Harper’s field he found Luke putting a new rail between two posts.
-
-“You need another hand?” Joshua asked.
-
-“I’ve got it.” Luke rested the rail on one post and went to lift the other end. It caught on the rough wood. Joshua tied the mare and crossed the ditch, and together they raised it until the end dropped into its notch.
-
-Across the yard, against the shed wall, the burned barn’s iron hinge hung from a peg. Luke had straightened the long strap and driven a pin through the hole, but there was no door on that side of the shed yet. He touched the new rail with his boot and bent to pick up his hammer.
-
-“Father’s gone down to the store,” he said. “He’s taking the calf to the buyer.”
-
-Joshua untied the mare. “Tell him I’ll come by when the ground’s soft enough to set the other post.”
-
-“He said there’s no hurry.”
+He took the turning to Dugger’s and found Larkin at the springhouse. Larkin agreed to see Rafe. By the time Joshua reached Tyler’s, the Forge driver had already gone.
 
 At the junction a wagon stood in front of Tyler’s with a pair of empty barrels in its bed. Hoss came out carrying a short plank and laid it from the wagon to the porch so he could roll the first barrel across. Joshua set the sled brake against a stone and helped him.
 
@@ -88,7 +70,7 @@ At the junction a wagon stood in front of Tyler’s with a pair of empty barrels
 
 “He asked for three bushels. Forty cents each, if you could spare them.”
 
-A dollar and twenty cents. Joshua had ground the three bushels the day before, after taking Larkin’s eggs into the house. The sacks were tied separately, and the driver could have lifted them without waiting for the wheel.
+A dollar and twenty cents. Joshua had ground the three bushels after taking Larkin’s eggs inside. He had tied the sacks for the driver, who had gone on without them.
 
 “Will you buy it?” Joshua asked.
 
@@ -122,7 +104,7 @@ The man by the fence reached the trees. Joshua could no longer see him. He stood
 
 Joshua stepped off the porch and raised a hand, but the boy had already gone from the rise.
 
-The peddler stopped at the rail. “There’s a man up there wouldn’t take my money for a drink of water,” he said. “Sent me down here.”
+The peddler stopped at the rail. “There’s a man up there wouldn’t take my money for a drink of water,” he said. “Sent me down here.” His horse’s sides were wet beneath the saddle, though the air was cold.
 
 Hoss brought out a dipper. While the peddler drank, Joshua went up the road toward the field. He reached the fence before the man from the trees came back out.
 
@@ -190,79 +172,29 @@ Rafe took hold of the sled’s rope. “He’ll have to look longer next time.�
 
 ---
 
-In January a thaw opened the road to the mill. A woman from North Fork brought a sack of corn on a borrowed mule, and an old man came with rye tied behind his saddle. Joshua weighed the two loads and set the rye nearest the hopper.
-
-“Mine can wait,” the woman said. “I’ve got bread at home.”
-
-The old man sat on a box by the stove while Joshua started the stones, and the woman loosened the mule’s saddle and rubbed the wet hair beneath it with a handful of hay. At the door she turned when hooves sounded on the lower road.
+In January a thaw opened the road to the mill. A woman from North Fork and an old man with rye were waiting for their grain when a rider stopped at the forked oak. The woman came to the window.
 
 “Is that him?” she asked.
 
-Joshua went to the window. A rider had stopped at the forked oak and was looking up toward the mill. His horse stood with its head over the boundary stone. From the window the man’s face was in shadow, and a fold of his coat covered the saddlebag.
+“I can’t tell.”
 
-“I can’t tell,” Joshua said.
+The rider took the path to Margaret’s. Before long Caleb came up to the mill. “It’s the man bringing a letter,” he said. “Mother asked him to stay for dinner.”
 
-The woman pulled the mule’s girth through the buckle. “If he’s going to the house, he’ll go by here.”
+The woman went back to her corn. Joshua watched Caleb lift the sack under the spout.
 
-“There’s another road.”
+“Does your mother have news?”
 
-“That one’s washed out above the creek.” She took the saddle off and set it on the porch. “I’ll wait till he’s gone.”
+“Jacob’s written. He asks if the mule’s shoulder is still rubbed.”
 
-The rider moved out from the oak and took the path to Margaret’s. The woman came inside and sat on the edge of a sack, and Joshua held the rye beneath the spout while the old man turned his boots toward the stove.
-
-After a time Caleb came up from the house on foot. He did not have his rifle. He stopped at the window and raised his hand to Joshua, then crossed the yard and came inside.
-
-“It’s the man bringing a letter,” he said. “Mother asked him to stay for dinner.”
-
-The woman rose. “He could have come the other road.”
-
-“He came up from Harper’s. That’s the way he knows.” Caleb lifted the saddle from the porch for her. “I’ll help you put it back.”
-
-“I’ll wait for the corn.”
-
-She sat down again. Caleb set the saddle beside her, out of the damp. Joshua finished the rye and wrote the weight in the book. The old man counted the toll aloud with him, then closed the mouth of his sack.
-
-“You can take your corn after dinner,” Joshua told the woman.
-
-“I have to get the mule back before dark.”
-
-He looked at the water mark through the open shutter. With the thaw, the pond had risen nearly to the nail he used for a full head. He opened the woman’s sack and tipped the corn into the hopper. Caleb held the mouth until the last kernels slid out.
-
-On the road the old man mounted with Caleb’s help. Joshua carried the rye out and lifted it behind the saddle, where the old man tied it with a practiced knot. As he started downhill, the rider from Margaret’s house appeared at the boundary stone and drew aside to let him pass.
-
-Caleb stood at the mill door. The two riders spoke briefly, their horses’ heads close. The man with the letter had put his hat back on. He rode up to the mill and asked Joshua whether he had a place to water the horse.
-
-“There’s a trough behind the shed.”
-
-The man dismounted and led his horse around the wall. Caleb followed to lift the loose board that covered the trough. The woman stood at the doorway, watching them.
-
-“Does your mother have news?” Joshua asked Caleb when he came back.
-
-“Jacob’s written.”
-
-The woman took up a scoop and caught a little warm meal as it fell. She tested the grain between her fingers and put it back into the sack.
-
-“Fine enough?” Joshua asked.
-
-“It will do.”
-
-Caleb moved the sack farther under the spout. “He asks if the mule’s shoulder is still rubbed.”
-
-“The shoulder’s well,” Joshua said.
+“The shoulder’s well.”
 
 “He asks if I’ve read what he wrote before.”
 
 “What did Margaret tell him?”
 
-“She wrote that I had.” Caleb stooped to tie the sack as Joshua closed the feed. “He wants to know if I’ll do it.”
+“She wrote that I had.” Caleb held the sack open. “He wants to know if I’ll do it.”
 
-Caleb brought the saddle from the porch and tightened it on the mule. The woman carried one end of the sack, and Caleb carried the other; they lifted it across the saddle and tied it on with a length of her rope. The rider came around from the trough, thanked Joshua, and mounted. He had a packet of letters tucked under his coat for the households farther up the road.
-
-“I can take a letter back,” he said to Caleb. “If your mother has one ready.”
-
-“She’s writing it now.”
-
-They went down together. The woman waited until both had passed the oak before she led the mule out of the yard.
+The messenger stopped at the mill on his way to the houses farther up the road. He watered his horse and offered to carry an answer back. Caleb went down with him to Margaret’s; the woman waited until they had passed the oak before she led her mule out.
 
 ---
 
@@ -282,7 +214,17 @@ Caleb came out of the shed and took one of the pails. Beyond the open door, a co
 
 “Does your mother know you’re here?” Joshua asked Caleb.
 
-“She knows I’ve got work.” Caleb shut the shed door most of the way. “I’m not using her barn.”
+“She knows I’ve got work. I’m not using her barn.”
+
+Tom came back with an armful of wood. Caleb held the door for him.
+
+“If anyone asks, the kettle’s Gouge’s,” Caleb said.
+
+Tom looked at him. “And whose fire is it?”
+
+“I put the wood under it. Tell them that.”
+
+Tom took the wood inside. Caleb followed and pulled the door nearly shut. Smoke found its way through the roof boards. At the Burlesons’ gate Caleb had sent Rafe away from Tom; now both young men were at the kettle.
 
 Gouge’s wife came up the path with a covered pan. Joshua carried her meal to the house and set it beside the chest. She counted out his money and asked him to thank Margaret for the bean seed. When he went back for the mare, Tom was splitting another piece of wood. Caleb had gone inside.
 

@@ -1,14 +1,54 @@
 ## Chapter 27: The Mill Sold
 
-On Wednesday morning Joshua paid ten cents at the stable for a small sack of corn. The man who kept the place filled a measure from the bin and poured it into the sack Joshua held. Joshua tied the mouth while the man carried Margaret’s saddle out to the bay mule.
+On Wednesday morning Joshua paid ten cents for a small sack of corn. The stableman carried Margaret’s saddle out to the bay mule.
 
-The woman at the lodging house gave Margaret bread and a piece of cheese wrapped in cloth. Joshua tied the food behind his saddle and led the mare into the street. Margaret mounted at the step, and he checked the strap above the worn place on her saddlebag before he got up.
+The woman at the lodging house gave Margaret bread and cheese for the road. Joshua led the mare into the street while Margaret mounted at the step.
 
 They rode out with twenty cents in the pouch.
 
 That evening a farmer let them put the animals under his shed. Joshua mended the wooden catch on the shed door while Margaret sat with the farmer’s wife and stitched the mouth of a feed sack. The woman brought them potatoes and milk at the kitchen table. In the morning the catch held when the farmer pulled against it, and he gave them hay for the animals before they left.
 
-On Thursday Joshua bought another measure of corn for ten cents. That night he and Margaret shared a loft with two sacks of potatoes, and he stacked a load of split wood for the woman who owned the house. She fed them from her kettle and brought water for both animals. They left before sunrise, with the last of their bread in Margaret’s bag.
+On Thursday Joshua bought another measure of corn for ten cents. That night a woman let them sleep in the loft above her shed. Joshua stacked wood for her while Margaret saw to the bay. The woman fed them from her kettle and brought water for both animals.
+
+The animals had settled below, and a draft came through the boards near Joshua’s feet. Margaret lay on her side with her coat over her. He thought she was asleep until she spoke.
+
+“At the court,” she said, “I asked if you wanted me to answer him.”
+
+Joshua turned toward her in the dark. “I heard you.”
+
+“You told me he knew about the trough.”
+
+“I did.”
+
+“He asked me who brought the corn, and who took it away. He had my name and the land there in front of him. I wanted to know what you were asking me to say.”
+
+“I wasn’t asking you to name anybody.”
+
+“Then why didn’t you tell me?”
+
+Below them the bay pulled hay from the rack. The clerk had held his pen ready while the lawyer waited for her answer. Joshua had wanted to take the deed from her, as if keeping it in his hands could keep her from having to speak.
+
+“I was afraid for you,” he said. “I didn’t know how to answer without making it worse.”
+
+“You could have said that.”
+
+“I could have.”
+
+She was quiet for a time. Then the straw moved beneath her coat.
+
+“When Caleb told me about Matthew, you said you should have told me yourself. At the court I asked you a plain question. You left me waiting again.”
+
+“I did.”
+
+“I have to decide what I can say about my own ground. I can’t do it for you too.”
+
+The woman’s door shut below. Joshua drew his blanket over his feet, leaving the space between them clear.
+
+“Bell will write,” he said. “When he does, will you tell me what he says?”
+
+“If I want your help, I’ll ask for it.”
+
+Before sunrise she woke him. There was bread left in her bag, and they divided it before taking the road.
 
 Late on Friday they reached her gate. Jacob was in the lower field, carrying a basket along the corn rows. He set it down and came toward them, taking the bay’s halter while Margaret climbed from the saddle. Joshua untied the bag and gave it to her.
 
@@ -60,15 +100,15 @@ Jacob took a loaf from the press and cut a thick piece. Joshua accepted it and w
 
 The mill door was where he had left it, the latch cord drawn tight. Joshua opened the headgate enough to clear the leaves against it, then shut it again and walked the length of the flume. A board had lifted at the splice. He drove the old wedge home with the back of his hatchet and set a stone beneath the sagging end.
 
-Inside, two sacks stood beside the wall. He had ground the last of Harper’s six bushels before going to Statesville; Thomas had taken the meal away and returned the empty sacks. Joshua shook them out, folded them, and hung them on the peg by the door.
+Thomas had taken Harper’s meal away and returned the empty sacks. Joshua hung them on the peg by the door.
 
 His own corn was in the garner. He opened the lid and ran the measure down into it. Two measures filled the small sack he used for the mare. He tied it and carried it to the shed, where she was already pulling hay from the rack.
 
 He took the mill book under his arm and climbed the path to his cabin. Behind the clock he found the key to the table drawer. Hoss’s receipt for the ten dollars paid the year before lay beneath the folded description of the land. Under it was the copy of the separate five-dollar loan. Joshua placed both papers on the table and opened the mill book.
 
-He turned back through the summer, adding the sums in the margin with the end of his pencil. The last four bushels of meal he had sold were entered on the October page. He wrote the total for the year on a scrap, checked it, and drew a line beneath it. Four dollars he had put by from the summer’s work had gone into the money for Caleb’s journey. The last four bushels had brought a dollar and sixty cents toward the second trip.
+He turned back through the summer’s accounts. Four dollars he had saved had gone toward Caleb’s journey; the last four bushels of meal had brought a dollar and sixty cents toward the second trip.
 
-Two years before he had ground and sold corn he had meant to keep for spring, and had still brought Hoss only eighteen of the twenty-four dollars due. He looked back at the figures for this year, then laid the pencil down.
+In November of eighteen seventy-nine he had sold corn meant for spring and still brought Hoss only eighteen of the twenty-four dollars due. The ten-dollar receipt was from the following November, when the six unpaid dollars and another year’s interest had made thirty. Twenty remained after that payment. He closed the book.
 
 After a while he stepped out onto the porch. The wheel stood below him with leaves caught between its buckets. He went inside, put the book on the table, and locked the papers in the drawer. The key went back behind the clock.
 
@@ -86,7 +126,7 @@ Hoss brought the account to the counter. The window stood at Joshua’s left, an
 
 Joshua read the figures. “Four hundred and forty-nine.”
 
-“If you paid everything.”
+“That would close the account. The deed of trust needs its own paper.”
 
 “I can’t.”
 
@@ -106,7 +146,7 @@ Hoss drew the account back far enough to rest his wrist. “I can take what you 
 
 Joshua put his own receipt beside the figures. The fold had worn through at one corner. “I could sell the corn in the garner. I’d have to buy feed for the mare, and there’d still be money owing. Bell’s writing for Margaret now.”
 
-Hoss waited. Joshua turned the receipt over and set it beside the account again.
+Hoss waited. Joshua could sell the corn or feed it to the mare, but he could not do both.
 
 “If I sold the mill, would you take payment from it?”
 
@@ -158,7 +198,7 @@ She drew herself into the saddle. Joshua lifted the sack so it would not catch u
 
 “Keep it till you don’t need it.”
 
-Sarah thanked him and went down the lane. Joshua closed the gate behind her and returned to brush the last meal from the bench into the toll box.
+Sarah thanked him and went down the lane. Joshua had thought of the sale in sums he owed and could no longer pay. She had asked where her corn would be ground. He closed the gate behind her and returned to brush the last meal from the bench into the toll box.
 
 ---
 
@@ -184,7 +224,7 @@ Morrow looked down the track. “I’d want to bring a wagon through from below.
 
 “You’d have to speak to her about her part of the road.”
 
-Back inside, Joshua spread the land description he had brought from the cabin on the desk. He laid Parrish’s old request beside it, the one with *mill, race, and road* written on it. Morrow leaned over the desk until the papers were a foot from him and asked Joshua to turn the request toward the window.
+Back inside, Joshua spread the land description he had brought from the cabin on the desk. He laid Parrish’s old request beside it, the one with *mill, race, and road* written on it. Morrow leaned over the desk and asked Joshua to turn the request toward the window.
 
 “At Statesville the lawyer put a drawing of the mill ground before the court,” Joshua said. “The United States is asking about it as well as hers. They haven’t decided it.”
 
@@ -204,15 +244,17 @@ Morrow came back in the first week of November. His son was with him, a broad yo
 
 “I’ve had a man look at what I copied,” he said. “He can’t promise what the government will do. I understand the risk.”
 
-Joshua opened the sheet beside the window and held it a foot from his eyes. The amount was five hundred dollars.
+Joshua opened the sheet beside the window and read it. The amount was five hundred dollars.
 
 “That includes the mill and the ground described there,” Morrow said. “Not your mare, and not anything on Mrs. Brennan’s side.”
 
 “The book stays with me.”
 
-“I won’t need your book.”
+“That book is yours. My boy can start his own.”
 
 “And I want Caleb to have a way along the road to the mill.”
+
+Caleb could not use the road now. Joshua did not know what would be here for him when he came back, but he could ask for this much before the ground passed to another man.
 
 “Does he come here often?”
 
@@ -244,15 +286,15 @@ Joshua took the hook from its peg. They walked down together and drew the larger
 
 On the tenth, Hoss cleared the end of his counter. Morrow brought the papers from Bakersville and opened them where the light fell across the writing. Boone stood at the door until Hoss asked him to come inside.
 
-Morrow read the two sheets, then passed them to Joshua, who held them less than a foot from his eyes. The deed described Joshua’s eighty-six acres, the mill and the cabin. Below the description were the words reserving a right of way along the cart road on that ground for *Caleb, my brother’s son*. The second sheet referred to the pending government claim.
+Morrow read the two sheets, then passed them to Joshua. The deed described Joshua’s eighty-six acres, the mill and the cabin. Below the description were the words reserving a right of way along the cart road on that ground for *Caleb, my brother’s son*. The second sheet referred to the pending government claim.
 
 “You’re buying what I can give you,” Joshua said. “I can’t promise what the court will do with the claim.”
 
 “I know.” Morrow laid his hand beside the second sheet. “I’ve had it written down.”
 
-Joshua signed. Boone added his name as a witness, and Morrow took the deed and folded it into his coat. Then he counted the money on the counter: four hundred and forty-nine dollars for Hoss and fifty-one for Joshua.
+Joshua signed. The mill and cabin had fitted into a few lines beneath his hand. He had expected to feel relief when the debt was paid; instead the key still behind the clock came to mind. Boone added his name as a witness, and Morrow folded the deed into his coat. Then he counted the money on the counter: four hundred and forty-nine dollars for Hoss and fifty-one for Joshua.
 
-Hoss separated the sums, entered the twenty dollars still owing from the earlier interest and the twenty-four now due, and set down the four-hundred-dollar principal beneath them. On another line he entered the five-dollar loan. He wrote receipts for both accounts and laid them beside the money.
+Hoss entered the payment against the interest, principal and separate five-dollar loan. He wrote receipts for both accounts and laid them beside the money.
 
 “That pays me,” he said. “I’ll see to the paper for the deed of trust. Morrow has the other matter to answer for if the government presses it.”
 
@@ -322,7 +364,7 @@ She gathered the notes. Joshua carried the basket inside, and Margaret took her 
 
 “You could help with the corn.”
 
-“I could. When it’s in, you’d still have another mouth at the table.” Joshua looked at the notes between the pages of Margaret’s book. “I’m going across the gap to look for work.”
+“I could. When it’s in, you’d still have another mouth at the table.” Joshua looked at the notes between the pages of Margaret’s book. He could help Jacob bring in the corn; afterward he would be close enough to hear another man start his wheel. Jacob was offering him a place, and he was grateful for it. He could not yet bear to take it. “I’m going across the gap to look for work.”
 
 Margaret closed the book. “Have you a place there?”
 
@@ -336,8 +378,38 @@ Jacob laid the last pair of stockings together. “We can keep the mare here if 
 
 “I’ll take her.”
 
-They ate before Joshua went back up the lane. Margaret wrapped bread and dried apples for the road, and Jacob brought out a piece of sound sacking for the mare’s girth. Joshua thanked them and tied both bundles behind the saddle.
+They ate before Joshua went back up the lane. Jacob spoke of the corn still to bring in; there would be room in the crib if he moved the old plow handles. Joshua offered to help in the morning.
 
-At the cabin he took the key from behind the clock and opened the table drawer. He folded his discharge and the old land description around the receipts and the thirty-four dollars that remained, then slipped them into his saddlebag. The mill book was too large for the bag; he wrapped it in oilcloth with a spare shirt and tied the parcel shut. He laid the key beside the clock.
+“You’ll be on the road,” Jacob said.
 
-In the morning he carried the parcel down to the mare and fastened it behind her saddle with his small tools and the empty feed bag. At the mill he swept the meal from the bench into the toll box and left the measure on top. He checked the closed headgate, then took the mare’s rein and led her out to the road.
+“I can leave after.”
+
+Jacob broke the last piece of bread and gave half to him. “There’s a day’s work left, maybe more. You’d find another before you got away.”
+
+“I could stay for it.”
+
+“I know you could.” Jacob waited until Joshua took the bread. “If the work over there doesn’t suit, there’s room here. I mean it.”
+
+Joshua put the bread on his plate. “I know you do.”
+
+Margaret wrapped bread and dried apples for the road. Jacob brought out a piece of sound sacking for the mare’s girth and went to the shed for a strap.
+
+At the gate Margaret gave Joshua the food. “You said you’d write when you found work.”
+
+“I will.”
+
+“Write before that if you need to. Hoss can keep a letter for me.”
+
+He took the parcel. “If Bell writes about the land—”
+
+“I’ll tell you.” She held the gate while he led the mare through. “I may need help yet. I’ll ask when I do.”
+
+Jacob came back with the strap and gave it to Joshua for his load. He laid a hand on Joshua’s shoulder, then stepped away from the mare’s head.
+
+At the cabin he took the key from behind the clock and opened the table drawer. The old keeping-money sheet lay beneath his discharge. He opened it to the years written over *To Jacob’s house*: the money he had sent while Caleb was growing there. He had kept the figures long after Caleb had grown past needing them. He put the sheet with his discharge and the land description, folding them around the receipts and the thirty-four dollars that remained, and slipped them into his saddlebag. The mill book was too large for the bag; he wrapped it in oilcloth with a spare shirt and tied the parcel shut. He laid the key beside the clock.
+
+In the morning he carried the parcel down to the mare and fastened it behind her saddle with his small tools and the empty feed bag. At the mill he swept the meal from the bench into the toll box and left the measure on top.
+
+He went down to the headgate. Across the boundary stone a shallow channel marked where the troughs had lain. He had turned water that way for Jacob, then taken toll for men carrying corn over the ridge. Morrow’s boy would have his own customers and his own book. Joshua could tell him where the race caught leaves, but not what to do when a neighbor asked for water.
+
+He tested the shut gate and came back up the bank. At the door he put his hand against the frame. The wheel was still; he could hear the creek beyond it. Then he took the mare’s rein and led her out to the road.

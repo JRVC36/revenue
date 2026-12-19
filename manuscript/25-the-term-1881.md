@@ -46,7 +46,7 @@ She closed the tin. “I can sell the heifer.”
 
 “Keep her until we know what Sloan asks for the rest.”
 
-Joshua went to Tyler’s store. Hoss was behind the counter filling a sack with salt. He folded its mouth, weighed it on the hanging scale, and added a little more before tying the cord.
+Joshua went to Tyler’s store. Hoss was behind the counter weighing salt for a customer.
 
 “I need to borrow five dollars,” Joshua said.
 
@@ -54,7 +54,7 @@ Hoss looked at him over his spectacles. “For Statesville?”
 
 “Sloan wants more for Caleb. Margaret’s taking her papers too.”
 
-Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light, a little more than a foot from Joshua’s hand. The old interest balance and the four-hundred-dollar principal stood on separate lines.
+Hoss set the salt sack aside for its owner. He took Joshua’s account sheet from beneath the counter and spread it in the light. The old interest balance and the four-hundred-dollar principal stood on separate lines.
 
 “The November interest is coming due,” Hoss said. “There’s still twenty from last year.”
 
@@ -98,17 +98,17 @@ Margaret made room on the bed for it. “We’ve paid for two nights.”
 
 “I can hold the room Tuesday if I know by breakfast. A man is coming Wednesday with his sister. He’s written twice to make sure.”
 
-Joshua took the coins from the drawer and counted them again on the washstand. The woman waited in the doorway. Margaret spread the cover across the foot of her bed and pressed out the fold with both palms.
+Joshua counted the coins while the woman waited. Margaret spread the cover across her bed.
 
 “We’ll let you know,” she said.
 
-When the woman had gone, Joshua returned the money to the drawer. Margaret opened her saddlebag and put Sloan’s letter beside the deeds. She took out a clean piece of cloth, folded it twice, and tucked it under the corner where the older sheet had worn thin.
+After the woman left, Margaret put Sloan’s letter beside the deeds and tucked a clean cloth beneath the older sheet’s worn corner.
 
 “Do you want me to carry that tomorrow?” he asked.
 
 “I’ll take it.”
 
-She buckled the bag. The strap had begun to part near one hole, and Joshua drew a length of cord from his pocket and wound it above the split. Margaret held the buckle steady while he knotted the ends.
+She closed the bag. Joshua saw the worn strap but did not ask again to carry it.
 
 ---
 
@@ -162,7 +162,7 @@ Joshua counted out six half-dollars. Sloan entered the payment in a small book a
 
 “What are they charging him with?” Joshua asked.
 
-“The papers ready for today concern distilling without the bond and handling untaxed spirits. The questions about Mr. Parrish are separate. I can’t tell you what will become of those.”
+“Today’s papers concern distilling without the bond and handling untaxed spirits. The questions about Mr. Parrish are separate; they are not before this jury.”
 
 “Can I speak to Caleb?”
 
@@ -250,7 +250,7 @@ Another witness described finding tubs and a copper pipe at the shed after the m
 
 The lawyer for the United States closed the register and laid it beside the drawing. Sloan spoke briefly to the jurors about what the witnesses had and had not seen. Caleb sat with his hat on his knee, holding the brim where a stitch had come loose.
 
-The jurors left the room. The window had slipped shut, and Joshua rose to lift it. The sash stuck halfway. A man on the other end of the bench came to help, and together they raised it high enough for the air to move through. Margaret kept her seat.
+The jurors left the room. Joshua lifted the stuck window with help from a man on the bench. Cool air came in; Margaret stayed in her seat.
 
 Sloan brought them a folded sheet while they waited. “Bell will need to speak with you about the land,” he told Margaret. “It may be called tomorrow.”
 
@@ -259,6 +259,8 @@ Sloan brought them a folded sheet while they waited. “Bell will need to speak 
 “I’ll ask.”
 
 The jurors returned before he could cross the room. Everyone stood. The verdict was guilty. The court imposed two years and a fine.
+
+Two years. Joshua had brought Jacob home in April, and there were still things at the house Jacob had to ask Margaret to find. Now Caleb would be gone that long. Joshua looked at Margaret, but she was watching her son.
 
 Caleb put on his hat and took it off again when the deputy reached his chair. Margaret stepped into the passage between the benches, but another man was coming through with a stack of papers. Joshua held the end of the bench so she could pass. By the time she reached the door, Caleb had gone through it with the deputy.
 
@@ -270,7 +272,7 @@ Sloan caught up with them in the passage. He had the receipts in one hand and hi
 
 “And the questions about Mr. Parrish?”
 
-“Today’s verdict was on the distilling and spirits counts. I haven’t heard what they mean to do about the road.”
+“They convicted him for Gouge’s whiskey, not for the shooting. That doesn’t settle the questions about the road. I haven’t heard what they mean to do with those.”
 
 Bell came down the stairs carrying his notes. Margaret checked that the oilskin parcel was still in her saddlebag, and he told her he would need to speak with her that evening.
 

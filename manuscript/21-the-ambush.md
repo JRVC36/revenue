@@ -44,7 +44,7 @@ Joshua set one boot on the bottom rung of the ladder and looked toward the dip, 
 
 Parrish put his hat back on. “What men?”
 
-“I can’t tell you who’s there today.”
+“There were men there yesterday. That’s all I can say for certain.”
 
 “Have they sent you to stop us?”
 
@@ -54,7 +54,7 @@ The rider with the blanket turned his horse toward the road. Parrish stayed wher
 
 “Have you seen anyone with a gun?” he asked.
 
-“I’ve seen men go down that way. I don’t know who’s there now.”
+“I’ve seen men go down that way. They might have moved on.”
 
 The woman had drawn the cow clear of the dip. She stopped at the fence, wound the rope around her wrist, and began picking a stone from the animal’s hoof with the end of a stick.
 
@@ -72,13 +72,13 @@ Harper lifted the handsaw from the cut. “You can wait in the yard until I send
 
 The rider with the long gun opened his mouth, but Parrish raised a hand. “I’m obliged. We’ll take the road.”
 
-He touched the gelding forward, and the two men followed. Joshua watched them pass the field gate, then went to the shed for his mare; the bridle hung from a peg near the door, beneath a coil of rope he had to lift to get the crownpiece free.
+He touched the gelding forward, and the two men followed. Joshua watched them pass the field gate, then went to the shed for his mare.
 
 “Where are you going?” Harper asked.
 
 “After them.”
 
-Luke held the mare while Joshua drew the girth tight. He had brought no saddlebag, only the small tools in his coat. Harper came over with the mare’s lead rope and tied it around the saddle horn.
+Luke held the mare while Joshua saddled her. He had brought no saddlebag, only the small tools in his coat.
 
 “If you get there first,” he said, “send that woman on.”
 
@@ -114,6 +114,8 @@ Joshua came up behind them and dismounted. He left the mare’s rein over his ar
 
 “She can stay there.” Caleb shifted the rifle against his hip. “Tell him to turn.”
 
+Joshua remembered Jacob asking Caleb to keep the gun off the road. Caleb had a way back up the bank; Joshua was asking him to take it in front of Rafe and the others.
+
 Parrish turned in his saddle to look at Joshua. “Are there more men on the bank?”
 
 “I saw these two.”
@@ -122,45 +124,35 @@ Parrish turned in his saddle to look at Joshua. “Are there more men on the ban
 
 Rafe raised his gun. The gelding threw its head. Joshua reached for Caleb’s arm, but Caleb moved away from him, bringing the rifle up across his body. The rider with the blanket pulled a pistol from beneath his coat.
 
-A shot cracked from the bank. Dirt jumped at the edge of the track. A second shot followed before Joshua could turn. The bay gelding dropped on its near side, striking the road hard enough to throw Parrish over its shoulder. His hat rolled into the ditch.
+A shot cracked from the bank. Dirt jumped at the edge of the track. A second shot followed before Joshua could turn. The bay gelding dropped on its near side, striking the road hard enough to throw Parrish over its shoulder.
 
-The horse kicked once and tried to rise. Parrish was on one knee beside it, his right arm hanging close to his body. Blood spread down the upper sleeve of his coat. The rider with the blanket fired toward the laurel. The other deputy had his gun out of its case and fired uphill over the first man’s shoulder.
+The mare plunged against Joshua’s hand. Behind him the woman called out, and the cow broke from the post, dragging its rope through the mud. The rider with the pistol was shouting, but the horse stood between Joshua and the bank; he could not tell whom the man was calling to.
 
-Joshua dropped beside the mare as she pulled back against the rein. He caught the bridle near the bit and held her head down. Smoke drifted across the road. Rafe ran along the bank, one hand against the ground where he slipped. Caleb was above him among the laurel, carrying the rifle. A branch whipped back across the place where he had gone through.
+The gelding kicked once and tried to rise. Parrish was on one knee beside it, his right arm hanging close to his body. Blood spread down the upper sleeve of his coat. The rider with the blanket fired toward the laurel. The other deputy had his gun out of its case and fired uphill over the first man’s shoulder.
 
-The deputy with the long gun moved forward. Parrish called to him.
+Joshua caught the mare near the bit as she pulled back. Smoke drifted across the road. Rafe ran along the bank, one hand against the ground where he slipped. Caleb was above him among the laurel, carrying the rifle. Joshua saw a deputy lift his long gun toward them.
 
-“Hold your fire.”
+“Hold your fire,” Parrish called.
 
-The man stopped at the edge of the ditch. The other deputy dismounted and knelt beside Parrish, who had pressed his left hand against the right sleeve.
+The deputy stopped at the ditch. By then both men had disappeared. Joshua looked for Caleb where the branch was still moving, but the rider with the pistol was already beside Parrish, asking if he could stand.
 
-“Can you stand?” the deputy asked.
+“In a moment.” Parrish held his left hand against his right sleeve.
 
-“In a moment.”
+The woman stood behind the gate, gripping the loose end of the cow’s rope. She looked up at the bank, then crossed the road to catch the animal, which had stopped in the ditch. Joshua went toward her, leading the mare.
 
-The gelding’s forelegs were folded under it, and blood marked the hair above the near foreleg. It lifted its head and struck the road with a hind hoof, then lay still except for the movement at its flank.
+“You told me to wait here,” she said.
 
-Joshua tied the mare to a sapling and went to the horse. He spoke to it as he came near, then took the loose rein and drew it away from the animal’s forelegs. The horse jerked its head. He waited until it stopped pulling and laid the rein along its neck.
+“Yes.”
 
-“Don’t move him yet,” Parrish said.
+She pulled the cow clear of the ditch, her hand shaking on the rope. Joshua had sent her to that gate. He tied the mare farther off the road while the woman secured the cow again.
 
-The deputy had opened Parrish’s coat and was working the sleeve back. Blood came through the shirt beneath, high on the right arm. Joshua took his neckcloth off and folded it into a pad. The deputy put it against the wet place and held it there.
+The gelding tried to rise and fell back, its near foreleg bloodied. Joshua went to its head and drew the loose rein away from its feet. The deputy had bared Parrish’s upper arm and was holding cloth against it.
 
-The woman came down from the gate, leaving the cow tied to the post. “Is there another man hurt?” she asked.
+The woman came down from the gate. “Harper’s boy is going to the store,” she said. “He can fetch a doctor.”
 
-“We need a doctor,” the deputy said.
+“Send him on,” the deputy said.
 
-“Harper’s boy is going to the store.”
-
-“Send him on. Ask there.”
-
-She turned and ran back up the road. The cow pulled against the rope when she passed, and she stopped long enough to draw the knot higher on the post. Joshua took off his coat and put it beneath Parrish’s head while the deputy kept pressure on the cloth.
-
-“I can sit,” Parrish said.
-
-“Stay a little longer,” the deputy told him.
-
-Parrish moved his left hand over the road, found his hat, and drew it beside him. He held the brim in his fingers. The other deputy returned from the edge of the laurel with a strip of dark cloth caught on a twig. He put it in his pocket.
+She went toward Harper’s. The other deputy came back from the edge of the laurel with a strip of dark cloth caught on a twig and put it in his pocket.
 
 “Did you see where they went?” he asked Joshua.
 
@@ -170,31 +162,25 @@ Parrish moved his left hand over the road, found his hat, and drew it beside him
 
 “I saw two on the road.”
 
-The gelding tried again to lift itself. Joshua went to its head. The horse had rolled partly onto the rein, and he pulled the leather clear inch by inch when it relaxed. Its eye followed him. He kept one hand on the neck until the hind legs stopped moving.
+Joshua kept his hand against the gelding’s neck. Caleb and Rafe had left the horse in the road and Parrish bleeding beside it; the woman was fetching help for the men they had stopped. Joshua did not know where the two had gone, or whether either had fired. He knew whose houses the deputies could go to looking for them.
 
-Luke came down the road at a run, with Harper behind him carrying a bucket. The deputy sent Luke to the store and told him to ask for the nearest doctor. Harper set the bucket beside the horse and wet the edge of a cloth. He held it near the animal’s mouth, but the gelding turned its head away.
+Luke came down at a run, with Harper behind him carrying a bucket. The deputy sent Luke to the store for a doctor. Harper offered the horse water, but it turned its head away.
 
-“We can get a sled here,” Harper said.
+“We can get a sled here,” Harper said. “For the horse, if he can’t stand.”
 
-“For him?” the deputy asked, looking at Parrish.
+“Get a wagon for the agent,” the deputy said.
 
-“For the horse. If he can’t stand.”
+Harper went back up the road. He returned with his younger son and the empty wood sled. A wagon came from Tyler’s, and Joshua and the deputy helped Parrish into its bed. Parrish kept his right arm close to his side, and the deputy rode beside him.
 
-“Get a wagon for the agent.”
+The other deputy looked at Joshua. “You stay here until I speak to you.”
 
-Harper handed the cloth to Joshua and went back up the road. He returned with Luke’s younger brother and the empty sled they used for wood, which they placed off the track while the deputy and Joshua helped Parrish to his feet. Parrish kept his right arm against his side. Blood had soaked through the folded neckcloth, and the deputy added another piece of cloth over it.
+The wagon rolled toward the store. The woman returned to her cow and led it past the men without looking toward the bank. Joshua watched her go; she did not turn toward him.
 
-A wagon came from Tyler’s with its bed cleared, and they spread the blanket over the boards and helped Parrish into it, leaving room for the deputy beside him. Parrish asked for his hat before the driver started. Joshua fetched it from the ground where it had fallen a second time and put it in his left hand.
-
-“I’ll come after you,” the second deputy said. He looked at Joshua. “You stay here until I speak to you.”
-
-The wagon rolled toward the store. Luke walked at the horses’ heads until the wheels were through the mud. The woman went up for her cow. She untied it and led it past the men without looking toward the bank.
-
-At the gelding’s side Joshua and Harper waited while the deputy examined the leg. When the horse tried to rise once more, Harper held the bridle clear and Joshua moved away from its feet. With the men standing back, it got its forelegs under itself and struggled upright. It would not put its full weight on the near leg.
+The gelding struggled upright with Harper holding the bridle clear. It would not put its full weight on the near leg.
 
 “We’ll take him to my shed,” Harper said. “There’s water there.”
 
-The deputy nodded. Harper led slowly, letting the horse stop when it needed to. The empty sled followed behind, pulled by his son.
+The deputy nodded. Harper led slowly, letting the horse stop when it needed to. His son followed with the empty sled.
 
 ---
 
@@ -224,9 +210,15 @@ Joshua kept his hands on the edge of the table. “I called to Caleb.”
 
 Joshua turned toward the window. Harper’s son was at the trough below, giving the gelding water from a bucket. A strip of cloth had been tied around the animal’s near foreleg, and the boy waited while it drank.
 
-“Rafe Winters,” Joshua said.
+After the deputy was killed, Joshua had kept silent about Caleb below the bank. He had not seen who fired then, either. Now the clerk waited for Rafe’s name. Joshua had seen him in the road with a gun; the men taking this account could go to his house and to Margaret’s.
 
-The clerk wrote both names and turned the sheet so the justice could read it. Joshua stood close enough to read the top line, where the clerk had written *The Whistlers* above the account. Below it were the words he had given about the men in the road.
+“Rafe Winters,” he said.
+
+The clerk wrote both names. Joshua watched the ink settle into the paper.
+
+“I saw them with guns,” he said. “I did not see either one fire.”
+
+The clerk turned the sheet so the justice could read it. At the top he had written *The Whistlers* above the account. Below it were the words he had given about the men in the road.
 
 The justice read the statement aloud. He reached the sentence about the shots and stopped.
 
@@ -242,7 +234,7 @@ The clerk added the last sentence. He held the page near the window while the in
 
 The deputy moved away from the door to let him pass.
 
-“Mr. Parrish is at a house down the road,” he said. “The doctor came that afternoon.”
+“Mr. Parrish is at a house down the road,” he said. “The doctor came that afternoon. Word’s gone to the marshal, and we’re asking for the men named here.”
 
 “How’s the horse?” Joshua asked.
 

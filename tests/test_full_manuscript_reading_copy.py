@@ -135,9 +135,22 @@ class FullManuscriptTest(unittest.TestCase):
             previous = pos
         self.assertIn("not adopted wholesale", text)
         self.assertIn("some changes overlap", text)
-        self.assertIn("epilogue is not yet drafted", text)
+        self.assertIn("documentary epilogue is a new draft", text)
+        epilogue = builder.load_epilogue()
+        self.assertEqual(text.count(epilogue["raw"]), 1)
+        self.assertGreater(text.index(epilogue["raw"]), previous)
         self.assertIn("prior versions", text.lower())
         self.assertNotIn("[[PAGE_BREAK]]", text)
+
+    def test_epilogue_is_three_documents_after_chapter_28(self):
+        source = builder.load_epilogue()
+        self.assertEqual(source["blocks"].count("---"), 2)
+        html = builder.products()["REVENUE-full-manuscript.html"]
+        self.assertGreater(html.index('<section class="chapter" id="epilogue">'),
+                           html.index('data-chapter="28"'))
+        for phrase in ("Elisha Councill", "the tract remains in contest", "person unknown",
+                       "In 1877", "CHAP. IV.—HOW HE SAVED HIS BROTHER, AND THE GOLD OF THE GOVERNMENT."):
+            self.assertIn(phrase, html)
 
     def test_rejects_missing_duplicate_and_incorrect_act_heading(self):
         with tempfile.TemporaryDirectory() as tmp:
